@@ -34,13 +34,13 @@
 
 完整设计有 **13 个 benchmark、104 道题**。其中 6 个收录了原研究的 48 份题包，另 7 个已建好目录，可分别添加题包。
 
-| 能力类别 | 本次已发布 | 其他 benchmark 目录 |
-|---|---|---|
-| <img src="assets/identity/horizon.svg" width="24" height="24" align="absmiddle" alt=""> [General Long-Horizon Tasks · 通用长程任务](tasks/general-long-horizon-tasks/) | [Terminal-Bench 2.1](docs/benchmarks/tb2.md) | [RSI-Exam](tasks/general-long-horizon-tasks/RSI-Exam/) |
-| <img src="assets/identity/engineering.svg" width="24" height="24" align="absmiddle" alt=""> [AI for Engineering · 工程](tasks/ai-for-engineering/) | [OPT-Bench](docs/benchmarks/opt.md) | [Frontier-Eng](tasks/ai-for-engineering/Frontier-Eng/) |
-| <img src="assets/identity/science.svg" width="24" height="24" align="absmiddle" alt=""> [AI for Science · 科学研究](tasks/ai-for-science/) | [Terminal-Bench-Science](docs/benchmarks/tbs.md) | [ASI-Bench](tasks/ai-for-science/ASI-Bench/)、[NatureBench](tasks/ai-for-science/NatureBench/) |
-| <img src="assets/identity/research.svg" width="24" height="24" align="absmiddle" alt=""> [AI for AI Research · AI 研究](tasks/ai-for-ai-research/) | [PaperBench](docs/benchmarks/pb.md) | [PostTrainBench](tasks/ai-for-ai-research/PostTrainBench/)、[MLS-Bench](tasks/ai-for-ai-research/MLS-Bench/) |
-| <img src="assets/identity/infrastructure.svg" width="24" height="24" align="absmiddle" alt=""> [AI for AI Infrastructure · AI 基础设施](tasks/ai-for-ai-infrastructure/) | [KernelBench-Verified](docs/benchmarks/kbv.md)、[FlashInfer-Bench](docs/benchmarks/fib.md) | [KernelGenBench](tasks/ai-for-ai-infrastructure/KernelGenBench/) |
+| 能力类别 | 本次已发布 |
+|---|---|
+| <img src="assets/identity/horizon.svg" width="24" height="24" align="absmiddle" alt=""> [General Long-Horizon Tasks · 通用长程任务](tasks/general-long-horizon-tasks/) | [Terminal-Bench 2.1](docs/benchmarks/tb2.md)、[RSI-Exam](tasks/general-long-horizon-tasks/RSI-Exam/) |
+| <img src="assets/identity/engineering.svg" width="24" height="24" align="absmiddle" alt=""> [AI for Engineering · 工程](tasks/ai-for-engineering/) | [OPT-Bench](docs/benchmarks/opt.md)、[Frontier-Eng](tasks/ai-for-engineering/Frontier-Eng/) |
+| <img src="assets/identity/science.svg" width="24" height="24" align="absmiddle" alt=""> [AI for Science · 科学研究](tasks/ai-for-science/) | [Terminal-Bench-Science](docs/benchmarks/tbs.md)、[ASI-Bench](tasks/ai-for-science/ASI-Bench/)、[NatureBench](tasks/ai-for-science/NatureBench/) |
+| <img src="assets/identity/research.svg" width="24" height="24" align="absmiddle" alt=""> [AI for AI Research · AI 研究](tasks/ai-for-ai-research/) | [PaperBench](docs/benchmarks/pb.md)、[PostTrainBench](tasks/ai-for-ai-research/PostTrainBench/)、[MLS-Bench](tasks/ai-for-ai-research/MLS-Bench/) |
+| <img src="assets/identity/infrastructure.svg" width="24" height="24" align="absmiddle" alt=""> [AI for AI Infrastructure · AI 基础设施](tasks/ai-for-ai-infrastructure/) | [KernelBench-Verified](docs/benchmarks/kbv.md)、[FlashInfer-Bench](docs/benchmarks/fib.md)、[KernelGenBench](tasks/ai-for-ai-infrastructure/KernelGenBench/) |
 
 ## 本地验证一个题包
 
