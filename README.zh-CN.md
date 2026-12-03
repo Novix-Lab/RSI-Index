@@ -1,6 +1,6 @@
 <p align="right"><sub><a href="README.md">English</a> · <b>简体中文</b></sub></p>
 
-<p align="center"><img src="assets/identity/iris.svg" width="500" alt="RSI-Index 五色项目标识"></p>
+<p align="center"><img src="assets/identity/iris.svg" width="590" alt="RSI-Index 五色项目标识"></p>
 
 <h1 align="center">RSI-Index</h1>
 
@@ -20,11 +20,11 @@
 
 | 能力类别 | 本次已发布 | 同类中的其他 benchmark |
 |---|---|---|
-| <img src="assets/identity/horizon.svg" width="18" alt=""> [General Long-Horizon Tasks · 通用长程任务](tasks/general-long-horizon-tasks/) | [Terminal-Bench 2.1](docs/benchmarks/tb2.md) | RSI-Exam |
-| <img src="assets/identity/engineering.svg" width="18" alt=""> [AI for Engineering · 工程](tasks/ai-for-engineering/) | [OPT-Bench](docs/benchmarks/opt.md) | Frontier-Eng |
-| <img src="assets/identity/science.svg" width="18" alt=""> [AI for Science · 科学研究](tasks/ai-for-science/) | [Terminal-Bench-Science](docs/benchmarks/tbs.md) | ASI-Bench、NatureBench |
-| <img src="assets/identity/research.svg" width="18" alt=""> [AI for AI Research · AI 研究](tasks/ai-for-ai-research/) | [PaperBench](docs/benchmarks/pb.md) | PostTrainBench、MLS-Bench |
-| <img src="assets/identity/infrastructure.svg" width="18" alt=""> [AI for AI Infrastructure · AI 基础设施](tasks/ai-for-ai-infrastructure/) | [KernelBench-Verified](docs/benchmarks/kbv.md)、[FlashInfer-Bench](docs/benchmarks/fib.md) | KernelGenBench |
+| <img src="assets/identity/horizon.svg" width="48" height="48" align="absmiddle" alt=""> [General Long-Horizon Tasks · 通用长程任务](tasks/general-long-horizon-tasks/) | [Terminal-Bench 2.1](docs/benchmarks/tb2.md) | RSI-Exam |
+| <img src="assets/identity/engineering.svg" width="48" height="48" align="absmiddle" alt=""> [AI for Engineering · 工程](tasks/ai-for-engineering/) | [OPT-Bench](docs/benchmarks/opt.md) | Frontier-Eng |
+| <img src="assets/identity/science.svg" width="48" height="48" align="absmiddle" alt=""> [AI for Science · 科学研究](tasks/ai-for-science/) | [Terminal-Bench-Science](docs/benchmarks/tbs.md) | ASI-Bench、NatureBench |
+| <img src="assets/identity/research.svg" width="48" height="48" align="absmiddle" alt=""> [AI for AI Research · AI 研究](tasks/ai-for-ai-research/) | [PaperBench](docs/benchmarks/pb.md) | PostTrainBench、MLS-Bench |
+| <img src="assets/identity/infrastructure.svg" width="48" height="48" align="absmiddle" alt=""> [AI for AI Infrastructure · AI 基础设施](tasks/ai-for-ai-infrastructure/) | [KernelBench-Verified](docs/benchmarks/kbv.md)、[FlashInfer-Bench](docs/benchmarks/fib.md) | KernelGenBench |
 
 ## 本地验证一个题包
 

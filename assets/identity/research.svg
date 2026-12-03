@@ -1,1 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><rect width="24" height="24" rx="6" fill="#EFE6FC"/><g transform="translate(2 2)" fill="none" stroke="#654B96" color="#654B96" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15h4v-4h4V7h4m-4-2h5v5"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img" aria-labelledby="t d">
+<title id="t">AI research</title><desc id="d">Two research sheets carry a model graph and a revision arrow.</desc>
+<defs><linearGradient id="plate" x1="0%" y1="0%" x2="80%" y2="100%"><stop offset="0%" stop-color="#685090"/><stop offset="55%" stop-color="#352C50"/><stop offset="100%" stop-color="#201F37"/></linearGradient><linearGradient id="rim" x1="0%" y1="0%" x2="80%" y2="100%"><stop offset="0%" stop-color="#F1E6FF"/><stop offset="23%" stop-color="#B4A0EF"/><stop offset="56%" stop-color="#352C50"/><stop offset="100%" stop-color="#B4A0EF"/></linearGradient><linearGradient id="enamel" x1="0%" y1="0%" x2="80%" y2="100%"><stop offset="0%" stop-color="#F1E6FF"/><stop offset="45%" stop-color="#B4A0EF"/><stop offset="100%" stop-color="#685090"/></linearGradient><pattern id="grid" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r=".7" fill="#F1E6FF" opacity=".24"/></pattern></defs>
+<style>.map{fill:none;stroke:#F1E6FF;stroke-width:1;opacity:.22}</style>
+<path d="M20 3H76L93 20V76L76 93H20L3 76V20Z" fill="url(#plate)" stroke="#201F37" stroke-width="2.8" stroke-linejoin="round"/>
+<path d="M20 3H76L93 20V76L76 93H20L3 76V20Z" fill="none" stroke="url(#rim)" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M21 8H74L88 22V74L74 88H22L8 74V22Z" fill="url(#grid)" stroke="#B4A0EF" stroke-width=".8" opacity=".66"/>
+<path d="M10 28v-6l12-12h6m40 76h6l12-12v-6" stroke="#F1E6FF" stroke-width="1" opacity=".77" fill="none"/>
+<g transform="rotate(-9 44 49)"><path d="M20 25h40l8 8v39H20Z" fill="#5C4B79" stroke="#B59AD5" stroke-width="1.4"/><path d="M24 30h27m-27 5h13" stroke="#AE95C8" stroke-width="1"/></g>
+<path d="M29 27h31l12 12v36H29Z" fill="url(#enamel)" stroke="#F6E9FF" stroke-width="1.6"/>
+<path d="M60 27v12h12" fill="#947FC2" stroke="#F6E9FF" stroke-width="1.5"/>
+<path d="M34 33h15m-15 4h9" stroke="#71598E" stroke-width="1.5"/>
+<g fill="none" stroke="#4C3B70" stroke-width="2.3"><path d="m38 47 13 7 12-8m-25 1 2 16 11-9 13 8m-13-8-2 13"/></g>
+<g fill="#493467" stroke="#EDE0FC" stroke-width="1"><circle cx="38" cy="47" r="3.3"/><circle cx="51" cy="54" r="4.1"/><circle cx="63" cy="46" r="3.3"/><circle cx="40" cy="63" r="3.1"/><circle cx="64" cy="62" r="3.1"/><circle cx="49" cy="67" r="2.6"/></g>
+<path d="M58 18q17-4 21 12m-5-3 5 5 2-7" fill="none" stroke="#E9C880" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

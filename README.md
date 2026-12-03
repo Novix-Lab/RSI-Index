@@ -1,6 +1,6 @@
 <p align="right"><sub><b>English</b> · <a href="README.zh-CN.md">简体中文</a></sub></p>
 
-<p align="center"><img src="assets/identity/iris.svg" width="500" alt="RSI-Index five-colour project mark"></p>
+<p align="center"><img src="assets/identity/iris.svg" width="590" alt="RSI-Index five-colour project mark"></p>
 
 <h1 align="center">RSI-Index</h1>
 
@@ -20,11 +20,11 @@ The full design covers **13 benchmarks and 104 questions**. The six linked suite
 
 | Capability category | Packaged benchmarks | Other benchmarks in the design |
 |---|---|---|
-| <img src="assets/identity/horizon.svg" width="18" alt=""> [General Long-Horizon Tasks](tasks/general-long-horizon-tasks/) | [Terminal-Bench 2.1](docs/benchmarks/tb2.md) | RSI-Exam |
-| <img src="assets/identity/engineering.svg" width="18" alt=""> [AI for Engineering](tasks/ai-for-engineering/) | [OPT-Bench](docs/benchmarks/opt.md) | Frontier-Eng |
-| <img src="assets/identity/science.svg" width="18" alt=""> [AI for Science](tasks/ai-for-science/) | [Terminal-Bench-Science](docs/benchmarks/tbs.md) | ASI-Bench, NatureBench |
-| <img src="assets/identity/research.svg" width="18" alt=""> [AI for AI Research](tasks/ai-for-ai-research/) | [PaperBench](docs/benchmarks/pb.md) | PostTrainBench, MLS-Bench |
-| <img src="assets/identity/infrastructure.svg" width="18" alt=""> [AI for AI Infrastructure](tasks/ai-for-ai-infrastructure/) | [KernelBench-Verified](docs/benchmarks/kbv.md), [FlashInfer-Bench](docs/benchmarks/fib.md) | KernelGenBench |
+| <img src="assets/identity/horizon.svg" width="48" height="48" align="absmiddle" alt=""> [General Long-Horizon Tasks](tasks/general-long-horizon-tasks/) | [Terminal-Bench 2.1](docs/benchmarks/tb2.md) | RSI-Exam |
+| <img src="assets/identity/engineering.svg" width="48" height="48" align="absmiddle" alt=""> [AI for Engineering](tasks/ai-for-engineering/) | [OPT-Bench](docs/benchmarks/opt.md) | Frontier-Eng |
+| <img src="assets/identity/science.svg" width="48" height="48" align="absmiddle" alt=""> [AI for Science](tasks/ai-for-science/) | [Terminal-Bench-Science](docs/benchmarks/tbs.md) | ASI-Bench, NatureBench |
+| <img src="assets/identity/research.svg" width="48" height="48" align="absmiddle" alt=""> [AI for AI Research](tasks/ai-for-ai-research/) | [PaperBench](docs/benchmarks/pb.md) | PostTrainBench, MLS-Bench |
+| <img src="assets/identity/infrastructure.svg" width="48" height="48" align="absmiddle" alt=""> [AI for AI Infrastructure](tasks/ai-for-ai-infrastructure/) | [KernelBench-Verified](docs/benchmarks/kbv.md), [FlashInfer-Bench](docs/benchmarks/fib.md) | KernelGenBench |
 
 The [full task inventory](docs/taxonomy.md) gives the selected question count, hardware and research time for all 13 benchmarks.
 
