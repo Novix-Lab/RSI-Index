@@ -1,6 +1,6 @@
 <p align="right"><a href="README.md">English</a> · <b>简体中文</b></p>
 
-![RSI-Index 五类评测任务](assets/overview.svg)
+![RSI-Index 五类评测任务](assets/overview.png)
 
 # RSI-Index
 

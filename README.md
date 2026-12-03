@@ -1,6 +1,6 @@
 <p align="right"><b>English</b> · <a href="README.zh-CN.md">简体中文</a></p>
 
-![RSI-Index — five benchmark categories](assets/overview.svg)
+![RSI-Index — five benchmark categories](assets/overview.png)
 
 # RSI-Index
 
