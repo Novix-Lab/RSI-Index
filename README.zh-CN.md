@@ -7,9 +7,9 @@
 <p align="center"><strong>面向递归自我改进的大规模评测基础设施</strong></p>
 
 <p align="center">
-  <a href="docs/taxonomy.md"><img alt="6 benchmarks" src="assets/badges/suites.svg" height="25"></a>
-  <a href="tasks/"><img alt="48 tasks" src="assets/badges/tasks.svg" height="25"></a>
-  <img alt="7 models" src="assets/badges/models.svg" height="25">
+  <a href="docs/taxonomy.md"><img alt="13 个 benchmark" src="assets/badges/suites.svg" height="25"></a>
+  <a href="docs/taxonomy.md"><img alt="104 道题" src="assets/badges/tasks.svg" height="25"></a>
+  <img alt="7 个模型" src="assets/badges/models.svg" height="25">
 </p>
 <p align="center">
   <a href="docs/running.md"><img alt="Harbor task format" src="assets/badges/harbor.svg" height="25"></a>

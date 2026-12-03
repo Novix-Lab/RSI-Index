@@ -7,8 +7,8 @@
 <p align="center"><strong>Large-Scale Evaluation Infrastructure for Recursive Self-Improvement</strong></p>
 
 <p align="center">
-  <a href="docs/taxonomy.md"><img alt="6 benchmarks" src="assets/badges/suites.svg" height="25"></a>
-  <a href="tasks/"><img alt="48 tasks" src="assets/badges/tasks.svg" height="25"></a>
+  <a href="docs/taxonomy.md"><img alt="13 benchmarks" src="assets/badges/suites.svg" height="25"></a>
+  <a href="docs/taxonomy.md"><img alt="104 tasks" src="assets/badges/tasks.svg" height="25"></a>
   <img alt="7 models" src="assets/badges/models.svg" height="25">
 </p>
 <p align="center">
