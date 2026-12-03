@@ -14,11 +14,11 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--full", action="store_true", help="Also run the original scorer over all five instances")
     args = parser.parse_args()
-    rows, packages = load()
-    row = find(rows, "OPT-01", "Opus 5.5")
+    packages = load()
+    package = find(packages, "OPT-01")
     with tempfile.TemporaryDirectory() as tmp:
         work = Path(tmp) / "research"
-        task = unpack(row, packages[row["package_id"]], Path(tmp) / "task", require=True)
+        task = unpack(package, Path(tmp) / "task", require=True)
         tests = task / "tests"
         cmd = [sys.executable, "-B", str(tests / "workflow_np.py"), "--tests", str(tests), "--workspace", str(work)]
         env = dict(os.environ, HARBOR_VERIFIER_LOG_DIR=str(work / "logs/verifier"), PYTHONDONTWRITEBYTECODE="1")

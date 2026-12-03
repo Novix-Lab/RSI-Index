@@ -17,7 +17,7 @@ python scripts/tasks.py list-extra
 
 An existing release-format archive can be supplied with `--archive` instead of `--source`. It must contain regular file entries under `task/`. Use `--extract-as` if the adapter expects a specific directory name. A source directory is packaged with all its regular files.
 
-The helper writes `tasks/<category>/<benchmark>/<task>/<digest-prefix>.tgz`, updates the three directory indexes and registers its digest in `manifests/contributed-packages.json`. Add upstream details to the benchmark README and to [third-party notices](../THIRD_PARTY.md) when applicable. The study package catalog stays unchanged.
+The helper writes `tasks/<category>/<benchmark>/<task>/task.tgz`, updates the three directory indexes and registers its digest in `manifests/contributed-packages.json`. Add upstream details to the benchmark README and to [third-party notices](../THIRD_PARTY.md) when applicable. Each task has one download for all research models. To update a contributed task, run the same command with `--replace`. Git retains earlier revisions. The study package catalog stays unchanged.
 
 4. Test extraction with the complete path printed by `list-extra`. Provide an authorized `--asset-dir` if needed. Run the task's own verifier on a known candidate in its declared environment before reporting a successful run.
 

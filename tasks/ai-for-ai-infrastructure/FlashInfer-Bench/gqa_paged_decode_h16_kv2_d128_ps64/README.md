@@ -2,14 +2,12 @@
 
 FlashInfer-Bench · FIB-08 · 分页 GQA Decode（16Q/2KV头）
 
-Download a task package below.
+[Download the Harbor task](task.tgz) · [Runtime requirements](../../../../docs/running.md)
 
-| Model | Package revision |
-|---|---|
-| Opus 5.5 | [49ee2b573e9ea333](49ee2b573e9ea333.tgz) |
-| Sonnet 5.5 | [e42e44c48b8595ce](e42e44c48b8595ce.tgz) |
-| Qwen 3.8 Max | [ffee70f1c0484362](ffee70f1c0484362.tgz) |
-| DeepSeek V4.1 Flash | [ff268e48d26cc3d4](ff268e48d26cc3d4.tgz) |
-| Kimi K3 | [7f15a3cfff8ce1c5](7f15a3cfff8ce1c5.tgz) |
-| GPT-6-Astra | [38faecb93d060c92](38faecb93d060c92.tgz) |
-| GPT-6.1-Sol | [d493bfd22162f4cc](d493bfd22162f4cc.tgz) |
+Select the research model when launching the run. All models use this package.
+
+~~~bash
+python scripts/tasks.py unpack FIB-08 --out work
+~~~
+
+SHA-256: `ff268e48d26cc3d45a81a1284316b54d6ac5f849ac8dcb730b1edcbbf92ab0cb`

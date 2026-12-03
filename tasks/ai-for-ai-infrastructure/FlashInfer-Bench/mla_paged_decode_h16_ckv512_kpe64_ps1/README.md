@@ -2,14 +2,12 @@
 
 FlashInfer-Bench · FIB-03 · 分页 MLA Decode
 
-Download a task package below.
+[Download the Harbor task](task.tgz) · [Runtime requirements](../../../../docs/running.md)
 
-| Model | Package revision |
-|---|---|
-| Opus 5.5 | [60fbd2f3648b5d15](60fbd2f3648b5d15.tgz) |
-| Sonnet 5.5 | [8fa1f8092d754e89](8fa1f8092d754e89.tgz) |
-| Qwen 3.8 Max | [9a8995a10409e39e](9a8995a10409e39e.tgz) |
-| DeepSeek V4.1 Flash | [54d124d7ab67d653](54d124d7ab67d653.tgz) |
-| Kimi K3 | [6a51fdaad4b84ae3](6a51fdaad4b84ae3.tgz) |
-| GPT-6-Astra | [e9b7c5fcd49ba36a](e9b7c5fcd49ba36a.tgz) |
-| GPT-6.1-Sol | [fefa196da2a7bbf4](fefa196da2a7bbf4.tgz) |
+Select the research model when launching the run. All models use this package.
+
+~~~bash
+python scripts/tasks.py unpack FIB-03 --out work
+~~~
+
+SHA-256: `54d124d7ab67d6534c27c812ffa8662fbd878f4fb1f730da25f25723650c700d`

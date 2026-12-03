@@ -2,14 +2,12 @@
 
 KernelBench-Verified · KBV-10 · 矩阵乘法、除法与 GELU
 
-Download a task package below.
+[Download the Harbor task](task.tgz) · [Runtime requirements](../../../../docs/running.md)
 
-| Model | Package revision |
-|---|---|
-| Opus 5.5 | [ad61f27b83f19952](ad61f27b83f19952.tgz) |
-| Sonnet 5.5 | [4844e1d5bc4d44a8](4844e1d5bc4d44a8.tgz) |
-| Qwen 3.8 Max | [e0347755acf6dd07](e0347755acf6dd07.tgz) |
-| DeepSeek V4.1 Flash | [318eae63bc4273e8](318eae63bc4273e8.tgz) |
-| Kimi K3 | [c0771a7e3c5b7c42](c0771a7e3c5b7c42.tgz) |
-| GPT-6-Astra | [4543e57e132e1dff](4543e57e132e1dff.tgz) |
-| GPT-6.1-Sol | [942d40cfcfcac4c5](942d40cfcfcac4c5.tgz) |
+Select the research model when launching the run. All models use this package.
+
+~~~bash
+python scripts/tasks.py unpack KBV-10 --out work
+~~~
+
+SHA-256: `c0771a7e3c5b7c42733088df647909e04cf999dd9dcd7e8ba27e2a6f1348e271`

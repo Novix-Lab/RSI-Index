@@ -1,6 +1,5 @@
 """Verify, look up or extract RSI-Index Harbor tasks. Requires Python 3.11+."""
 import argparse
-import csv
 import hashlib
 import json
 import re
@@ -32,20 +31,19 @@ def relative(name):
 
 
 def load():
-    with (ROOT / "manifests/package-lookup.csv").open(encoding="utf-8", newline="") as stream:
-        rows = list(csv.DictReader(stream))
     entries = json.loads((ROOT / "manifests/packages.json").read_text(encoding="utf-8"))
     packages = {p["package_id"]: p for p in entries}
     if len(entries) != len(packages):
         raise ValueError("Duplicate package identifier")
-    return rows, packages
+    return packages
 
 
-def find(rows, task, model):
-    for row in rows:
-        if row["task"] == task.upper() and row["model"].casefold() == model.casefold():
-            return row
-    raise ValueError(f"No run for {task} and {model}")
+def find(packages, task):
+    key = task.casefold()
+    matches = [p for p in packages.values() if key in (p["task"].casefold(), p["task_name"].casefold())]
+    if len(matches) != 1:
+        raise ValueError(f"Unknown or ambiguous question: {task}. Use its study ID.")
+    return matches[0]
 
 
 def inspect(package, target=None, archive_path=None):
@@ -119,8 +117,8 @@ def restore(asset, target, source, fetch):
     return True
 
 
-def unpack(row, package, out, source=None, fetch=False, require=False):
-    name = relative(row["extract_as"])
+def unpack(package, out, source=None, fetch=False, require=False):
+    name = relative(package["extract_as"])
     if len(name.parts) != 1:
         raise ValueError("Invalid task root")
     out.mkdir(exist_ok=True, parents=True)
@@ -146,13 +144,9 @@ def additions():
     return json.loads((ROOT / "manifests/contributed-packages.json").read_text(encoding="utf-8"))
 
 
-def verify(rows, packages):
-    cells = {(r["task"], r["model"]) for r in rows}
-    counts = Counter(r["benchmark"] for r in rows)
-    if len(rows) != len(cells) or counts != {"OPT":70,"TB2":70,"TBS":56,"PB":35,"KBV":70,"FIB":35}:
-        raise ValueError("Release matrix mismatch")
-    if set(r["package_id"] for r in rows) != set(packages):
-        raise ValueError("Unbound package or missing package index")
+def verify(packages):
+    if len(packages) != 48 or len({p["task"] for p in packages.values()}) != 48:
+        raise ValueError("Expected 48 distinct study questions")
     taxonomy = json.loads((ROOT / "manifests/taxonomy.json").read_text(encoding="utf-8"))
     suites = [b for c in taxonomy for b in c["benchmarks"]]
     categories = {b["code"]: c["directory"] for c in taxonomy for b in c["benchmarks"] if b["packages_in_this_release"]}
@@ -160,11 +154,8 @@ def verify(rows, packages):
         raise ValueError("Benchmark taxonomy mismatch")
     expected = {b["code"]: b["tasks"] for b in suites if b["packages_in_this_release"]}
     suite_names = {b["code"]: b["name"] for b in suites if b["packages_in_this_release"]}
-    if counts != {bench: 7 * n for bench, n in expected.items()}:
-        raise ValueError("Release coverage differs from taxonomy")
-    models = {r["model"] for r in rows}
-    if len(models) != 7 or any({m for t, m in cells if t == task} != models for task, _ in cells):
-        raise ValueError("Incomplete model coverage")
+    if Counter(p["benchmark"] for p in packages.values()) != expected:
+        raise ValueError("Package coverage differs from taxonomy")
     extra = additions()
     base_paths = {p["path"] for p in packages.values()}
     extra_paths = {p["path"] for p in extra}
@@ -177,7 +168,7 @@ def verify(rows, packages):
         parts = relative(p["path"]).parts
         c, b, t = p["category"], p["benchmark"], p["task_name"]
         if (c not in {x["directory"] for x in taxonomy} or owners.setdefault(b.casefold(), c) != c
-                or parts != ("tasks", c, b, t, p["sha256"][:16] + ".tgz")
+                or parts != ("tasks", c, b, t, "task.tgz")
                 or len(relative(p["extract_as"]).parts) != 1):
             raise ValueError("Invalid contributed package registration")
         for depth in (2, 3, 4):
@@ -190,8 +181,12 @@ def verify(rows, packages):
         if len(relative(name).parts) != 1 or re.fullmatch(r"[A-Za-z0-9]+-[0-9]+", name):
             raise ValueError("Expected a task name for the directory")
         folder = Path("tasks", categories[p["benchmark"]], suite_names[p["benchmark"]], name)
-        if p["path"] != (folder / (p["sha256"][:16] + ".tgz")).as_posix():
+        if p["path"] != (folder / "task.tgz").as_posix():
             raise ValueError("Archive path does not match task name")
+        if p["package_id"] != "/".join((categories[p["benchmark"]], p["benchmark"], p["task"], p["sha256"][:16])):
+            raise ValueError("Archive identifier does not match the selected package")
+        if len(relative(p["extract_as"]).parts) != 1:
+            raise ValueError("Invalid task extraction directory")
         if task_dirs.setdefault(p["task"], folder) != folder:
             raise ValueError("Task has multiple directory names")
     directories = set(task_dirs.values())
@@ -200,16 +195,9 @@ def verify(rows, packages):
     for folder in directories | {d.parent for d in directories} | {d.parent.parent for d in directories}:
         if not (ROOT / folder / "README.md").is_file():
             raise ValueError(f"Missing directory index at {folder}")
-    for row in rows:
-        p = packages[row["package_id"]]
-        expected_id = "/".join((categories[row["benchmark"]], row["benchmark"], row["task"], p["sha256"][:16]))
-        if p["package_id"] != expected_id or row["category"] != categories[row["benchmark"]]:
-            raise ValueError("Archive taxonomy or digest prefix mismatch")
-        if (p["benchmark"], p["task"]) != (row["benchmark"], row["task"]):
-            raise ValueError(f"Task binding mismatch: {row['task']}")
     for p in packages.values():
         inspect(p)
-    print(f"Verified {len(rows)} model-task mappings and {len(packages)} public package revisions.")
+    print(f"Verified {len(packages)} task packages.")
     if extra:
         print(f"Verified {len(extra)} additional package revisions outside the original study.")
 
@@ -230,16 +218,15 @@ def main():
     for action in ("show", "unpack"):
         cmd = sub.add_parser(action)
         cmd.add_argument("task")
-        cmd.add_argument("--model", required=True)
         if action == "unpack":
             cmd.add_argument("--out", type=Path, required=True)
             cmd.add_argument("--asset-dir", type=Path)
             cmd.add_argument("--fetch", action="store_true")
             cmd.add_argument("--require-assets", action="store_true")
     args = parser.parse_args()
-    rows, packages = load()
+    packages = load()
     if args.command == "verify":
-        verify(rows, packages)
+        verify(packages)
     elif args.command == "list-extra":
         for p in additions():
             print(p["path"])
@@ -247,18 +234,17 @@ def main():
         p = next((x for x in additions() if x["path"] == args.path), None)
         if p is None:
             parser.error("Unknown additional package. Use list-extra to see registered paths.")
-        print(unpack(p, p, args.out, args.asset_dir, args.fetch, args.require_assets))
+        print(unpack(p, args.out, args.asset_dir, args.fetch, args.require_assets))
     elif args.command == "list":
-        for row in rows:
-            if not args.bench or args.bench == row["benchmark"]:
-                print(row["task"],row["model"],row["package_id"],sep="\t")
+        for p in sorted(packages.values(), key=lambda p: p["task"]):
+            if not args.bench or args.bench == p["benchmark"]:
+                print(p["task"], p["task_name"], p["path"], sep="\t")
     else:
-        row = find(rows, args.task, args.model)
-        package = packages[row["package_id"]]
+        package = find(packages, args.task)
         if args.command == "show":
-            print(json.dumps({"lookup":row,"package":package},indent=2,ensure_ascii=False))
+            print(json.dumps(package, indent=2, ensure_ascii=False))
         else:
-            print(unpack(row,package,args.out,args.asset_dir,args.fetch,args.require_assets))
+            print(unpack(package,args.out,args.asset_dir,args.fetch,args.require_assets))
 
 
 if __name__ == "__main__":

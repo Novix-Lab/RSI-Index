@@ -19,7 +19,7 @@
 
 <p align="center"><a href="tasks/">Browse tasks</a> &nbsp; / &nbsp; <a href="#quick-start">Run an example</a> &nbsp; / &nbsp; <a href="assets/overview.png">Study overview</a></p>
 
-[Package catalog](manifests/packages.json)
+How far can an agent improve its first attempt within a fixed research budget? This release provides [48 Harbor packages](manifests/packages.json) across six suites, one per task. Choose the research model when launching the run.
 
 <p align="center">
   <picture>
@@ -49,18 +49,22 @@ The [full task inventory](docs/taxonomy.md) gives the selected question count, h
 From the repository root, use Python 3.11 or later. The following commands need only the standard library.
 
 ~~~bash
-python scripts/tasks.py show OPT-01 --model "Opus 5.5"
-python scripts/tasks.py unpack OPT-01 --model "Opus 5.5" --out work --require-assets
+python scripts/tasks.py show OPT-01
+python scripts/tasks.py unpack OPT-01 --out work --require-assets
 python scripts/smoke.py --full
 ~~~
 
 The demonstration checks that the original OPT-01 scorer completes all five instances using a one-vertex candidate.
 
+## Task packages
+
+Download `task.tgz` from a question directory or unpack it by study ID or task name. The [package catalog](manifests/packages.json) records the chosen revision and its source. See [runtime requirements](docs/running.md) for external assets and hardware.
+
 ## Repository
 
 | Location | Contents |
 |---|---|
-| [tasks](tasks/) | Harbor packages organized by category, benchmark, question and revision |
+| [tasks](tasks/) | Harbor packages organized by category, benchmark and question |
 | [manifests](manifests/) | Package catalogs, archive checksums and benchmark classification |
 | [docs/benchmarks](docs/benchmarks/) | Question directories and benchmark-specific scoring notes |
 | [scripts](scripts/) | Package inspection, verification, extraction and the OPT-01 scoring example |

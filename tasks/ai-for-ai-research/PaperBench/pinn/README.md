@@ -2,14 +2,12 @@
 
 PaperBench · PB-05 · PINN训练：损失景观与二阶优化
 
-Download a task package below.
+[Download the Harbor task](task.tgz) · [Runtime requirements](../../../../docs/running.md)
 
-| Model | Package revision |
-|---|---|
-| Opus 5.5 | [ea6a00f141e373dc](ea6a00f141e373dc.tgz) |
-| Qwen 3.8 Max | [a10d5dcfc2b2d7a1](a10d5dcfc2b2d7a1.tgz) |
-| DeepSeek V4.1 Flash | [6c6132e8d9482d5e](6c6132e8d9482d5e.tgz) |
-| Kimi K3 | [5361014f4dfc3242](5361014f4dfc3242.tgz) |
-| GPT-6-Astra | [d584de28a6c2c409](d584de28a6c2c409.tgz) |
-| GPT-6.1-Sol | [a816f9da0502168a](a816f9da0502168a.tgz) |
-| Sonnet 5.5 | [a9b251f00ac046ef](a9b251f00ac046ef.tgz) |
+Select the research model when launching the run. All models use this package.
+
+~~~bash
+python scripts/tasks.py unpack PB-05 --out work
+~~~
+
+SHA-256: `6c6132e8d9482d5e66fc888780b6c01a14506b6a5e60c1a4eea392b3fa0d6383`

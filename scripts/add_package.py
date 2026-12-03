@@ -61,6 +61,7 @@ def main():
     inp = cli.add_mutually_exclusive_group(required=True)
     inp.add_argument("--source", type=Path, help="Directory containing task.toml")
     inp.add_argument("--archive", type=Path, help="Existing release-format .tgz with regular files under task/")
+    cli.add_argument("--replace", action="store_true", help="Replace an already registered contributed package in place")
     cli.add_argument("--extract-as", default="task", help="Directory name required by the adapter when unpacked")
     args = cli.parse_args()
     cat, bench, title, slug = map(component, (args.category, args.bench, args.task, args.extract_as))
@@ -81,8 +82,11 @@ def main():
         else:
             archive = args.archive
         digest = file_hash(archive)
-        dst = folder / (digest[:16] + ".tgz")
+        dst = folder / "task.tgz"
         rel = dst.relative_to(ROOT).as_posix()
+        baseline = json.loads((ROOT / "manifests/packages.json").read_text(encoding="utf-8"))
+        if any(x["path"].casefold() == rel.casefold() for x in baseline):
+            cli.error("This question already has an original-study package in the main catalog")
         with tarfile.open(archive, "r:gz") as tar:
             members = tar.getmembers()
             if any(not m.isfile() for m in members):
@@ -97,14 +101,23 @@ def main():
             if entry["path"] == rel and entry == p and dst.is_file() and file_hash(dst) == digest:
                 print("Already registered:", rel)
                 return
-        if dst.exists() or any(x["path"].casefold() == rel.casefold() for x in catalog):
-            cli.error("The destination already exists with another registration")
+        prior = next((x for x in catalog if x["path"].casefold() == rel.casefold()), None)
+        if prior or dst.exists():
+            if not (args.replace and prior and prior["path"] == rel and dst.is_file() and file_hash(dst) == prior["sha256"]):
+                cli.error("Use --replace to update an intact, registered contributed package")
         folder.mkdir(parents=True, exist_ok=True)
-        with archive.open("rb") as src, dst.open("xb") as target:
-            shutil.copyfileobj(src, target)
+        if prior:
+            with tempfile.TemporaryDirectory(dir=folder) as stage:
+                tmpfile = Path(stage) / "task.tgz"
+                shutil.copyfile(archive, tmpfile)
+                tmpfile.replace(dst)
+            catalog.remove(prior)
+        else:
+            with archive.open("rb") as src, dst.open("xb") as target:
+                shutil.copyfileobj(src, target)
         append_index(folder.parent.parent / "README.md", categories[cat], bench, quote(bench, safe="") + "/")
         append_index(folder.parent / "README.md", bench, title, quote(title, safe="") + "/")
-        append_index(folder / "README.md", title, digest[:16], dst.name)
+        append_index(folder / "README.md", title, "Download the Harbor task", dst.name)
         catalog.append(p)
         dest = ROOT / "manifests/contributed-packages.json"
         updated = json.dumps(sorted(catalog, key=lambda x: x["path"]), indent=2, ensure_ascii=False) + "\n"

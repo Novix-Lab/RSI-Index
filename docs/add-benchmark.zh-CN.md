@@ -43,12 +43,12 @@ python scripts/add_package.py --category general-long-horizon-tasks --bench "RSI
 
 | 路径 | 谁来填写 |
 |---|---|
-| `tasks/<分类>/<benchmark 全名>/<题目名>/<SHA-256 前16位>.tgz` | 脚本写入题包 |
+| `tasks/<分类>/<benchmark 全名>/<题目名>/task.tgz` | 脚本写入题包 |
 | 上述分类、benchmark、题目目录下各自的 `README.md` | 脚本添加导航链接。你可以在 benchmark 页补充来源、硬件和评分方法 |
 | `manifests/contributed-packages.json` | 脚本登记文件路径、完整 SHA-256、大小、文件数、外置资产数和解包目录名 |
 | `THIRD_PARTY.md`、`licenses/` | 引入新上游或新许可时，由贡献者补充来源和适用的许可文件 |
 
-相同归档重复登记不会增加一行。一个 benchmark 有多道题时，每题执行一次。原题包清单 `manifests/packages.json` 保持不变。
+每题只有一个 `task.tgz`。运行时由用户指定研究模型。相同归档重复登记不会增加一行。更新已登记的贡献题包时，同一命令加 `--replace`，Git 会保留旧版历史。一个 benchmark 有多道题时，每题执行一次。原题包清单 `manifests/packages.json` 保持不变。
 
 ## 4. 校验、试解包并推送
 

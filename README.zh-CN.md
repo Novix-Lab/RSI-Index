@@ -19,7 +19,7 @@
 
 <p align="center"><a href="tasks/">浏览题包</a> &nbsp;·&nbsp; <a href="#本地验证一个题包">运行示例</a> &nbsp;·&nbsp; <a href="assets/overview.png">设计全图</a></p>
 
-[题包清单](manifests/packages.json)
+在固定研究预算内，智能体能怎样改进自己的第一版解法？本次发布六个 benchmark 的 [48 份题包](manifests/packages.json)，每道题一份。启动任务时自行指定研究模型。
 
 <p align="center">
   <picture>
@@ -47,9 +47,15 @@
 在仓库根目录运行以下命令。示例使用 Python 3.11 及以上版本的标准库。
 
 ~~~bash
-python scripts/tasks.py show OPT-01 --model "Opus 5.5"
-python scripts/tasks.py unpack OPT-01 --model "Opus 5.5" --out work --require-assets
+python scripts/tasks.py show OPT-01
+python scripts/tasks.py unpack OPT-01 --out work --require-assets
 python scripts/smoke.py --full
 ~~~
 
 示例向 OPT-01 的五个实例分别提交一个单顶点候选解，检查原评分器能否完成验证。
+
+## 题包
+
+在题目目录中下载 `task.tgz`，或用题号、题目名解包。评分所需资源见[运行条件](docs/running.md)。每道题当前选用的版本和来源列在[题包清单](manifests/packages.json)中。
+
+[第三方来源与许可](THIRD_PARTY.md) · [如何贡献新的 benchmark 题包](docs/add-benchmark.zh-CN.md)
