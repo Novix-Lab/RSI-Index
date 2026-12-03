@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="346" viewBox="0 0 760 346" lang="zh-CN" role="img" aria-labelledby="cover-title cover-desc">
+  <title id="cover-title">RSI-Index · 五类评测能力</title>
+  <desc id="cover-desc">通用长程任务、工程、科学研究、AI 研究、AI 基础设施.</desc>
+  <defs>
+    <linearGradient id="horizon-face" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#B9E2F2"/><stop offset=".94" stop-color="#7ABDE3"/></linearGradient>
+    <linearGradient id="engineering-face" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#B8EBD8"/><stop offset=".94" stop-color="#70C9B0"/></linearGradient>
+    <linearGradient id="science-face" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#FFE2A9"/><stop offset=".94" stop-color="#F6BB6E"/></linearGradient>
+    <linearGradient id="research-face" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#E3D6F8"/><stop offset=".94" stop-color="#BBA4E9"/></linearGradient>
+    <linearGradient id="infrastructure-face" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#FFD7E1"/><stop offset=".94" stop-color="#F4A4BC"/></linearGradient>
+  </defs>
+  <style>
+    .wordmark{font:600 11px 'Segoe UI',Arial,sans-serif;letter-spacing:2.1px;fill:#456075}
+    .rail{fill:none;stroke:#90A6B6;stroke-width:1}
+    .serial{font:600 2.34px 'Segoe UI',Arial,sans-serif;letter-spacing:.27px;font-variant-numeric:tabular-nums}
+    .key{font-weight:600;letter-spacing:.25px}.prefix{font-weight:500}
+    .domain{font-weight:700;letter-spacing:-.10px}
+    @media(prefers-color-scheme:dark){.wordmark{fill:#D8E7EF}.rail{stroke:#7E96AD}}
+  </style>
+  <g class="rail"><path d="M12 174h87l21-13h27m468 0h25l21 13h87"/><circle cx="149" cy="161" r="2.1"/><circle cx="613" cy="161" r="2.1"/></g>
+  <g class="wordmark" text-anchor="middle"><text x="57" y="163">NOVIX LAB</text><text x="701" y="163">FIVE DOMAINS</text></g>
+  <g transform="translate(173 68) rotate(-5 196 115) scale(2.78)">
+    <path d="M93 0h45v44" fill="none" stroke="#8C9DAA" stroke-width=".46" stroke-dasharray="1.45 1.75"/>
+    <g id="piece-horizon">
+      <title>通用长程任务</title>
+      <path d="M0 0 L46 0 L46 17.6 C46 20.24 44 19.36 41.6 17.82 C33 13.64 33 30.36 41.6 26.18 C44 24.64 46 23.76 46 26.4 L46 44 L27.6 44 C24.84 44 25.76 42 27.37 39.6 C31.74 31 14.26 31 18.63 39.6 C20.24 42 21.16 44 18.4 44 L0 44 L0 0 Z" transform="translate(0 1.45)" fill="#518CAE" stroke="#518CAE" stroke-width=".67" stroke-linejoin="round"/>
+      <path d="M0 0 L46 0 L46 17.6 C46 20.24 44 19.36 41.6 17.82 C33 13.64 33 30.36 41.6 26.18 C44 24.64 46 23.76 46 26.4 L46 44 L27.6 44 C24.84 44 25.76 42 27.37 39.6 C31.74 31 14.26 31 18.63 39.6 C20.24 42 21.16 44 18.4 44 L0 44 L0 0 Z" fill="url(#horizon-face)" stroke="#F8FCFD" stroke-width=".67" stroke-linejoin="round"/>
+      <g fill="#15374D" font-family="'Segoe UI','Microsoft YaHei','Noto Sans CJK SC',Arial,sans-serif">
+        <g opacity=".52" aria-hidden="true">
+          <path d="M2.8 4.6499999999999995h2.3" fill="none" stroke="#15374D" stroke-width=".35"/>
+          <text x="6" y="5.3" class="serial" >01</text>
+        </g>
+        <g transform="translate(14.05 4.949999999999999) scale(0.5208333333333334)"><rect x="1" y="1" width="22" height="22" rx="4.7" fill="#1B1D32" stroke="#41445D" stroke-width=".8"/>
+  <path d="M4.8 2.4h7.3" stroke="#68DBEE" stroke-width=".65" opacity=".38" stroke-linecap="round"/>
+  <g fill="none" stroke="#68DBEE" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M4.3 17.6c1.8-3.6 3.4-5.7 5.5-5.1 2.2.7 1.2 4.9 4 4.7 1.7-.1 2.9-2.1 3.2-4" stroke-dasharray="1.5 2"/>
+  <circle cx="4.6" cy="17.5" r="1.25" fill="#C5F7FD" stroke="none"/>
+  <path d="M15.7 13.4V5.1m.1.2 4.1 1.3-4.1 2.5" fill="#68DBEE"/>
+  </g></g>
+        <g text-anchor="middle">
+          <text x="20.3" y="23.6" class="key" font-size="3.25">LONG-HORIZON</text>
+          <text x="20.3" y="31.5" class="domain" font-size="5.5">通用长程任务</text>
+        </g>
+      </g>
+    </g>
+    <g id="piece-engineering">
+      <title>工程</title>
+      <path d="M46 0 L92 0 L92 17.6 C92 20.24 94 19.36 96.4 17.82 C105 13.64 105 30.36 96.4 26.18 C94 24.64 92 23.76 92 26.4 L92 44 L69 44 L46 44 L46 26.4 C46 23.76 44 24.64 41.6 26.18 C33 30.36 33 13.64 41.6 17.82 C44 19.36 46 20.24 46 17.6 L46 0 Z" transform="translate(0 1.45)" fill="#388F81" stroke="#388F81" stroke-width=".67" stroke-linejoin="round"/>
+      <path d="M46 0 L92 0 L92 17.6 C92 20.24 94 19.36 96.4 17.82 C105 13.64 105 30.36 96.4 26.18 C94 24.64 92 23.76 92 26.4 L92 44 L69 44 L46 44 L46 26.4 C46 23.76 44 24.64 41.6 26.18 C33 30.36 33 13.64 41.6 17.82 C44 19.36 46 20.24 46 17.6 L46 0 Z" fill="url(#engineering-face)" stroke="#F8FCFD" stroke-width=".67" stroke-linejoin="round"/>
+      <g fill="#123C36" font-family="'Segoe UI','Microsoft YaHei','Noto Sans CJK SC',Arial,sans-serif">
+        <g opacity=".52" aria-hidden="true">
+          <path d="M48.8 4.6499999999999995h2.3" fill="none" stroke="#123C36" stroke-width=".35"/>
+          <text x="52" y="5.3" class="serial" >02</text>
+        </g>
+        <g transform="translate(62.75 4.949999999999999) scale(0.5208333333333334)"><rect x="1" y="1" width="22" height="22" rx="4.7" fill="#1B1D32" stroke="#41445D" stroke-width=".8"/>
+  <path d="M4.8 2.4h7.3" stroke="#6CE2B3" stroke-width=".65" opacity=".38" stroke-linecap="round"/>
+  <g fill="none" stroke="#6CE2B3" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M8.8 4.8a4 4 0 0 1 4.4 5.5l5.4 5.3a2.2 2.2 0 1 1-3.1 3.1l-5.4-5.4a4.1 4.1 0 0 1-5.4-5.2l2.7 2.4 2.7-2.7-2.5-2.7Z" fill="#6CE2B3" fill-opacity=".15"/>
+  <path d="m12.6 12.6 3.3 3.3" stroke="#CCF9E7" stroke-width=".85"/>
+  <circle cx="17.1" cy="17.2" r=".65" fill="#CCF9E7" stroke="none"/>
+  </g></g>
+        <g text-anchor="middle">
+          <text x="69" y="23.6" class="key" font-size="3.25">ENGINEERING</text>
+          <text x="69" y="31.5" class="domain" font-size="6.1">工程</text>
+        </g>
+      </g>
+    </g>
+    <g id="piece-research">
+      <title>AI 研究</title>
+      <path d="M0 44 L18.4 44 C21.16 44 20.24 42 18.63 39.6 C14.26 31 31.74 31 27.37 39.6 C25.76 42 24.84 44 27.6 44 L46 44 L69 44 L69 61.6 C69 64.24 67 63.36 64.6 61.82 C56 57.64 56 74.36 64.6 70.18 C67 68.64 69 67.76 69 70.4 L69 88 L0 88 L0 44 Z" transform="translate(0 1.45)" fill="#8C73B2" stroke="#8C73B2" stroke-width=".67" stroke-linejoin="round"/>
+      <path d="M0 44 L18.4 44 C21.16 44 20.24 42 18.63 39.6 C14.26 31 31.74 31 27.37 39.6 C25.76 42 24.84 44 27.6 44 L46 44 L69 44 L69 61.6 C69 64.24 67 63.36 64.6 61.82 C56 57.64 56 74.36 64.6 70.18 C67 68.64 69 67.76 69 70.4 L69 88 L0 88 L0 44 Z" fill="url(#research-face)" stroke="#F8FCFD" stroke-width=".67" stroke-linejoin="round"/>
+      <g fill="#36264F" font-family="'Segoe UI','Microsoft YaHei','Noto Sans CJK SC',Arial,sans-serif">
+        <g opacity=".52" aria-hidden="true">
+          <path d="M2.8 49.35h2.3" fill="none" stroke="#36264F" stroke-width=".35"/>
+          <text x="6" y="50" class="serial" >04</text>
+        </g>
+        <g transform="translate(10 58.8) scale(0.5583333333333333)"><rect x="1" y="1" width="22" height="22" rx="4.7" fill="#1B1D32" stroke="#41445D" stroke-width=".8"/>
+  <path d="M4.8 2.4h7.3" stroke="#BBA3FF" stroke-width=".65" opacity=".38" stroke-linecap="round"/>
+  <g fill="none" stroke="#BBA3FF" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+  <path d="m5.5 9.2 5.7 3.1 5.9-6M11.2 12.3l6.8 4m-6.8-4-4.6 5.8"/>
+  <g fill="#BBA3FF" stroke="none"><circle cx="5.5" cy="9.2" r="1.6"/><circle cx="17.1" cy="6.3" r="1.75"/><circle cx="18" cy="16.3" r="1.7"/><circle cx="6.6" cy="18.1" r="1.6"/></g>
+  <circle cx="11.2" cy="12.3" r="2.1" fill="#29243F" stroke="#EADDFF"/>
+  </g></g>
+        <g text-anchor="start">
+          <text x="26.5" y="63.9" class="key" font-size="3.1">AI RESEARCH</text>
+          <text x="26.5" y="72" class="domain" font-size="6.3">AI 研究</text>
+        </g>
+      </g>
+    </g>
+    <g id="piece-infrastructure">
+      <title>AI 基础设施</title>
+      <path d="M69 44 L92 44 L110.4 44 C113.16 44 112.24 46 110.63 48.4 C106.26 57 123.74 57 119.37 48.4 C117.76 46 116.84 44 119.6 44 L138 44 L138 88 L69 88 L69 70.4 C69 67.76 67 68.64 64.6 70.18 C56 74.36 56 57.64 64.6 61.82 C67 63.36 69 64.24 69 61.6 L69 44 Z" transform="translate(0 1.45)" fill="#B87992" stroke="#B87992" stroke-width=".67" stroke-linejoin="round"/>
+      <path d="M69 44 L92 44 L110.4 44 C113.16 44 112.24 46 110.63 48.4 C106.26 57 123.74 57 119.37 48.4 C117.76 46 116.84 44 119.6 44 L138 44 L138 88 L69 88 L69 70.4 C69 67.76 67 68.64 64.6 70.18 C56 74.36 56 57.64 64.6 61.82 C67 63.36 69 64.24 69 61.6 L69 44 Z" fill="url(#infrastructure-face)" stroke="#F8FCFD" stroke-width=".67" stroke-linejoin="round"/>
+      <g fill="#4D2939" font-family="'Segoe UI','Microsoft YaHei','Noto Sans CJK SC',Arial,sans-serif">
+        <g opacity=".52" aria-hidden="true">
+          <path d="M71.8 49.35h2.3" fill="none" stroke="#4D2939" stroke-width=".35"/>
+          <text x="75" y="50" class="serial" >05</text>
+        </g>
+        <g transform="translate(79.39999999999999 58.8) scale(0.5583333333333333)"><rect x="1" y="1" width="22" height="22" rx="4.7" fill="#1B1D32" stroke="#41445D" stroke-width=".8"/>
+  <path d="M4.8 2.4h7.3" stroke="#FF8ABC" stroke-width=".65" opacity=".38" stroke-linecap="round"/>
+  <g fill="none" stroke="#FF8ABC" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M9 4.5v2m3-2v2m3-2v2m-6 11v2m3-2v2m3-2v2M4.5 9h2m-2 3h2m-2 3h2m11-6h2m-2 3h2m-2 3h2"/>
+  <rect x="6.8" y="6.8" width="10.4" height="10.4" rx="2" fill="#382337"/>
+  <rect x="9.6" y="9.6" width="4.8" height="4.8" rx=".9" fill="#FF8ABC" stroke="none"/>
+  <path d="M9.6 8.4h.8" stroke="#FFDAEA" stroke-width=".8"/>
+  </g></g>
+        <g text-anchor="start">
+          <text x="95.89999999999999" y="63.9" class="key" font-size="3.1">AI INFRASTRUCTURE</text>
+          <text x="95.89999999999999" y="72" class="domain" font-size="6.3">AI 基础设施</text>
+        </g>
+      </g>
+    </g>
+    <g id="piece-science" transform="translate(10 -13) rotate(9 113 20)">
+      <title>科学研究</title>
+      <path d="M92 0 L138 0 L138 44 L119.6 44 C116.84 44 117.76 46 119.37 48.4 C123.74 57 106.26 57 110.63 48.4 C112.24 46 113.16 44 110.4 44 L92 44 L92 26.4 C92 23.76 94 24.64 96.4 26.18 C105 30.36 105 13.64 96.4 17.82 C94 19.36 92 20.24 92 17.6 L92 0 Z" transform="translate(0 1.45)" fill="#B98648" stroke="#B98648" stroke-width=".67" stroke-linejoin="round"/>
+      <path d="M92 0 L138 0 L138 44 L119.6 44 C116.84 44 117.76 46 119.37 48.4 C123.74 57 106.26 57 110.63 48.4 C112.24 46 113.16 44 110.4 44 L92 44 L92 26.4 C92 23.76 94 24.64 96.4 26.18 C105 30.36 105 13.64 96.4 17.82 C94 19.36 92 20.24 92 17.6 L92 0 Z" fill="url(#science-face)" stroke="#F8FCFD" stroke-width=".67" stroke-linejoin="round"/>
+      <g fill="#4C3421" font-family="'Segoe UI','Microsoft YaHei','Noto Sans CJK SC',Arial,sans-serif">
+        <g opacity=".52" aria-hidden="true">
+          <path d="M94.8 4.6499999999999995h2.3" fill="none" stroke="#4C3421" stroke-width=".35"/>
+          <text x="98" y="5.3" class="serial" >03</text>
+        </g>
+        <g transform="translate(109.15 4.949999999999999) scale(0.5208333333333334)"><rect x="1" y="1" width="22" height="22" rx="4.7" fill="#1B1D32" stroke="#41445D" stroke-width=".8"/>
+  <path d="M4.8 2.4h7.3" stroke="#FFC46B" stroke-width=".65" opacity=".38" stroke-linecap="round"/>
+  <g fill="none" stroke="#FFC46B" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+  <ellipse cx="12" cy="12" rx="7.8" ry="3.15" transform="rotate(-37 12 12)"/>
+  <ellipse cx="12" cy="12" rx="7.8" ry="3.15" transform="rotate(37 12 12)"/>
+  <circle cx="12" cy="12" r="1.25" fill="#FFEAC0" stroke="none"/>
+  <circle cx="17.6" cy="7.3" r="1.05" fill="#FFEAC0" stroke="none"/>
+  </g></g>
+        <g text-anchor="middle">
+          <text x="115.4" y="23.6" class="key" font-size="3.25">SCIENCE</text>
+          <text x="115.4" y="31.5" class="domain" font-size="6.1">科学研究</text>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

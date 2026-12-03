@@ -1,6 +1,11 @@
 <p align="right"><sub><b>English</b> · <a href="README.zh-CN.md">简体中文</a></sub></p>
 
-<p align="center"><img src="assets/identity/puzzle.svg" width="575" alt="RSI-Index five-piece puzzle"></p>
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/identity/puzzle-mobile.svg">
+    <img src="assets/identity/puzzle.svg" width="760" alt="RSI-Index puzzle: General Long-Horizon Tasks, AI for Engineering, AI for Science, AI for AI Research, AI for AI Infrastructure.">
+  </picture>
+</p>
 
 <h1 align="center">RSI-Index</h1>
 

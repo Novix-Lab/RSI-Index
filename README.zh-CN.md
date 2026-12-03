@@ -1,6 +1,11 @@
 <p align="right"><sub><a href="README.md">English</a> · <b>简体中文</b></sub></p>
 
-<p align="center"><img src="assets/identity/puzzle.svg" width="575" alt="RSI-Index 五色拼图"></p>
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/identity/puzzle-zh-mobile.svg">
+    <img src="assets/identity/puzzle-zh.svg" width="760" alt="RSI-Index 五色拼图：通用长程任务、工程、科学研究、AI 研究和 AI 基础设施。">
+  </picture>
+</p>
 
 <h1 align="center">RSI-Index</h1>
 
