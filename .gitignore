@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+work/
+.env
+.env.*
+.DS_Store
+
+# Keep local experiment outputs out of the release.
+/manifests/runs.csv
+/results/
+/local-runs/
+experiment_log.md
+trajectory.jsonl
+logs/verifier/

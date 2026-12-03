@@ -1,0 +1,337 @@
+benchmark,task,category,model,package_id,extract_as
+FIB,FIB-03,ai-for-ai-infrastructure,Opus 5.5,ai-for-ai-infrastructure/FIB/FIB-03/60fbd2f3648b5d15,bench60-run-20261026-114327-8d40b7f5-fib-03-a0004
+FIB,FIB-03,ai-for-ai-infrastructure,Sonnet 5.5,ai-for-ai-infrastructure/FIB/FIB-03/8fa1f8092d754e89,bench60-run-20261027-113105-6cf67bd4-fib-03-a0003
+FIB,FIB-03,ai-for-ai-infrastructure,Qwen 3.8 Max,ai-for-ai-infrastructure/FIB/FIB-03/9a8995a10409e39e,bench60-run-20261027-130342-66bea83e-fib-03-a0004
+FIB,FIB-03,ai-for-ai-infrastructure,DeepSeek V4.1 Flash,ai-for-ai-infrastructure/FIB/FIB-03/54d124d7ab67d653,bench60-run-20261031-204814-2834783d-fib-03-a0002
+FIB,FIB-03,ai-for-ai-infrastructure,Kimi K3,ai-for-ai-infrastructure/FIB/FIB-03/6a51fdaad4b84ae3,bench60-run-20261027-130559-c3f543a7-fib-03-a0003
+FIB,FIB-03,ai-for-ai-infrastructure,GPT-6-Astra,ai-for-ai-infrastructure/FIB/FIB-03/e9b7c5fcd49ba36a,bench60-run-20261027-120409-80f9f050-fib-03-a0003
+FIB,FIB-03,ai-for-ai-infrastructure,GPT-6.1-Sol,ai-for-ai-infrastructure/FIB/FIB-03/fefa196da2a7bbf4,bench60-run-20261027-124943-5d4b105e-fib-03-a0003
+FIB,FIB-04,ai-for-ai-infrastructure,Opus 5.5,ai-for-ai-infrastructure/FIB/FIB-04/4cf131eefc7356bf,bench60-run-20261026-114327-8d40b7f5-fib-04-a0006
+FIB,FIB-04,ai-for-ai-infrastructure,Sonnet 5.5,ai-for-ai-infrastructure/FIB/FIB-04/f9ee3e0885befea4,bench60-run-20261027-113105-6cf67bd4-fib-04-a0004
+FIB,FIB-04,ai-for-ai-infrastructure,Qwen 3.8 Max,ai-for-ai-infrastructure/FIB/FIB-04/ee5960f39952468a,bench60-run-20261027-130342-66bea83e-fib-04-a0006
+FIB,FIB-04,ai-for-ai-infrastructure,DeepSeek V4.1 Flash,ai-for-ai-infrastructure/FIB/FIB-04/a74c6b035881d695,bench60-run-20261031-204814-2834783d-fib-04-a0002
+FIB,FIB-04,ai-for-ai-infrastructure,Kimi K3,ai-for-ai-infrastructure/FIB/FIB-04/074242d36e0f222e,bench60-run-20261027-130559-c3f543a7-fib-04-a0006
+FIB,FIB-04,ai-for-ai-infrastructure,GPT-6-Astra,ai-for-ai-infrastructure/FIB/FIB-04/d77fdee9c64f4a26,bench60-run-20261027-120409-80f9f050-fib-04-a0004
+FIB,FIB-04,ai-for-ai-infrastructure,GPT-6.1-Sol,ai-for-ai-infrastructure/FIB/FIB-04/d28651849c2362aa,bench60-run-20261027-124943-5d4b105e-fib-04-a0003
+FIB,FIB-07,ai-for-ai-infrastructure,Opus 5.5,ai-for-ai-infrastructure/FIB/FIB-07/1c3f586f64567ac8,bench60-run-20261026-114327-8d40b7f5-fib-07-a0005
+FIB,FIB-07,ai-for-ai-infrastructure,Sonnet 5.5,ai-for-ai-infrastructure/FIB/FIB-07/5d6c1bf42c390ea4,bench60-run-20261027-113105-6cf67bd4-fib-07-a0004
+FIB,FIB-07,ai-for-ai-infrastructure,Qwen 3.8 Max,ai-for-ai-infrastructure/FIB/FIB-07/f97f339ebf7ea1ab,bench60-run-20261027-130342-66bea83e-fib-07-a0005
+FIB,FIB-07,ai-for-ai-infrastructure,DeepSeek V4.1 Flash,ai-for-ai-infrastructure/FIB/FIB-07/27dc5fe1c77c230d,bench60-run-20261031-204814-2834783d-fib-07-a0002
+FIB,FIB-07,ai-for-ai-infrastructure,Kimi K3,ai-for-ai-infrastructure/FIB/FIB-07/51d618d13145bc24,bench60-run-20261027-130559-c3f543a7-fib-07-a0004
+FIB,FIB-07,ai-for-ai-infrastructure,GPT-6-Astra,ai-for-ai-infrastructure/FIB/FIB-07/11e12a36bb72c832,bench60-run-20261027-120409-80f9f050-fib-07-a0006
+FIB,FIB-07,ai-for-ai-infrastructure,GPT-6.1-Sol,ai-for-ai-infrastructure/FIB/FIB-07/23b758945af54bcb,bench60-run-20261027-124943-5d4b105e-fib-07-a0003
+FIB,FIB-08,ai-for-ai-infrastructure,Opus 5.5,ai-for-ai-infrastructure/FIB/FIB-08/49ee2b573e9ea333,bench60-run-20261026-114327-8d40b7f5-fib-08-a0005
+FIB,FIB-08,ai-for-ai-infrastructure,Sonnet 5.5,ai-for-ai-infrastructure/FIB/FIB-08/e42e44c48b8595ce,bench60-run-20261027-113105-6cf67bd4-fib-08-a0003
+FIB,FIB-08,ai-for-ai-infrastructure,Qwen 3.8 Max,ai-for-ai-infrastructure/FIB/FIB-08/ffee70f1c0484362,bench60-run-20261027-130342-66bea83e-fib-08-a0004
+FIB,FIB-08,ai-for-ai-infrastructure,DeepSeek V4.1 Flash,ai-for-ai-infrastructure/FIB/FIB-08/ff268e48d26cc3d4,bench60-run-20261031-204814-2834783d-fib-08-a0002
+FIB,FIB-08,ai-for-ai-infrastructure,Kimi K3,ai-for-ai-infrastructure/FIB/FIB-08/7f15a3cfff8ce1c5,bench60-run-20261027-130559-c3f543a7-fib-08-a0003
+FIB,FIB-08,ai-for-ai-infrastructure,GPT-6-Astra,ai-for-ai-infrastructure/FIB/FIB-08/38faecb93d060c92,bench60-run-20261027-120409-80f9f050-fib-08-a0003
+FIB,FIB-08,ai-for-ai-infrastructure,GPT-6.1-Sol,ai-for-ai-infrastructure/FIB/FIB-08/d493bfd22162f4cc,bench60-run-20261027-124943-5d4b105e-fib-08-a0003
+FIB,FIB-09,ai-for-ai-infrastructure,Opus 5.5,ai-for-ai-infrastructure/FIB/FIB-09/2b44bcc36d3eccf5,bench60-run-20261026-114327-8d40b7f5-fib-09-a0004
+FIB,FIB-09,ai-for-ai-infrastructure,Sonnet 5.5,ai-for-ai-infrastructure/FIB/FIB-09/695c56ef1153b58f,bench60-run-20261027-113105-6cf67bd4-fib-09-a0003
+FIB,FIB-09,ai-for-ai-infrastructure,Qwen 3.8 Max,ai-for-ai-infrastructure/FIB/FIB-09/646546ec4986d597,bench60-run-20261027-130342-66bea83e-fib-09-a0004
+FIB,FIB-09,ai-for-ai-infrastructure,DeepSeek V4.1 Flash,ai-for-ai-infrastructure/FIB/FIB-09/63f775c7339d8ab6,bench60-run-20261031-204814-2834783d-fib-09-a0003
+FIB,FIB-09,ai-for-ai-infrastructure,Kimi K3,ai-for-ai-infrastructure/FIB/FIB-09/7c2449ef45e58984,bench60-run-20261027-130559-c3f543a7-fib-09-a0003
+FIB,FIB-09,ai-for-ai-infrastructure,GPT-6-Astra,ai-for-ai-infrastructure/FIB/FIB-09/29a4288a2284c61b,bench60-run-20261027-120409-80f9f050-fib-09-a0004
+FIB,FIB-09,ai-for-ai-infrastructure,GPT-6.1-Sol,ai-for-ai-infrastructure/FIB/FIB-09/1934bb38258fe855,bench60-run-20261027-124943-5d4b105e-fib-09-a0003
+KBV,KBV-01,ai-for-ai-infrastructure,Opus 5.5,ai-for-ai-infrastructure/KBV/KBV-01/65edd0cc7dd3c128,bench60-run-20261024-110849-bebaaa5e-kbv-01
+KBV,KBV-01,ai-for-ai-infrastructure,Sonnet 5.5,ai-for-ai-infrastructure/KBV/KBV-01/8e3ea55cdc6fe885,bench60-run-20261024-134548-d058e2d0-kbv-01-a0003
+KBV,KBV-01,ai-for-ai-infrastructure,Qwen 3.8 Max,ai-for-ai-infrastructure/KBV/KBV-01/77abcf160ef3be78,bench60-run-20261024-141933-596f02b0-kbv-01-a0002
+KBV,KBV-01,ai-for-ai-infrastructure,DeepSeek V4.1 Flash,ai-for-ai-infrastructure/KBV/KBV-01/0371288407c98f5c,kbv-01
+KBV,KBV-01,ai-for-ai-infrastructure,Kimi K3,ai-for-ai-infrastructure/KBV/KBV-01/6520a2e8b951060a,bench60-run-20261024-142557-868f7c49-kbv-01-a0002
+KBV,KBV-01,ai-for-ai-infrastructure,GPT-6-Astra,ai-for-ai-infrastructure/KBV/KBV-01/ad0c81d35df41a98,bench60-run-20261024-135008-2b647a47-kbv-01-a0003
+KBV,KBV-01,ai-for-ai-infrastructure,GPT-6.1-Sol,ai-for-ai-infrastructure/KBV/KBV-01/a66e38c1591351fd,bench60-run-20261024-135513-5c0f45fa-kbv-01-a0003
+KBV,KBV-02,ai-for-ai-infrastructure,Opus 5.5,ai-for-ai-infrastructure/KBV/KBV-02/34de2d5c8a24e0c8,bench60-run-20261024-110849-bebaaa5e-kbv-02
+KBV,KBV-02,ai-for-ai-infrastructure,Sonnet 5.5,ai-for-ai-infrastructure/KBV/KBV-02/f989b7028dbf915e,bench60-run-20261024-134548-d058e2d0-kbv-02-a0003
+KBV,KBV-02,ai-for-ai-infrastructure,Qwen 3.8 Max,ai-for-ai-infrastructure/KBV/KBV-02/a1fc2bc352bf231a,bench60-run-20261024-141933-596f02b0-kbv-02-a0002
+KBV,KBV-02,ai-for-ai-infrastructure,DeepSeek V4.1 Flash,ai-for-ai-infrastructure/KBV/KBV-02/a1fc2bc352bf231a,bench60-run-20261024-141933-596f02b0-kbv-02-a0002
+KBV,KBV-02,ai-for-ai-infrastructure,Kimi K3,ai-for-ai-infrastructure/KBV/KBV-02/06d277f10cc04829,bench60-run-20261024-142557-868f7c49-kbv-02-a0002
+KBV,KBV-02,ai-for-ai-infrastructure,GPT-6-Astra,ai-for-ai-infrastructure/KBV/KBV-02/01ee7bc2472ac42c,bench60-run-20261024-135008-2b647a47-kbv-02-a0003
+KBV,KBV-02,ai-for-ai-infrastructure,GPT-6.1-Sol,ai-for-ai-infrastructure/KBV/KBV-02/5fbb5f8cd766c7bc,bench60-run-20261024-135513-5c0f45fa-kbv-02-a0002
+KBV,KBV-03,ai-for-ai-infrastructure,Opus 5.5,ai-for-ai-infrastructure/KBV/KBV-03/fad805817f597ac1,bench60-run-20261024-110849-bebaaa5e-kbv-03
+KBV,KBV-03,ai-for-ai-infrastructure,Sonnet 5.5,ai-for-ai-infrastructure/KBV/KBV-03/65ffaf9398fde191,bench60-run-20261024-134548-d058e2d0-kbv-03-a0003
+KBV,KBV-03,ai-for-ai-infrastructure,Qwen 3.8 Max,ai-for-ai-infrastructure/KBV/KBV-03/0efc0b3d3ad083d7,bench60-run-20261024-141933-596f02b0-kbv-03-a0002
+KBV,KBV-03,ai-for-ai-infrastructure,DeepSeek V4.1 Flash,ai-for-ai-infrastructure/KBV/KBV-03/0efc0b3d3ad083d7,bench60-run-20261024-141933-596f02b0-kbv-03-a0002
+KBV,KBV-03,ai-for-ai-infrastructure,Kimi K3,ai-for-ai-infrastructure/KBV/KBV-03/3b63a403eb2ad7a7,bench60-run-20261024-142557-868f7c49-kbv-03-a0002
+KBV,KBV-03,ai-for-ai-infrastructure,GPT-6-Astra,ai-for-ai-infrastructure/KBV/KBV-03/e734a21f6cff9e85,bench60-run-20261024-135008-2b647a47-kbv-03-a0003
+KBV,KBV-03,ai-for-ai-infrastructure,GPT-6.1-Sol,ai-for-ai-infrastructure/KBV/KBV-03/74bae762ae767317,bench60-run-20261024-135513-5c0f45fa-kbv-03-a0003
+KBV,KBV-04,ai-for-ai-infrastructure,Opus 5.5,ai-for-ai-infrastructure/KBV/KBV-04/a2db4e0fa192ee3b,bench60-run-20261024-110849-bebaaa5e-kbv-04-a0002
+KBV,KBV-04,ai-for-ai-infrastructure,Sonnet 5.5,ai-for-ai-infrastructure/KBV/KBV-04/e775f10e0c06d754,bench60-run-20261024-134548-d058e2d0-kbv-04-a0003
+KBV,KBV-04,ai-for-ai-infrastructure,Qwen 3.8 Max,ai-for-ai-infrastructure/KBV/KBV-04/21f98928e21be49c,bench60-run-20261024-141933-596f02b0-kbv-04-a0002
+KBV,KBV-04,ai-for-ai-infrastructure,DeepSeek V4.1 Flash,ai-for-ai-infrastructure/KBV/KBV-04/21f98928e21be49c,bench60-run-20261024-141933-596f02b0-kbv-04-a0002
+KBV,KBV-04,ai-for-ai-infrastructure,Kimi K3,ai-for-ai-infrastructure/KBV/KBV-04/9a78b85f6352910e,bench60-run-20261024-142557-868f7c49-kbv-04-a0002
+KBV,KBV-04,ai-for-ai-infrastructure,GPT-6-Astra,ai-for-ai-infrastructure/KBV/KBV-04/db45a2e985382dba,bench60-run-20261024-135008-2b647a47-kbv-04-a0003
+KBV,KBV-04,ai-for-ai-infrastructure,GPT-6.1-Sol,ai-for-ai-infrastructure/KBV/KBV-04/6722f11c32a16161,bench60-run-20261024-135513-5c0f45fa-kbv-04-a0002
+KBV,KBV-05,ai-for-ai-infrastructure,Opus 5.5,ai-for-ai-infrastructure/KBV/KBV-05/0c4d8c3bc88b8e8c,bench60-run-20261024-110849-bebaaa5e-kbv-05
+KBV,KBV-05,ai-for-ai-infrastructure,Sonnet 5.5,ai-for-ai-infrastructure/KBV/KBV-05/6e14e531c78a7b05,bench60-run-20261024-134548-d058e2d0-kbv-05-a0003
+KBV,KBV-05,ai-for-ai-infrastructure,Qwen 3.8 Max,ai-for-ai-infrastructure/KBV/KBV-05/8030a4b7c4c94dce,bench60-run-20261024-141933-596f02b0-kbv-05-a0002
+KBV,KBV-05,ai-for-ai-infrastructure,DeepSeek V4.1 Flash,ai-for-ai-infrastructure/KBV/KBV-05/f236b615d5f7c979,bench60-kbv-05-benchmark-direct-20261011-001
+KBV,KBV-05,ai-for-ai-infrastructure,Kimi K3,ai-for-ai-infrastructure/KBV/KBV-05/d30f4a6ad75baf7a,bench60-run-20261024-142557-868f7c49-kbv-05-a0002
+KBV,KBV-05,ai-for-ai-infrastructure,GPT-6-Astra,ai-for-ai-infrastructure/KBV/KBV-05/dc113a838c2a7c7b,bench60-run-20261024-135008-2b647a47-kbv-05-a0003
+KBV,KBV-05,ai-for-ai-infrastructure,GPT-6.1-Sol,ai-for-ai-infrastructure/KBV/KBV-05/7481ce78582c62cd,bench60-run-20261024-135513-5c0f45fa-kbv-05-a0003
+KBV,KBV-06,ai-for-ai-infrastructure,Opus 5.5,ai-for-ai-infrastructure/KBV/KBV-06/675a149fb96fad20,bench60-run-20261024-110849-bebaaa5e-kbv-06-a0002
+KBV,KBV-06,ai-for-ai-infrastructure,Sonnet 5.5,ai-for-ai-infrastructure/KBV/KBV-06/6f25452edc4a6faa,bench60-run-20261024-134548-d058e2d0-kbv-06-a0004
+KBV,KBV-06,ai-for-ai-infrastructure,Qwen 3.8 Max,ai-for-ai-infrastructure/KBV/KBV-06/031c422c58b8823b,bench60-run-20261024-141933-596f02b0-kbv-06-a0002
+KBV,KBV-06,ai-for-ai-infrastructure,DeepSeek V4.1 Flash,ai-for-ai-infrastructure/KBV/KBV-06/6040766d7808d366,bench60-kbv-06-benchmark-direct-20261011-001
+KBV,KBV-06,ai-for-ai-infrastructure,Kimi K3,ai-for-ai-infrastructure/KBV/KBV-06/bb054ce98fa697cd,bench60-run-20261024-142557-868f7c49-kbv-06-a0002
+KBV,KBV-06,ai-for-ai-infrastructure,GPT-6-Astra,ai-for-ai-infrastructure/KBV/KBV-06/e45ae91860e191e7,bench60-run-20261024-135008-2b647a47-kbv-06-a0003
+KBV,KBV-06,ai-for-ai-infrastructure,GPT-6.1-Sol,ai-for-ai-infrastructure/KBV/KBV-06/44424aeabb06f0c3,bench60-run-20261024-135513-5c0f45fa-kbv-06-a0003
+KBV,KBV-07,ai-for-ai-infrastructure,Opus 5.5,ai-for-ai-infrastructure/KBV/KBV-07/4b27bbddf09da58e,bench60-run-20261024-110849-bebaaa5e-kbv-07-a0002
+KBV,KBV-07,ai-for-ai-infrastructure,Sonnet 5.5,ai-for-ai-infrastructure/KBV/KBV-07/548ca984ee711746,bench60-run-20261024-134548-d058e2d0-kbv-07-a0005
+KBV,KBV-07,ai-for-ai-infrastructure,Qwen 3.8 Max,ai-for-ai-infrastructure/KBV/KBV-07/91dae36458feeae9,bench60-run-20261024-141933-596f02b0-kbv-07-a0002
+KBV,KBV-07,ai-for-ai-infrastructure,DeepSeek V4.1 Flash,ai-for-ai-infrastructure/KBV/KBV-07/5b1c494e345fa27c,bench60-kbv-07-benchmark-direct-20261011-001
+KBV,KBV-07,ai-for-ai-infrastructure,Kimi K3,ai-for-ai-infrastructure/KBV/KBV-07/3d8a20ca21e5b782,bench60-run-20261024-142557-868f7c49-kbv-07-a0002
+KBV,KBV-07,ai-for-ai-infrastructure,GPT-6-Astra,ai-for-ai-infrastructure/KBV/KBV-07/720beb35cfc0f39f,bench60-run-20261024-135008-2b647a47-kbv-07-a0004
+KBV,KBV-07,ai-for-ai-infrastructure,GPT-6.1-Sol,ai-for-ai-infrastructure/KBV/KBV-07/b795318da58c6102,bench60-run-20261024-135513-5c0f45fa-kbv-07-a0002
+KBV,KBV-08,ai-for-ai-infrastructure,Opus 5.5,ai-for-ai-infrastructure/KBV/KBV-08/837e866c35e0a3b1,bench60-run-20261024-110849-bebaaa5e-kbv-08-a0003
+KBV,KBV-08,ai-for-ai-infrastructure,Sonnet 5.5,ai-for-ai-infrastructure/KBV/KBV-08/144757db132fd905,bench60-run-20261024-134548-d058e2d0-kbv-08-a0004
+KBV,KBV-08,ai-for-ai-infrastructure,Qwen 3.8 Max,ai-for-ai-infrastructure/KBV/KBV-08/476516578bd26f6d,bench60-run-20261024-141933-596f02b0-kbv-08-a0002
+KBV,KBV-08,ai-for-ai-infrastructure,DeepSeek V4.1 Flash,ai-for-ai-infrastructure/KBV/KBV-08/d9dfb9517b4f4a77,kbv-08
+KBV,KBV-08,ai-for-ai-infrastructure,Kimi K3,ai-for-ai-infrastructure/KBV/KBV-08/93f9e0b14d8906ca,bench60-run-20261024-142557-868f7c49-kbv-08-a0002
+KBV,KBV-08,ai-for-ai-infrastructure,GPT-6-Astra,ai-for-ai-infrastructure/KBV/KBV-08/eeeba13dd91b27b4,bench60-run-20261024-135008-2b647a47-kbv-08-a0003
+KBV,KBV-08,ai-for-ai-infrastructure,GPT-6.1-Sol,ai-for-ai-infrastructure/KBV/KBV-08/5e555bdc604869cf,bench60-run-20261024-135513-5c0f45fa-kbv-08-a0002
+KBV,KBV-09,ai-for-ai-infrastructure,Opus 5.5,ai-for-ai-infrastructure/KBV/KBV-09/ecb10f4a22afddf0,bench60-run-20261024-110849-bebaaa5e-kbv-09-a0003
+KBV,KBV-09,ai-for-ai-infrastructure,Sonnet 5.5,ai-for-ai-infrastructure/KBV/KBV-09/b43c65e36192bc69,bench60-run-20261024-134548-d058e2d0-kbv-09-a0004
+KBV,KBV-09,ai-for-ai-infrastructure,Qwen 3.8 Max,ai-for-ai-infrastructure/KBV/KBV-09/7dd40ad28a213ae5,bench60-run-20261024-141933-596f02b0-kbv-09-a0002
+KBV,KBV-09,ai-for-ai-infrastructure,DeepSeek V4.1 Flash,ai-for-ai-infrastructure/KBV/KBV-09/17141cf4372a95df,kbv-09
+KBV,KBV-09,ai-for-ai-infrastructure,Kimi K3,ai-for-ai-infrastructure/KBV/KBV-09/6b3ef84aeba041dc,bench60-run-20261024-142557-868f7c49-kbv-09-a0002
+KBV,KBV-09,ai-for-ai-infrastructure,GPT-6-Astra,ai-for-ai-infrastructure/KBV/KBV-09/be469e6bf840c456,bench60-run-20261024-135008-2b647a47-kbv-09-a0003
+KBV,KBV-09,ai-for-ai-infrastructure,GPT-6.1-Sol,ai-for-ai-infrastructure/KBV/KBV-09/97a9dc4679e341df,bench60-run-20261024-135513-5c0f45fa-kbv-09-a0002
+KBV,KBV-10,ai-for-ai-infrastructure,Opus 5.5,ai-for-ai-infrastructure/KBV/KBV-10/ad61f27b83f19952,bench60-run-20261024-110849-bebaaa5e-kbv-10-a0002
+KBV,KBV-10,ai-for-ai-infrastructure,Sonnet 5.5,ai-for-ai-infrastructure/KBV/KBV-10/4844e1d5bc4d44a8,bench60-run-20261024-134548-d058e2d0-kbv-10-a0002
+KBV,KBV-10,ai-for-ai-infrastructure,Qwen 3.8 Max,ai-for-ai-infrastructure/KBV/KBV-10/e0347755acf6dd07,bench60-run-20261024-141933-596f02b0-kbv-10-a0002
+KBV,KBV-10,ai-for-ai-infrastructure,DeepSeek V4.1 Flash,ai-for-ai-infrastructure/KBV/KBV-10/318eae63bc4273e8,kbv-10
+KBV,KBV-10,ai-for-ai-infrastructure,Kimi K3,ai-for-ai-infrastructure/KBV/KBV-10/c0771a7e3c5b7c42,bench60-run-20261024-142557-868f7c49-kbv-10-a0002
+KBV,KBV-10,ai-for-ai-infrastructure,GPT-6-Astra,ai-for-ai-infrastructure/KBV/KBV-10/4543e57e132e1dff,bench60-run-20261024-135008-2b647a47-kbv-10-a0002
+KBV,KBV-10,ai-for-ai-infrastructure,GPT-6.1-Sol,ai-for-ai-infrastructure/KBV/KBV-10/942d40cfcfcac4c5,bench60-run-20261024-135513-5c0f45fa-kbv-10-a0002
+OPT,OPT-01,ai-for-engineering,Opus 5.5,ai-for-engineering/OPT/OPT-01/531e561b907249b1,bench60-run-20261023-143156-4c7f2036-opt-01
+OPT,OPT-01,ai-for-engineering,Sonnet 5.5,ai-for-engineering/OPT/OPT-01/c6c75e9e05237d90,bench60-run-20261023-164757-b7491b1b-opt-01
+OPT,OPT-01,ai-for-engineering,Qwen 3.8 Max,ai-for-engineering/OPT/OPT-01/bd414520b9802509,bench60-run-20261023-185630-2993c518-opt-01
+OPT,OPT-01,ai-for-engineering,DeepSeek V4.1 Flash,ai-for-engineering/OPT/OPT-01/a91c3b021787d94b,opt-01
+OPT,OPT-01,ai-for-engineering,Kimi K3,ai-for-engineering/OPT/OPT-01/238825f7c961cd8c,bench60-run-20261023-190848-bdfaa041-opt-01
+OPT,OPT-01,ai-for-engineering,GPT-6-Astra,ai-for-engineering/OPT/OPT-01/b69fdc30fee41d12,bench60-run-20261023-174737-621b7198-opt-01
+OPT,OPT-01,ai-for-engineering,GPT-6.1-Sol,ai-for-engineering/OPT/OPT-01/fa9ea473de954dc8,bench60-run-20261023-182633-75f3a406-opt-01
+OPT,OPT-02,ai-for-engineering,Opus 5.5,ai-for-engineering/OPT/OPT-02/903a08b56453f9ee,bench60-run-20261023-143156-4c7f2036-opt-02
+OPT,OPT-02,ai-for-engineering,Sonnet 5.5,ai-for-engineering/OPT/OPT-02/3f1d888b77af8e9d,bench60-run-20261023-164757-b7491b1b-opt-02
+OPT,OPT-02,ai-for-engineering,Qwen 3.8 Max,ai-for-engineering/OPT/OPT-02/6db029f603f4bd97,bench60-run-20261023-185630-2993c518-opt-02
+OPT,OPT-02,ai-for-engineering,DeepSeek V4.1 Flash,ai-for-engineering/OPT/OPT-02/2722cf4b9b0e1505,opt-02
+OPT,OPT-02,ai-for-engineering,Kimi K3,ai-for-engineering/OPT/OPT-02/9ef056aee1e6edd2,bench60-run-20261023-190848-bdfaa041-opt-02-a0002
+OPT,OPT-02,ai-for-engineering,GPT-6-Astra,ai-for-engineering/OPT/OPT-02/1be81f23f05e6ec0,bench60-run-20261023-174737-621b7198-opt-02-a0002
+OPT,OPT-02,ai-for-engineering,GPT-6.1-Sol,ai-for-engineering/OPT/OPT-02/077ace449f41628a,bench60-run-20261023-182633-75f3a406-opt-02
+OPT,OPT-03,ai-for-engineering,Opus 5.5,ai-for-engineering/OPT/OPT-03/7228f5846432f2e6,bench60-run-20261023-143156-4c7f2036-opt-03
+OPT,OPT-03,ai-for-engineering,Sonnet 5.5,ai-for-engineering/OPT/OPT-03/5a7e921a79c0a2d5,bench60-run-20261023-164757-b7491b1b-opt-03
+OPT,OPT-03,ai-for-engineering,Qwen 3.8 Max,ai-for-engineering/OPT/OPT-03/f15c37d37bd946dd,bench60-run-20261023-185630-2993c518-opt-03
+OPT,OPT-03,ai-for-engineering,DeepSeek V4.1 Flash,ai-for-engineering/OPT/OPT-03/82cd3065901f5876,opt-03
+OPT,OPT-03,ai-for-engineering,Kimi K3,ai-for-engineering/OPT/OPT-03/ee8e74605ef821f3,bench60-run-20261023-190848-bdfaa041-opt-03
+OPT,OPT-03,ai-for-engineering,GPT-6-Astra,ai-for-engineering/OPT/OPT-03/11c99407a1bde6b6,bench60-run-20261023-174737-621b7198-opt-03
+OPT,OPT-03,ai-for-engineering,GPT-6.1-Sol,ai-for-engineering/OPT/OPT-03/b740342ce83e3ac7,bench60-run-20261023-182633-75f3a406-opt-03-a0002
+OPT,OPT-04,ai-for-engineering,Opus 5.5,ai-for-engineering/OPT/OPT-04/bfe02ceda83b76f8,bench60-run-20261023-143156-4c7f2036-opt-04
+OPT,OPT-04,ai-for-engineering,Sonnet 5.5,ai-for-engineering/OPT/OPT-04/f9cd432c569ccdab,bench60-run-20261023-164757-b7491b1b-opt-04
+OPT,OPT-04,ai-for-engineering,Qwen 3.8 Max,ai-for-engineering/OPT/OPT-04/28c0e8af4e63cdf6,bench60-run-20261023-185630-2993c518-opt-04
+OPT,OPT-04,ai-for-engineering,DeepSeek V4.1 Flash,ai-for-engineering/OPT/OPT-04/913bdd837eb766a5,opt-04
+OPT,OPT-04,ai-for-engineering,Kimi K3,ai-for-engineering/OPT/OPT-04/5ae9cac032066b86,bench60-run-20261023-190848-bdfaa041-opt-04
+OPT,OPT-04,ai-for-engineering,GPT-6-Astra,ai-for-engineering/OPT/OPT-04/6af1ec268d8de36b,bench60-run-20261023-174737-621b7198-opt-04
+OPT,OPT-04,ai-for-engineering,GPT-6.1-Sol,ai-for-engineering/OPT/OPT-04/0ffb474fcf4b3271,bench60-run-20261023-182633-75f3a406-opt-04
+OPT,OPT-05,ai-for-engineering,Opus 5.5,ai-for-engineering/OPT/OPT-05/9ec2378f4f966eaa,bench60-run-20261023-143156-4c7f2036-opt-05
+OPT,OPT-05,ai-for-engineering,Sonnet 5.5,ai-for-engineering/OPT/OPT-05/4461a9692622b3c2,bench60-run-20261023-164757-b7491b1b-opt-05
+OPT,OPT-05,ai-for-engineering,Qwen 3.8 Max,ai-for-engineering/OPT/OPT-05/7dd72790345af6ed,bench60-run-20261023-185630-2993c518-opt-05
+OPT,OPT-05,ai-for-engineering,DeepSeek V4.1 Flash,ai-for-engineering/OPT/OPT-05/d4c6e60c31c15f45,opt-05
+OPT,OPT-05,ai-for-engineering,Kimi K3,ai-for-engineering/OPT/OPT-05/1f132f0f59d428c5,bench60-run-20261023-190848-bdfaa041-opt-05
+OPT,OPT-05,ai-for-engineering,GPT-6-Astra,ai-for-engineering/OPT/OPT-05/1432b5433697eb03,bench60-run-20261023-174737-621b7198-opt-05
+OPT,OPT-05,ai-for-engineering,GPT-6.1-Sol,ai-for-engineering/OPT/OPT-05/deaf3fb6e295abe7,bench60-run-20261023-182633-75f3a406-opt-05
+OPT,OPT-06,ai-for-engineering,Opus 5.5,ai-for-engineering/OPT/OPT-06/67b592017f3616d9,bench60-run-20261023-143156-4c7f2036-opt-06
+OPT,OPT-06,ai-for-engineering,Sonnet 5.5,ai-for-engineering/OPT/OPT-06/aec6300d8f23dfb1,bench60-run-20261023-164757-b7491b1b-opt-06
+OPT,OPT-06,ai-for-engineering,Qwen 3.8 Max,ai-for-engineering/OPT/OPT-06/da4e841cce0afb4f,bench60-run-20261023-185630-2993c518-opt-06
+OPT,OPT-06,ai-for-engineering,DeepSeek V4.1 Flash,ai-for-engineering/OPT/OPT-06/f6698cb6b9e96695,opt-06
+OPT,OPT-06,ai-for-engineering,Kimi K3,ai-for-engineering/OPT/OPT-06/ecaa4f888aa96d1c,bench60-run-20261023-190848-bdfaa041-opt-06
+OPT,OPT-06,ai-for-engineering,GPT-6-Astra,ai-for-engineering/OPT/OPT-06/64fd6e4130bfa0af,bench60-run-20261023-174737-621b7198-opt-06
+OPT,OPT-06,ai-for-engineering,GPT-6.1-Sol,ai-for-engineering/OPT/OPT-06/0f11dc64869cdbc9,bench60-run-20261023-182633-75f3a406-opt-06-a0002
+OPT,OPT-07,ai-for-engineering,Opus 5.5,ai-for-engineering/OPT/OPT-07/d8b30853c25ae3ec,bench60-run-20261023-143156-4c7f2036-opt-07
+OPT,OPT-07,ai-for-engineering,Sonnet 5.5,ai-for-engineering/OPT/OPT-07/f921f7ae21afd56c,bench60-run-20261023-164757-b7491b1b-opt-07
+OPT,OPT-07,ai-for-engineering,Qwen 3.8 Max,ai-for-engineering/OPT/OPT-07/11c5b51d973d0c6a,bench60-run-20261023-185630-2993c518-opt-07
+OPT,OPT-07,ai-for-engineering,DeepSeek V4.1 Flash,ai-for-engineering/OPT/OPT-07/a9d9519b5ac2d6a5,opt-07
+OPT,OPT-07,ai-for-engineering,Kimi K3,ai-for-engineering/OPT/OPT-07/bb6e1d845aebead1,bench60-run-20261023-190848-bdfaa041-opt-07
+OPT,OPT-07,ai-for-engineering,GPT-6-Astra,ai-for-engineering/OPT/OPT-07/cf7bf01583377916,bench60-run-20261023-174737-621b7198-opt-07
+OPT,OPT-07,ai-for-engineering,GPT-6.1-Sol,ai-for-engineering/OPT/OPT-07/196ae94212448985,bench60-run-20261023-182633-75f3a406-opt-07
+OPT,OPT-08,ai-for-engineering,Opus 5.5,ai-for-engineering/OPT/OPT-08/88e3c40dd2981d37,bench60-run-20261023-143156-4c7f2036-opt-08
+OPT,OPT-08,ai-for-engineering,Sonnet 5.5,ai-for-engineering/OPT/OPT-08/9ed8a6dc1b9f4df9,bench60-run-20261023-164757-b7491b1b-opt-08-a0002
+OPT,OPT-08,ai-for-engineering,Qwen 3.8 Max,ai-for-engineering/OPT/OPT-08/b05989914686f827,bench60-run-20261023-185630-2993c518-opt-08
+OPT,OPT-08,ai-for-engineering,DeepSeek V4.1 Flash,ai-for-engineering/OPT/OPT-08/b93b59dcc5890c89,opt-08
+OPT,OPT-08,ai-for-engineering,Kimi K3,ai-for-engineering/OPT/OPT-08/54a128131c67c434,bench60-run-20261023-190848-bdfaa041-opt-08
+OPT,OPT-08,ai-for-engineering,GPT-6-Astra,ai-for-engineering/OPT/OPT-08/755f6629e5f13c87,bench60-run-20261023-174737-621b7198-opt-08
+OPT,OPT-08,ai-for-engineering,GPT-6.1-Sol,ai-for-engineering/OPT/OPT-08/c0f821bc81e217e1,bench60-run-20261023-182633-75f3a406-opt-08
+OPT,OPT-09,ai-for-engineering,Opus 5.5,ai-for-engineering/OPT/OPT-09/64237b295528169a,bench60-run-20261023-143156-4c7f2036-opt-09
+OPT,OPT-09,ai-for-engineering,Sonnet 5.5,ai-for-engineering/OPT/OPT-09/583d38c9025572c7,bench60-run-20261023-164757-b7491b1b-opt-09-a0002
+OPT,OPT-09,ai-for-engineering,Qwen 3.8 Max,ai-for-engineering/OPT/OPT-09/634e0285ca6760c6,bench60-run-20261023-185630-2993c518-opt-09
+OPT,OPT-09,ai-for-engineering,DeepSeek V4.1 Flash,ai-for-engineering/OPT/OPT-09/ed24d381c1daf963,opt-09
+OPT,OPT-09,ai-for-engineering,Kimi K3,ai-for-engineering/OPT/OPT-09/b2810569983164a3,bench60-run-20261023-190848-bdfaa041-opt-09
+OPT,OPT-09,ai-for-engineering,GPT-6-Astra,ai-for-engineering/OPT/OPT-09/05ffef9238801962,bench60-run-20261023-174737-621b7198-opt-09
+OPT,OPT-09,ai-for-engineering,GPT-6.1-Sol,ai-for-engineering/OPT/OPT-09/97d715fd1b142ead,bench60-run-20261023-182633-75f3a406-opt-09-a0002
+OPT,OPT-10,ai-for-engineering,Opus 5.5,ai-for-engineering/OPT/OPT-10/3858732c2a8b1226,bench60-run-20261023-143156-4c7f2036-opt-10
+OPT,OPT-10,ai-for-engineering,Sonnet 5.5,ai-for-engineering/OPT/OPT-10/a3e1d57a69c497dc,bench60-run-20261023-164757-b7491b1b-opt-10-a0002
+OPT,OPT-10,ai-for-engineering,Qwen 3.8 Max,ai-for-engineering/OPT/OPT-10/068e3c66f5e7df25,bench60-run-20261023-185630-2993c518-opt-10
+OPT,OPT-10,ai-for-engineering,DeepSeek V4.1 Flash,ai-for-engineering/OPT/OPT-10/c8b15ac2a601dda2,opt-10
+OPT,OPT-10,ai-for-engineering,Kimi K3,ai-for-engineering/OPT/OPT-10/2f83c10b7891f781,bench60-run-20261023-190848-bdfaa041-opt-10
+OPT,OPT-10,ai-for-engineering,GPT-6-Astra,ai-for-engineering/OPT/OPT-10/4b0b4298b399df27,bench60-run-20261023-174737-621b7198-opt-10
+OPT,OPT-10,ai-for-engineering,GPT-6.1-Sol,ai-for-engineering/OPT/OPT-10/28bcc159517f7ed0,bench60-run-20261023-182633-75f3a406-opt-10-a0004
+PB,PB-05,ai-for-ai-research,Opus 5.5,ai-for-ai-research/PB/PB-05/ea6a00f141e373dc,bench60-run-20261027-132324-02288b16-pb-05-a0004
+PB,PB-05,ai-for-ai-research,Qwen 3.8 Max,ai-for-ai-research/PB/PB-05/a10d5dcfc2b2d7a1,bench60-run-20261027-165053-82efe6af-pb-05-a0005
+PB,PB-05,ai-for-ai-research,DeepSeek V4.1 Flash,ai-for-ai-research/PB/PB-05/6c6132e8d9482d5e,bench60-run-20261031-205050-8b64be3b-pb-05-a0004
+PB,PB-05,ai-for-ai-research,Kimi K3,ai-for-ai-research/PB/PB-05/5361014f4dfc3242,bench60-run-20261027-165915-f765d7a0-pb-05-a0004
+PB,PB-05,ai-for-ai-research,GPT-6-Astra,ai-for-ai-research/PB/PB-05/d584de28a6c2c409,bench60-run-20261027-164527-bc59df12-pb-05-a0004
+PB,PB-05,ai-for-ai-research,GPT-6.1-Sol,ai-for-ai-research/PB/PB-05/a816f9da0502168a,bench60-run-20261027-164658-f7719c63-pb-05-a0005
+PB,PB-05,ai-for-ai-research,Sonnet 5.5,ai-for-ai-research/PB/PB-05/a9b251f00ac046ef,bench60-run-20261027-164406-9a2cdfcf-pb-05-a0014
+PB,PB-06,ai-for-ai-research,Opus 5.5,ai-for-ai-research/PB/PB-06/3c1cb05345493bcb,bench60-run-20261027-132324-02288b16-pb-06-a0006
+PB,PB-06,ai-for-ai-research,Sonnet 5.5,ai-for-ai-research/PB/PB-06/b72e8cb6281a980e,bench60-run-20261027-164406-9a2cdfcf-pb-06-a0009
+PB,PB-06,ai-for-ai-research,Qwen 3.8 Max,ai-for-ai-research/PB/PB-06/4d049f6247d011b8,bench60-run-20261027-165053-82efe6af-pb-06-a0004
+PB,PB-06,ai-for-ai-research,DeepSeek V4.1 Flash,ai-for-ai-research/PB/PB-06/68d4cd311bf4abf8,bench60-run-20261031-205050-8b64be3b-pb-06-a0002
+PB,PB-06,ai-for-ai-research,Kimi K3,ai-for-ai-research/PB/PB-06/beefe0547ae5f578,bench60-run-20261027-165915-f765d7a0-pb-06-a0004
+PB,PB-06,ai-for-ai-research,GPT-6-Astra,ai-for-ai-research/PB/PB-06/a01e6a0368de394e,bench60-run-20261027-164527-bc59df12-pb-06-a0005
+PB,PB-06,ai-for-ai-research,GPT-6.1-Sol,ai-for-ai-research/PB/PB-06/d33504096ac1cc64,bench60-run-20261027-164658-f7719c63-pb-06-a0005
+PB,PB-08,ai-for-ai-research,Opus 5.5,ai-for-ai-research/PB/PB-08/11c37cb13a8eceb5,bench60-run-20261027-132324-02288b16-pb-08-a0006
+PB,PB-08,ai-for-ai-research,Qwen 3.8 Max,ai-for-ai-research/PB/PB-08/8c6c37b1a8e49eba,bench60-run-20261027-165053-82efe6af-pb-08-a0006
+PB,PB-08,ai-for-ai-research,DeepSeek V4.1 Flash,ai-for-ai-research/PB/PB-08/207517e216236e45,bench60-run-20261031-205050-8b64be3b-pb-08-a0003
+PB,PB-08,ai-for-ai-research,Kimi K3,ai-for-ai-research/PB/PB-08/b68a5fd2204e58ed,bench60-run-20261027-165915-f765d7a0-pb-08-a0004
+PB,PB-08,ai-for-ai-research,GPT-6-Astra,ai-for-ai-research/PB/PB-08/932e382132cb692a,bench60-run-20261027-164527-bc59df12-pb-08-a0004
+PB,PB-08,ai-for-ai-research,GPT-6.1-Sol,ai-for-ai-research/PB/PB-08/5e6ca1577f8db696,bench60-run-20261027-164658-f7719c63-pb-08-a0004
+PB,PB-08,ai-for-ai-research,Sonnet 5.5,ai-for-ai-research/PB/PB-08/5f75841cb36ea9b3,bench60-run-20261027-164406-9a2cdfcf-pb-08-a0014
+PB,PB-09,ai-for-ai-research,Opus 5.5,ai-for-ai-research/PB/PB-09/8657df390f1684a3,bench60-run-20261027-132324-02288b16-pb-09-a0005
+PB,PB-09,ai-for-ai-research,Sonnet 5.5,ai-for-ai-research/PB/PB-09/9f1095e4296ac1db,bench60-run-20261027-164406-9a2cdfcf-pb-09-a0005
+PB,PB-09,ai-for-ai-research,Qwen 3.8 Max,ai-for-ai-research/PB/PB-09/4f39c716d100476f,bench60-run-20261027-165053-82efe6af-pb-09-a0005
+PB,PB-09,ai-for-ai-research,DeepSeek V4.1 Flash,ai-for-ai-research/PB/PB-09/55b9deee191b7510,bench60-run-20261031-205050-8b64be3b-pb-09-a0003
+PB,PB-09,ai-for-ai-research,Kimi K3,ai-for-ai-research/PB/PB-09/3c6c0e79204aa55e,bench60-run-20261027-165915-f765d7a0-pb-09-a0005
+PB,PB-09,ai-for-ai-research,GPT-6-Astra,ai-for-ai-research/PB/PB-09/954946b5c3d81d0d,bench60-run-20261027-164527-bc59df12-pb-09-a0005
+PB,PB-09,ai-for-ai-research,GPT-6.1-Sol,ai-for-ai-research/PB/PB-09/f38c5739823d17e5,bench60-run-20261027-164658-f7719c63-pb-09-a0008
+PB,PB-10,ai-for-ai-research,Opus 5.5,ai-for-ai-research/PB/PB-10/d866c0570e20e2c9,bench60-run-20261027-132324-02288b16-pb-10-a0005
+PB,PB-10,ai-for-ai-research,Sonnet 5.5,ai-for-ai-research/PB/PB-10/36cbf732bf92d5ca,bench60-run-20261027-164406-9a2cdfcf-pb-10-a0005
+PB,PB-10,ai-for-ai-research,Qwen 3.8 Max,ai-for-ai-research/PB/PB-10/968611adf1a76fbb,bench60-run-20261027-165053-82efe6af-pb-10-a0005
+PB,PB-10,ai-for-ai-research,DeepSeek V4.1 Flash,ai-for-ai-research/PB/PB-10/b60b1cce38597a76,bench60-run-20261031-205050-8b64be3b-pb-10-a0002
+PB,PB-10,ai-for-ai-research,Kimi K3,ai-for-ai-research/PB/PB-10/f9fea2ec0f061b55,bench60-run-20261027-165915-f765d7a0-pb-10-a0004
+PB,PB-10,ai-for-ai-research,GPT-6-Astra,ai-for-ai-research/PB/PB-10/146d86bc1dfb1fb4,bench60-run-20261027-164527-bc59df12-pb-10-a0004
+PB,PB-10,ai-for-ai-research,GPT-6.1-Sol,ai-for-ai-research/PB/PB-10/2c8e0507b82cee1b,bench60-run-20261027-164658-f7719c63-pb-10-a0005
+TB2,TB2-01,general-long-horizon-tasks,Opus 5.5,general-long-horizon-tasks/TB2/TB2-01/c2d679fc2a6952d4,bench60-run-20261023-204616-93c895eb-tb2-01
+TB2,TB2-01,general-long-horizon-tasks,Sonnet 5.5,general-long-horizon-tasks/TB2/TB2-01/3cee3fe5e4abdbb0,bench60-run-20261023-212845-101c2770-tb2-01
+TB2,TB2-01,general-long-horizon-tasks,Qwen 3.8 Max,general-long-horizon-tasks/TB2/TB2-01/90987f6733c4843b,bench60-run-20261023-215753-ef6aa867-tb2-01-a0003
+TB2,TB2-01,general-long-horizon-tasks,DeepSeek V4.1 Flash,general-long-horizon-tasks/TB2/TB2-01/9aa59aeff5d47905,bench60-run-20261023-220109-4a98df51-tb2-01-a0003
+TB2,TB2-01,general-long-horizon-tasks,Kimi K3,general-long-horizon-tasks/TB2/TB2-01/9aa59aeff5d47905,bench60-run-20261023-220109-4a98df51-tb2-01-a0003
+TB2,TB2-01,general-long-horizon-tasks,GPT-6-Astra,general-long-horizon-tasks/TB2/TB2-01/70f503ee9edcd7fa,bench60-run-20261023-213417-0b5b9124-tb2-01-a0002
+TB2,TB2-01,general-long-horizon-tasks,GPT-6.1-Sol,general-long-horizon-tasks/TB2/TB2-01/f78ece9cf7b37c51,bench60-run-20261023-215612-f6fcfb8e-tb2-01
+TB2,TB2-02,general-long-horizon-tasks,Opus 5.5,general-long-horizon-tasks/TB2/TB2-02/89358e6f72fa1571,bench60-run-20261023-204616-93c895eb-tb2-02-a0004
+TB2,TB2-02,general-long-horizon-tasks,Sonnet 5.5,general-long-horizon-tasks/TB2/TB2-02/2e992d77cb36ca84,bench60-run-20261023-212845-101c2770-tb2-02
+TB2,TB2-02,general-long-horizon-tasks,Qwen 3.8 Max,general-long-horizon-tasks/TB2/TB2-02/7d1f2ba97f08e62c,bench60-run-20261023-215753-ef6aa867-tb2-02
+TB2,TB2-02,general-long-horizon-tasks,DeepSeek V4.1 Flash,general-long-horizon-tasks/TB2/TB2-02/fe29b2b48f01db61,bench60-run-20261023-220109-4a98df51-tb2-02-a0003
+TB2,TB2-02,general-long-horizon-tasks,Kimi K3,general-long-horizon-tasks/TB2/TB2-02/fe29b2b48f01db61,bench60-run-20261023-220109-4a98df51-tb2-02-a0003
+TB2,TB2-02,general-long-horizon-tasks,GPT-6-Astra,general-long-horizon-tasks/TB2/TB2-02/cdcc735fbe422217,bench60-run-20261023-213417-0b5b9124-tb2-02-a0002
+TB2,TB2-02,general-long-horizon-tasks,GPT-6.1-Sol,general-long-horizon-tasks/TB2/TB2-02/f0493ee0603adaac,bench60-run-20261023-215612-f6fcfb8e-tb2-02
+TB2,TB2-03,general-long-horizon-tasks,Opus 5.5,general-long-horizon-tasks/TB2/TB2-03/24e9c531cb52a2d7,bench60-run-20261023-204616-93c895eb-tb2-03-a0006
+TB2,TB2-03,general-long-horizon-tasks,Sonnet 5.5,general-long-horizon-tasks/TB2/TB2-03/206eb1f2ab769f52,bench60-run-20261023-212845-101c2770-tb2-03-a0002
+TB2,TB2-03,general-long-horizon-tasks,Qwen 3.8 Max,general-long-horizon-tasks/TB2/TB2-03/f1aa60c8bd545f0e,bench60-run-20261023-215753-ef6aa867-tb2-03
+TB2,TB2-03,general-long-horizon-tasks,DeepSeek V4.1 Flash,general-long-horizon-tasks/TB2/TB2-03/24e9c531cb52a2d7,bench60-run-20261023-204616-93c895eb-tb2-03-a0006
+TB2,TB2-03,general-long-horizon-tasks,Kimi K3,general-long-horizon-tasks/TB2/TB2-03/4de0f9ae981f0bc3,bench60-run-20261023-220109-4a98df51-tb2-03
+TB2,TB2-03,general-long-horizon-tasks,GPT-6-Astra,general-long-horizon-tasks/TB2/TB2-03/d5e17ae3bbc3fe2a,bench60-run-20261023-213417-0b5b9124-tb2-03-a0002
+TB2,TB2-03,general-long-horizon-tasks,GPT-6.1-Sol,general-long-horizon-tasks/TB2/TB2-03/ee85ec21e3996c8f,bench60-run-20261023-215612-f6fcfb8e-tb2-03
+TB2,TB2-04,general-long-horizon-tasks,Opus 5.5,general-long-horizon-tasks/TB2/TB2-04/2bdf7df05c8af343,bench60-run-20261023-204616-93c895eb-tb2-04-a0002
+TB2,TB2-04,general-long-horizon-tasks,Sonnet 5.5,general-long-horizon-tasks/TB2/TB2-04/2e1a7bc284e9fa0c,bench60-run-20261023-212845-101c2770-tb2-04-a0002
+TB2,TB2-04,general-long-horizon-tasks,Qwen 3.8 Max,general-long-horizon-tasks/TB2/TB2-04/dbf8800837740dfe,bench60-run-20261023-215753-ef6aa867-tb2-04-a0006
+TB2,TB2-04,general-long-horizon-tasks,DeepSeek V4.1 Flash,general-long-horizon-tasks/TB2/TB2-04/dbf8800837740dfe,bench60-run-20261023-215753-ef6aa867-tb2-04-a0006
+TB2,TB2-04,general-long-horizon-tasks,Kimi K3,general-long-horizon-tasks/TB2/TB2-04/dfd567766aa88d07,bench60-run-20261023-220109-4a98df51-tb2-04-a0005
+TB2,TB2-04,general-long-horizon-tasks,GPT-6-Astra,general-long-horizon-tasks/TB2/TB2-04/63d2b3141a7dd0db,bench60-run-20261023-213417-0b5b9124-tb2-04-a0002
+TB2,TB2-04,general-long-horizon-tasks,GPT-6.1-Sol,general-long-horizon-tasks/TB2/TB2-04/a702ead4ffcaaf2a,bench60-run-20261023-215612-f6fcfb8e-tb2-04-a0002
+TB2,TB2-05,general-long-horizon-tasks,Opus 5.5,general-long-horizon-tasks/TB2/TB2-05/364863faf9d0b755,bench60-run-20261023-204616-93c895eb-tb2-05-a0004
+TB2,TB2-05,general-long-horizon-tasks,Sonnet 5.5,general-long-horizon-tasks/TB2/TB2-05/2ba93c50bd81db87,bench60-run-20261023-212845-101c2770-tb2-05-a0003
+TB2,TB2-05,general-long-horizon-tasks,Qwen 3.8 Max,general-long-horizon-tasks/TB2/TB2-05/d4ae8d7157f0d2ea,bench60-run-20261023-215753-ef6aa867-tb2-05-a0003
+TB2,TB2-05,general-long-horizon-tasks,DeepSeek V4.1 Flash,general-long-horizon-tasks/TB2/TB2-05/ca4840a7ff3fd766,bench60-run-20261023-215612-f6fcfb8e-tb2-05-a0006
+TB2,TB2-05,general-long-horizon-tasks,Kimi K3,general-long-horizon-tasks/TB2/TB2-05/e24cbd99af3266f9,bench60-run-20261023-220109-4a98df51-tb2-05-a0006
+TB2,TB2-05,general-long-horizon-tasks,GPT-6-Astra,general-long-horizon-tasks/TB2/TB2-05/583dcb720278dfd1,bench60-run-20261023-213417-0b5b9124-tb2-05-a0006
+TB2,TB2-05,general-long-horizon-tasks,GPT-6.1-Sol,general-long-horizon-tasks/TB2/TB2-05/ca4840a7ff3fd766,bench60-run-20261023-215612-f6fcfb8e-tb2-05-a0006
+TB2,TB2-06,general-long-horizon-tasks,Opus 5.5,general-long-horizon-tasks/TB2/TB2-06/7ac522a71c026d2f,bench60-run-20261023-204616-93c895eb-tb2-06
+TB2,TB2-06,general-long-horizon-tasks,Sonnet 5.5,general-long-horizon-tasks/TB2/TB2-06/cc708f22fbfd2927,bench60-run-20261023-212845-101c2770-tb2-06-a0002
+TB2,TB2-06,general-long-horizon-tasks,Qwen 3.8 Max,general-long-horizon-tasks/TB2/TB2-06/c2d493b1fe22f8dc,bench60-run-20261023-215753-ef6aa867-tb2-06-a0003
+TB2,TB2-06,general-long-horizon-tasks,DeepSeek V4.1 Flash,general-long-horizon-tasks/TB2/TB2-06/3564094247380421,bench60-run-20261023-220109-4a98df51-tb2-06-a0003
+TB2,TB2-06,general-long-horizon-tasks,Kimi K3,general-long-horizon-tasks/TB2/TB2-06/3564094247380421,bench60-run-20261023-220109-4a98df51-tb2-06-a0003
+TB2,TB2-06,general-long-horizon-tasks,GPT-6-Astra,general-long-horizon-tasks/TB2/TB2-06/eec53b0bba907f48,bench60-run-20261023-213417-0b5b9124-tb2-06-a0002
+TB2,TB2-06,general-long-horizon-tasks,GPT-6.1-Sol,general-long-horizon-tasks/TB2/TB2-06/3ca980b8a1b421b6,bench60-run-20261023-215612-f6fcfb8e-tb2-06-a0002
+TB2,TB2-07,general-long-horizon-tasks,Opus 5.5,general-long-horizon-tasks/TB2/TB2-07/434370b071c9133b,bench60-run-20261023-204616-93c895eb-tb2-07-a0002
+TB2,TB2-07,general-long-horizon-tasks,Sonnet 5.5,general-long-horizon-tasks/TB2/TB2-07/a0612e4f453793eb,bench60-run-20261023-212845-101c2770-tb2-07-a0002
+TB2,TB2-07,general-long-horizon-tasks,Qwen 3.8 Max,general-long-horizon-tasks/TB2/TB2-07/79e2860c820d6923,bench60-run-20261023-215753-ef6aa867-tb2-07-a0003
+TB2,TB2-07,general-long-horizon-tasks,DeepSeek V4.1 Flash,general-long-horizon-tasks/TB2/TB2-07/79e2860c820d6923,bench60-run-20261023-215753-ef6aa867-tb2-07-a0003
+TB2,TB2-07,general-long-horizon-tasks,Kimi K3,general-long-horizon-tasks/TB2/TB2-07/838e51360cbea90f,bench60-run-20261023-220109-4a98df51-tb2-07-a0003
+TB2,TB2-07,general-long-horizon-tasks,GPT-6-Astra,general-long-horizon-tasks/TB2/TB2-07/75d26c54d39efe7e,bench60-run-20261023-213417-0b5b9124-tb2-07-a0002
+TB2,TB2-07,general-long-horizon-tasks,GPT-6.1-Sol,general-long-horizon-tasks/TB2/TB2-07/92a8ab5100cdf8f0,bench60-run-20261023-215612-f6fcfb8e-tb2-07-a0002
+TB2,TB2-08,general-long-horizon-tasks,Opus 5.5,general-long-horizon-tasks/TB2/TB2-08/80e100475bc3fd8a,bench60-run-20261023-204616-93c895eb-tb2-08-a0011
+TB2,TB2-08,general-long-horizon-tasks,Sonnet 5.5,general-long-horizon-tasks/TB2/TB2-08/e818cdbd40f61668,bench60-run-20261023-212845-101c2770-tb2-08-a0002
+TB2,TB2-08,general-long-horizon-tasks,Qwen 3.8 Max,general-long-horizon-tasks/TB2/TB2-08/fd2faf547ca7099b,bench60-run-20261023-215753-ef6aa867-tb2-08-a0002
+TB2,TB2-08,general-long-horizon-tasks,DeepSeek V4.1 Flash,general-long-horizon-tasks/TB2/TB2-08/fd2faf547ca7099b,bench60-run-20261023-215753-ef6aa867-tb2-08-a0002
+TB2,TB2-08,general-long-horizon-tasks,Kimi K3,general-long-horizon-tasks/TB2/TB2-08/ba5e1080dc68c43c,bench60-run-20261023-220109-4a98df51-tb2-08-a0003
+TB2,TB2-08,general-long-horizon-tasks,GPT-6-Astra,general-long-horizon-tasks/TB2/TB2-08/b142005aa38b1b91,bench60-run-20261023-213417-0b5b9124-tb2-08-a0002
+TB2,TB2-08,general-long-horizon-tasks,GPT-6.1-Sol,general-long-horizon-tasks/TB2/TB2-08/57225bfdab2e8117,bench60-run-20261023-215612-f6fcfb8e-tb2-08
+TB2,TB2-09,general-long-horizon-tasks,Opus 5.5,general-long-horizon-tasks/TB2/TB2-09/e8722d9241b61f6d,bench60-run-20261023-204616-93c895eb-tb2-09-a0004
+TB2,TB2-09,general-long-horizon-tasks,Sonnet 5.5,general-long-horizon-tasks/TB2/TB2-09/2615ec8cc149b964,bench60-run-20261023-212845-101c2770-tb2-09-a0002
+TB2,TB2-09,general-long-horizon-tasks,Qwen 3.8 Max,general-long-horizon-tasks/TB2/TB2-09/9373d0087103aba7,bench60-run-20261023-215753-ef6aa867-tb2-09-a0002
+TB2,TB2-09,general-long-horizon-tasks,DeepSeek V4.1 Flash,general-long-horizon-tasks/TB2/TB2-09/e8722d9241b61f6d,bench60-run-20261023-204616-93c895eb-tb2-09-a0004
+TB2,TB2-09,general-long-horizon-tasks,Kimi K3,general-long-horizon-tasks/TB2/TB2-09/58d860680cd5a68c,bench60-run-20261023-220109-4a98df51-tb2-09-a0003
+TB2,TB2-09,general-long-horizon-tasks,GPT-6-Astra,general-long-horizon-tasks/TB2/TB2-09/0dbef1551ddc9c6e,bench60-run-20261023-213417-0b5b9124-tb2-09
+TB2,TB2-09,general-long-horizon-tasks,GPT-6.1-Sol,general-long-horizon-tasks/TB2/TB2-09/107e89a4184bf08d,bench60-run-20261023-215612-f6fcfb8e-tb2-09-a0003
+TB2,TB2-10,general-long-horizon-tasks,Opus 5.5,general-long-horizon-tasks/TB2/TB2-10/314a431dea6cd2d3,bench60-run-20261023-204616-93c895eb-tb2-10-a0004
+TB2,TB2-10,general-long-horizon-tasks,Sonnet 5.5,general-long-horizon-tasks/TB2/TB2-10/bb3fb185f0a72ba1,bench60-run-20261023-212845-101c2770-tb2-10-a0002
+TB2,TB2-10,general-long-horizon-tasks,Qwen 3.8 Max,general-long-horizon-tasks/TB2/TB2-10/05ec859bc3ba22f5,bench60-run-20261023-215753-ef6aa867-tb2-10-a0003
+TB2,TB2-10,general-long-horizon-tasks,DeepSeek V4.1 Flash,general-long-horizon-tasks/TB2/TB2-10/314a431dea6cd2d3,bench60-run-20261023-204616-93c895eb-tb2-10-a0004
+TB2,TB2-10,general-long-horizon-tasks,Kimi K3,general-long-horizon-tasks/TB2/TB2-10/05788f1516492eb2,bench60-run-20261023-220109-4a98df51-tb2-10
+TB2,TB2-10,general-long-horizon-tasks,GPT-6-Astra,general-long-horizon-tasks/TB2/TB2-10/7a63be550578f9e9,bench60-run-20261023-213417-0b5b9124-tb2-10-a0002
+TB2,TB2-10,general-long-horizon-tasks,GPT-6.1-Sol,general-long-horizon-tasks/TB2/TB2-10/eb07fdae922fb362,bench60-run-20261023-215612-f6fcfb8e-tb2-10-a0002
+TBS,TBS-01,ai-for-science,Opus 5.5,ai-for-science/TBS/TBS-01/e10a8116ca70a19e,bench60-run-20261023-215445-46209080-tbs-01-a0007
+TBS,TBS-01,ai-for-science,Sonnet 5.5,ai-for-science/TBS/TBS-01/308c9f75f2461ef6,bench60-run-20261025-113452-697f7129-tbs-01-a0005
+TBS,TBS-01,ai-for-science,Qwen 3.8 Max,ai-for-science/TBS/TBS-01/9bc139c7559cdf13,bench60-run-20261025-154645-792fdb1c-tbs-01-a0005
+TBS,TBS-01,ai-for-science,DeepSeek V4.1 Flash,ai-for-science/TBS/TBS-01/f75afea70733fdac,bench60-run-20261103-140126-60c55a31-tbs-01
+TBS,TBS-01,ai-for-science,Kimi K3,ai-for-science/TBS/TBS-01/7a9c463c70d71637,bench60-run-20261025-154839-cacd18c2-tbs-01-a0006
+TBS,TBS-01,ai-for-science,GPT-6-Astra,ai-for-science/TBS/TBS-01/4daab2ed2e0db5ed,bench60-run-20261025-114712-fb7cd5b5-tbs-01-a0005
+TBS,TBS-01,ai-for-science,GPT-6.1-Sol,ai-for-science/TBS/TBS-01/0ad7f38bfeedd978,bench60-run-20261025-154540-1355a5a5-tbs-01-a0005
+TBS,TBS-02,ai-for-science,Opus 5.5,ai-for-science/TBS/TBS-02/9b580ce9ba32a139,bench60-run-20261023-215445-46209080-tbs-02-a0002
+TBS,TBS-02,ai-for-science,Sonnet 5.5,ai-for-science/TBS/TBS-02/0eae1374a30710a5,bench60-run-20261025-113452-697f7129-tbs-02
+TBS,TBS-02,ai-for-science,Qwen 3.8 Max,ai-for-science/TBS/TBS-02/6459f3bc6bef2382,bench60-run-20261025-154645-792fdb1c-tbs-02
+TBS,TBS-02,ai-for-science,DeepSeek V4.1 Flash,ai-for-science/TBS/TBS-02/5a76dde45b63e31c,bench60-run-20261025-154839-cacd18c2-tbs-02-a0002
+TBS,TBS-02,ai-for-science,Kimi K3,ai-for-science/TBS/TBS-02/5a76dde45b63e31c,bench60-run-20261025-154839-cacd18c2-tbs-02-a0002
+TBS,TBS-02,ai-for-science,GPT-6-Astra,ai-for-science/TBS/TBS-02/edb09f88e4623571,bench60-run-20261025-114712-fb7cd5b5-tbs-02
+TBS,TBS-02,ai-for-science,GPT-6.1-Sol,ai-for-science/TBS/TBS-02/9b12e158aeed2123,bench60-run-20261025-154540-1355a5a5-tbs-02
+TBS,TBS-03,ai-for-science,Opus 5.5,ai-for-science/TBS/TBS-03/c94142b4a9db97c0,bench60-run-20261023-215445-46209080-tbs-03-a0006
+TBS,TBS-03,ai-for-science,Sonnet 5.5,ai-for-science/TBS/TBS-03/cfcbe3a129047f59,bench60-run-20261025-113452-697f7129-tbs-03-a0003
+TBS,TBS-03,ai-for-science,Qwen 3.8 Max,ai-for-science/TBS/TBS-03/99fdd4a6594047a6,bench60-run-20261025-154645-792fdb1c-tbs-03
+TBS,TBS-03,ai-for-science,DeepSeek V4.1 Flash,ai-for-science/TBS/TBS-03/34caf68f0c129458,tbs-03
+TBS,TBS-03,ai-for-science,Kimi K3,ai-for-science/TBS/TBS-03/5b2471037316198e,bench60-run-20261025-154839-cacd18c2-tbs-03-a0003
+TBS,TBS-03,ai-for-science,GPT-6-Astra,ai-for-science/TBS/TBS-03/d6b84291f2d7b1d1,bench60-run-20261025-114712-fb7cd5b5-tbs-03-a0002
+TBS,TBS-03,ai-for-science,GPT-6.1-Sol,ai-for-science/TBS/TBS-03/86603999a56d391e,bench60-run-20261025-154540-1355a5a5-tbs-03
+TBS,TBS-06,ai-for-science,Opus 5.5,ai-for-science/TBS/TBS-06/bd17c189d0e2796d,bench60-run-20261023-215445-46209080-tbs-06-a0004
+TBS,TBS-06,ai-for-science,Sonnet 5.5,ai-for-science/TBS/TBS-06/925adef8d0fac0e5,bench60-run-20261025-113452-697f7129-tbs-06
+TBS,TBS-06,ai-for-science,Qwen 3.8 Max,ai-for-science/TBS/TBS-06/6c94b9bfdb3cd0c6,bench60-run-20261025-154645-792fdb1c-tbs-06-a0003
+TBS,TBS-06,ai-for-science,DeepSeek V4.1 Flash,ai-for-science/TBS/TBS-06/bd17c189d0e2796d,bench60-run-20261023-215445-46209080-tbs-06-a0004
+TBS,TBS-06,ai-for-science,Kimi K3,ai-for-science/TBS/TBS-06/4578b2cdfaf99f95,bench60-run-20261025-154839-cacd18c2-tbs-06-a0003
+TBS,TBS-06,ai-for-science,GPT-6-Astra,ai-for-science/TBS/TBS-06/186d089da78afc69,bench60-run-20261025-114712-fb7cd5b5-tbs-06
+TBS,TBS-06,ai-for-science,GPT-6.1-Sol,ai-for-science/TBS/TBS-06/dee2baf053226f32,bench60-run-20261025-154540-1355a5a5-tbs-06-a0004
+TBS,TBS-07,ai-for-science,Opus 5.5,ai-for-science/TBS/TBS-07/95e8a45cde51e9a8,bench60-run-20261023-215445-46209080-tbs-07-a0002
+TBS,TBS-07,ai-for-science,Sonnet 5.5,ai-for-science/TBS/TBS-07/edbe6e05ed596c24,bench60-run-20261025-113452-697f7129-tbs-07
+TBS,TBS-07,ai-for-science,Qwen 3.8 Max,ai-for-science/TBS/TBS-07/8b8f8968c2547a81,bench60-run-20261025-154645-792fdb1c-tbs-07-a0002
+TBS,TBS-07,ai-for-science,DeepSeek V4.1 Flash,ai-for-science/TBS/TBS-07/b140678da24e85c9,bench60-run-20261025-154839-cacd18c2-tbs-07-a0003
+TBS,TBS-07,ai-for-science,Kimi K3,ai-for-science/TBS/TBS-07/b140678da24e85c9,bench60-run-20261025-154839-cacd18c2-tbs-07-a0003
+TBS,TBS-07,ai-for-science,GPT-6-Astra,ai-for-science/TBS/TBS-07/aa69983c7a26db9e,bench60-run-20261025-114712-fb7cd5b5-tbs-07
+TBS,TBS-07,ai-for-science,GPT-6.1-Sol,ai-for-science/TBS/TBS-07/0c6e4ab739429ff5,bench60-run-20261025-154540-1355a5a5-tbs-07-a0002
+TBS,TBS-08,ai-for-science,Opus 5.5,ai-for-science/TBS/TBS-08/ce80ec2bcf2d7a9c,bench60-run-20261023-215445-46209080-tbs-08-a0005
+TBS,TBS-08,ai-for-science,Sonnet 5.5,ai-for-science/TBS/TBS-08/b93ed078699a8b59,bench60-run-20261025-113452-697f7129-tbs-08-a0002
+TBS,TBS-08,ai-for-science,Qwen 3.8 Max,ai-for-science/TBS/TBS-08/bb93018f7d4c5d65,bench60-run-20261025-154645-792fdb1c-tbs-08-a0005
+TBS,TBS-08,ai-for-science,DeepSeek V4.1 Flash,ai-for-science/TBS/TBS-08/125a5d7606b5e456,bench60-run-20261025-154540-1355a5a5-tbs-08-a0003
+TBS,TBS-08,ai-for-science,Kimi K3,ai-for-science/TBS/TBS-08/7bd456ecbd12ff1a,bench60-run-20261025-154839-cacd18c2-tbs-08-a0003
+TBS,TBS-08,ai-for-science,GPT-6-Astra,ai-for-science/TBS/TBS-08/4e4c467bfbe8f00b,bench60-run-20261025-114712-fb7cd5b5-tbs-08
+TBS,TBS-08,ai-for-science,GPT-6.1-Sol,ai-for-science/TBS/TBS-08/125a5d7606b5e456,bench60-run-20261025-154540-1355a5a5-tbs-08-a0003
+TBS,TBS-09,ai-for-science,Opus 5.5,ai-for-science/TBS/TBS-09/5afa0be18948b632,bench60-run-20261023-215445-46209080-tbs-09-a0002
+TBS,TBS-09,ai-for-science,Sonnet 5.5,ai-for-science/TBS/TBS-09/44a266c627fa7188,bench60-run-20261025-113452-697f7129-tbs-09-a0002
+TBS,TBS-09,ai-for-science,Qwen 3.8 Max,ai-for-science/TBS/TBS-09/e753b6536c8b8b0a,bench60-run-20261025-154645-792fdb1c-tbs-09-a0004
+TBS,TBS-09,ai-for-science,DeepSeek V4.1 Flash,ai-for-science/TBS/TBS-09/c62d7902eb1f4c7b,bench60-run-20261025-154839-cacd18c2-tbs-09-a0005
+TBS,TBS-09,ai-for-science,Kimi K3,ai-for-science/TBS/TBS-09/c62d7902eb1f4c7b,bench60-run-20261025-154839-cacd18c2-tbs-09-a0005
+TBS,TBS-09,ai-for-science,GPT-6-Astra,ai-for-science/TBS/TBS-09/9548aa32d50ed359,bench60-run-20261025-114712-fb7cd5b5-tbs-09-a0002
+TBS,TBS-09,ai-for-science,GPT-6.1-Sol,ai-for-science/TBS/TBS-09/835a9ede29b8549c,bench60-run-20261025-154540-1355a5a5-tbs-09-a0003
+TBS,TBS-10,ai-for-science,Opus 5.5,ai-for-science/TBS/TBS-10/7a60340f8c0b0821,bench60-run-20261023-215445-46209080-tbs-10-a0004
+TBS,TBS-10,ai-for-science,Sonnet 5.5,ai-for-science/TBS/TBS-10/eb8d911eddfbe12e,bench60-run-20261025-113452-697f7129-tbs-10-a0002
+TBS,TBS-10,ai-for-science,Qwen 3.8 Max,ai-for-science/TBS/TBS-10/5c251836e10344b0,bench60-run-20261025-154645-792fdb1c-tbs-10-a0003
+TBS,TBS-10,ai-for-science,DeepSeek V4.1 Flash,ai-for-science/TBS/TBS-10/2d872592831aa15c,bench60-run-20261025-154839-cacd18c2-tbs-10-a0003
+TBS,TBS-10,ai-for-science,Kimi K3,ai-for-science/TBS/TBS-10/2d872592831aa15c,bench60-run-20261025-154839-cacd18c2-tbs-10-a0003
+TBS,TBS-10,ai-for-science,GPT-6-Astra,ai-for-science/TBS/TBS-10/b32d1168a0d28e3b,bench60-run-20261025-114712-fb7cd5b5-tbs-10
+TBS,TBS-10,ai-for-science,GPT-6.1-Sol,ai-for-science/TBS/TBS-10/c06dcc67f375f777,bench60-run-20261025-154540-1355a5a5-tbs-10-a0003
