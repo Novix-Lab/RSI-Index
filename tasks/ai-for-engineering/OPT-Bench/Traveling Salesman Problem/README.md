@@ -2,7 +2,7 @@
 
 OPT-Bench · OPT-03 · 旅行商问题
 
-[Download the Harbor task](task.tgz) · [Runtime requirements](../../../../docs/running.md)
+[Download the Harbor task](Traveling%20Salesman%20Problem.tgz) · [Runtime requirements](../../../../docs/running.md)
 
 Select the research model when launching the run. All models use this package.
 

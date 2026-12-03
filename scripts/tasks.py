@@ -40,7 +40,8 @@ def load():
 
 def find(packages, task):
     key = task.casefold()
-    matches = [p for p in packages.values() if key in (p["task"].casefold(), p["task_name"].casefold())]
+    matches = [p for p in packages.values() if any(key == name.casefold() for name in
+               (p["task"], p["task_name"], PurePosixPath(p["path"]).parent.name, *p.get("aliases", ())))]
     if len(matches) != 1:
         raise ValueError(f"Unknown or ambiguous question: {task}. Use its study ID.")
     return matches[0]
@@ -177,11 +178,11 @@ def verify(packages):
         inspect(p)
     task_dirs = {}
     for p in packages.values():
-        name = p["task_name"]
+        name = p["task_name"].replace(": ", " - ")
         if len(relative(name).parts) != 1 or re.fullmatch(r"[A-Za-z0-9]+-[0-9]+", name):
             raise ValueError("Expected a task name for the directory")
         folder = Path("tasks", categories[p["benchmark"]], suite_names[p["benchmark"]], name)
-        if p["path"] != (folder / "task.tgz").as_posix():
+        if p["path"] != (folder / (name + ".tgz")).as_posix():
             raise ValueError("Archive path does not match task name")
         if p["package_id"] != "/".join((categories[p["benchmark"]], p["benchmark"], p["task"], p["sha256"][:16])):
             raise ValueError("Archive identifier does not match the selected package")

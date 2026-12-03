@@ -4,8 +4,8 @@
 
 | Task | Study ID |
 |---|---|
-| [mla_paged_decode_h16_ckv512_kpe64_ps1](mla_paged_decode_h16_ckv512_kpe64_ps1/) | FIB-03 |
-| [gdn_prefill_qk8_v16_d128_k_last](gdn_prefill_qk8_v16_d128_k_last/) | FIB-04 |
-| [gdn_mtp_qk8_v16_d128_k_last](gdn_mtp_qk8_v16_d128_k_last/) | FIB-07 |
-| [gqa_paged_decode_h16_kv2_d128_ps64](gqa_paged_decode_h16_kv2_d128_ps64/) | FIB-08 |
-| [gemm_n4096_k4096](gemm_n4096_k4096/) | FIB-09 |
+| [Paged Multi-Head Latent Attention Decoding](Paged%20Multi-Head%20Latent%20Attention%20Decoding/) | FIB-03 |
+| [Gated DeltaNet Prefill](Gated%20DeltaNet%20Prefill/) | FIB-04 |
+| [Gated DeltaNet Four-Token Prediction Verification](Gated%20DeltaNet%20Four-Token%20Prediction%20Verification/) | FIB-07 |
+| [Paged Grouped-Query Attention Decoding](Paged%20Grouped-Query%20Attention%20Decoding/) | FIB-08 |
+| [FP16 General Matrix Multiplication](FP16%20General%20Matrix%20Multiplication/) | FIB-09 |

@@ -56,6 +56,6 @@ python scripts/smoke.py --full
 
 ## 题包
 
-在题目目录中下载 `task.tgz`，或用题号、题目名解包。评分所需资源见[运行条件](docs/running.md)。每道题当前选用的版本和来源列在[题包清单](manifests/packages.json)中。
+在题目目录中下载以论文题名命名的 `.tgz` 文件，或用题号、题目名解包。评分所需资源见[运行条件](docs/running.md)。每道题当前选用的版本和来源列在[题包清单](manifests/packages.json)中。
 
 [第三方来源与许可](THIRD_PARTY.md) · [如何贡献新的 benchmark 题包](docs/add-benchmark.zh-CN.md)

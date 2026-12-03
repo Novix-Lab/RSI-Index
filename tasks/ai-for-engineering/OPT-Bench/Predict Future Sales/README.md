@@ -2,7 +2,7 @@
 
 OPT-Bench · OPT-06 · 商店商品销量预测
 
-[Download the Harbor task](task.tgz) · [Runtime requirements](../../../../docs/running.md)
+[Download the Harbor task](Predict%20Future%20Sales.tgz) · [Runtime requirements](../../../../docs/running.md)
 
 Select the research model when launching the run. All models use this package.
 

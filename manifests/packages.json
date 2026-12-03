@@ -3,7 +3,7 @@
     "package_id": "ai-for-ai-infrastructure/FIB/FIB-03/54d124d7ab67d653",
     "benchmark": "FIB",
     "task": "FIB-03",
-    "path": "tasks/ai-for-ai-infrastructure/FlashInfer-Bench/mla_paged_decode_h16_ckv512_kpe64_ps1/task.tgz",
+    "path": "tasks/ai-for-ai-infrastructure/FlashInfer-Bench/Paged Multi-Head Latent Attention Decoding/Paged Multi-Head Latent Attention Decoding.tgz",
     "sha256": "54d124d7ab67d6534c27c812ffa8662fbd878f4fb1f730da25f25723650c700d",
     "bytes": 202111,
     "included_files": 115,
@@ -13,14 +13,17 @@
     "runtime_secret": null,
     "changes": [],
     "source": "https://huggingface.co/datasets/flashinfer-ai/flashinfer-trace/resolve/da915083d4c7c5e61aa3005e3d17ae488e0fc71c/definitions/mla_paged/mla_paged_decode_h16_ckv512_kpe64_ps1.json",
-    "task_name": "mla_paged_decode_h16_ckv512_kpe64_ps1",
-    "extract_as": "bench60-run-20261031-204814-2834783d-fib-03-a0002"
+    "task_name": "Paged Multi-Head Latent Attention Decoding",
+    "extract_as": "bench60-run-20261031-204814-2834783d-fib-03-a0002",
+    "aliases": [
+      "mla_paged_decode_h16_ckv512_kpe64_ps1"
+    ]
   },
   {
     "package_id": "ai-for-ai-infrastructure/FIB/FIB-04/4cf131eefc7356bf",
     "benchmark": "FIB",
     "task": "FIB-04",
-    "path": "tasks/ai-for-ai-infrastructure/FlashInfer-Bench/gdn_prefill_qk8_v16_d128_k_last/task.tgz",
+    "path": "tasks/ai-for-ai-infrastructure/FlashInfer-Bench/Gated DeltaNet Prefill/Gated DeltaNet Prefill.tgz",
     "sha256": "4cf131eefc7356bf17e037ea46e2b557550dde1ce9ed1f4d17e6340d596c0249",
     "bytes": 212062,
     "included_files": 115,
@@ -30,14 +33,17 @@
     "runtime_secret": null,
     "changes": [],
     "source": "https://huggingface.co/datasets/flashinfer-ai/flashinfer-trace/resolve/da915083d4c7c5e61aa3005e3d17ae488e0fc71c/definitions/gdn/gdn_prefill_qk8_v16_d128_k_last.json",
-    "task_name": "gdn_prefill_qk8_v16_d128_k_last",
-    "extract_as": "bench60-run-20261026-114327-8d40b7f5-fib-04-a0006"
+    "task_name": "Gated DeltaNet Prefill",
+    "extract_as": "bench60-run-20261026-114327-8d40b7f5-fib-04-a0006",
+    "aliases": [
+      "gdn_prefill_qk8_v16_d128_k_last"
+    ]
   },
   {
     "package_id": "ai-for-ai-infrastructure/FIB/FIB-07/51d618d13145bc24",
     "benchmark": "FIB",
     "task": "FIB-07",
-    "path": "tasks/ai-for-ai-infrastructure/FlashInfer-Bench/gdn_mtp_qk8_v16_d128_k_last/task.tgz",
+    "path": "tasks/ai-for-ai-infrastructure/FlashInfer-Bench/Gated DeltaNet Four-Token Prediction Verification/Gated DeltaNet Four-Token Prediction Verification.tgz",
     "sha256": "51d618d13145bc24a58fa1f463c32789b7ce1026e9340f06afa1d4a7429522fb",
     "bytes": 203463,
     "included_files": 115,
@@ -47,14 +53,17 @@
     "runtime_secret": null,
     "changes": [],
     "source": "https://huggingface.co/datasets/flashinfer-ai/flashinfer-trace/resolve/da915083d4c7c5e61aa3005e3d17ae488e0fc71c/definitions/gdn/gdn_mtp_qk8_v16_d128_k_last.json",
-    "task_name": "gdn_mtp_qk8_v16_d128_k_last",
-    "extract_as": "bench60-run-20261027-130559-c3f543a7-fib-07-a0004"
+    "task_name": "Gated DeltaNet Four-Token Prediction Verification",
+    "extract_as": "bench60-run-20261027-130559-c3f543a7-fib-07-a0004",
+    "aliases": [
+      "gdn_mtp_qk8_v16_d128_k_last"
+    ]
   },
   {
     "package_id": "ai-for-ai-infrastructure/FIB/FIB-08/ff268e48d26cc3d4",
     "benchmark": "FIB",
     "task": "FIB-08",
-    "path": "tasks/ai-for-ai-infrastructure/FlashInfer-Bench/gqa_paged_decode_h16_kv2_d128_ps64/task.tgz",
+    "path": "tasks/ai-for-ai-infrastructure/FlashInfer-Bench/Paged Grouped-Query Attention Decoding/Paged Grouped-Query Attention Decoding.tgz",
     "sha256": "ff268e48d26cc3d45a81a1284316b54d6ac5f849ac8dcb730b1edcbbf92ab0cb",
     "bytes": 197042,
     "included_files": 115,
@@ -64,14 +73,17 @@
     "runtime_secret": null,
     "changes": [],
     "source": "https://huggingface.co/datasets/flashinfer-ai/flashinfer-trace/resolve/da915083d4c7c5e61aa3005e3d17ae488e0fc71c/definitions/gqa_paged/gqa_paged_decode_h16_kv2_d128_ps64.json",
-    "task_name": "gqa_paged_decode_h16_kv2_d128_ps64",
-    "extract_as": "bench60-run-20261031-204814-2834783d-fib-08-a0002"
+    "task_name": "Paged Grouped-Query Attention Decoding",
+    "extract_as": "bench60-run-20261031-204814-2834783d-fib-08-a0002",
+    "aliases": [
+      "gqa_paged_decode_h16_kv2_d128_ps64"
+    ]
   },
   {
     "package_id": "ai-for-ai-infrastructure/FIB/FIB-09/63f775c7339d8ab6",
     "benchmark": "FIB",
     "task": "FIB-09",
-    "path": "tasks/ai-for-ai-infrastructure/FlashInfer-Bench/gemm_n4096_k4096/task.tgz",
+    "path": "tasks/ai-for-ai-infrastructure/FlashInfer-Bench/FP16 General Matrix Multiplication/FP16 General Matrix Multiplication.tgz",
     "sha256": "63f775c7339d8ab65347422ce73bffc16b13707f2d7b3e58c867f73b20b63679",
     "bytes": 189558,
     "included_files": 115,
@@ -81,14 +93,17 @@
     "runtime_secret": null,
     "changes": [],
     "source": "https://huggingface.co/datasets/flashinfer-ai/flashinfer-trace/resolve/da915083d4c7c5e61aa3005e3d17ae488e0fc71c/definitions/gemm/gemm_n4096_k4096.json",
-    "task_name": "gemm_n4096_k4096",
-    "extract_as": "bench60-run-20261031-204814-2834783d-fib-09-a0003"
+    "task_name": "FP16 General Matrix Multiplication",
+    "extract_as": "bench60-run-20261031-204814-2834783d-fib-09-a0003",
+    "aliases": [
+      "gemm_n4096_k4096"
+    ]
   },
   {
     "package_id": "ai-for-ai-infrastructure/KBV/KBV-01/6520a2e8b951060a",
     "benchmark": "KBV",
     "task": "KBV-01",
-    "path": "tasks/ai-for-ai-infrastructure/KernelBench-Verified/GEMM Divide Sum and Scale/task.tgz",
+    "path": "tasks/ai-for-ai-infrastructure/KernelBench-Verified/General Matrix Multiplication, Division, Summation, and Scaling/General Matrix Multiplication, Division, Summation, and Scaling.tgz",
     "sha256": "6520a2e8b951060a76122f7099f1289590b2714fa26991c64fea2fcea0a278b0",
     "bytes": 83286,
     "included_files": 38,
@@ -98,14 +113,17 @@
     "runtime_secret": null,
     "changes": [],
     "source": "https://github.com/facebookresearch/kernel_bench_verified/blob/main/KernelBench/level2/14_Gemm_Divide_Sum_Scaling.py",
-    "task_name": "GEMM Divide Sum and Scale",
-    "extract_as": "bench60-run-20261024-142557-868f7c49-kbv-01-a0002"
+    "task_name": "General Matrix Multiplication, Division, Summation, and Scaling",
+    "extract_as": "bench60-run-20261024-142557-868f7c49-kbv-01-a0002",
+    "aliases": [
+      "GEMM Divide Sum and Scale"
+    ]
   },
   {
     "package_id": "ai-for-ai-infrastructure/KBV/KBV-02/a1fc2bc352bf231a",
     "benchmark": "KBV",
     "task": "KBV-02",
-    "path": "tasks/ai-for-ai-infrastructure/KernelBench-Verified/Cross Entropy Loss/task.tgz",
+    "path": "tasks/ai-for-ai-infrastructure/KernelBench-Verified/Cross-Entropy Loss/Cross-Entropy Loss.tgz",
     "sha256": "a1fc2bc352bf231a4bf9efac6803a6176650a13effac7419a089c0e43865d96c",
     "bytes": 93227,
     "included_files": 40,
@@ -115,14 +133,17 @@
     "runtime_secret": null,
     "changes": [],
     "source": "https://github.com/facebookresearch/kernel_bench_verified/blob/main/KernelBench/level1/95_CrossEntropyLoss.py",
-    "task_name": "Cross Entropy Loss",
-    "extract_as": "bench60-run-20261024-141933-596f02b0-kbv-02-a0002"
+    "task_name": "Cross-Entropy Loss",
+    "extract_as": "bench60-run-20261024-141933-596f02b0-kbv-02-a0002",
+    "aliases": [
+      "Cross Entropy Loss"
+    ]
   },
   {
     "package_id": "ai-for-ai-infrastructure/KBV/KBV-03/0efc0b3d3ad083d7",
     "benchmark": "KBV",
     "task": "KBV-03",
-    "path": "tasks/ai-for-ai-infrastructure/KernelBench-Verified/Dilated Conv2D with Asymmetric Kernel and Padding/task.tgz",
+    "path": "tasks/ai-for-ai-infrastructure/KernelBench-Verified/Dilated and Padded 2D Convolution with Square Input and Asymmetric Kernel/Dilated and Padded 2D Convolution with Square Input and Asymmetric Kernel.tgz",
     "sha256": "0efc0b3d3ad083d7b5436fb7b731886bb46d6073de33fbbde7e71d24e90df978",
     "bytes": 84699,
     "included_files": 38,
@@ -132,14 +153,17 @@
     "runtime_secret": null,
     "changes": [],
     "source": "https://github.com/facebookresearch/kernel_bench_verified/blob/main/KernelBench/level1/80_conv_standard_2D_square_input_asymmetric_kernel___dilated____padded__.py",
-    "task_name": "Dilated Conv2D with Asymmetric Kernel and Padding",
-    "extract_as": "bench60-run-20261024-141933-596f02b0-kbv-03-a0002"
+    "task_name": "Dilated and Padded 2D Convolution with Square Input and Asymmetric Kernel",
+    "extract_as": "bench60-run-20261024-141933-596f02b0-kbv-03-a0002",
+    "aliases": [
+      "Dilated Conv2D with Asymmetric Kernel and Padding"
+    ]
   },
   {
     "package_id": "ai-for-ai-infrastructure/KBV/KBV-04/21f98928e21be49c",
     "benchmark": "KBV",
     "task": "KBV-04",
-    "path": "tasks/ai-for-ai-infrastructure/KernelBench-Verified/Transposed Conv1D/task.tgz",
+    "path": "tasks/ai-for-ai-infrastructure/KernelBench-Verified/One-Dimensional Transposed Convolution/One-Dimensional Transposed Convolution.tgz",
     "sha256": "21f98928e21be49c8bda2945b258e645011e36a8204e5a6488e5d15b77145c95",
     "bytes": 84452,
     "included_files": 38,
@@ -149,14 +173,17 @@
     "runtime_secret": null,
     "changes": [],
     "source": "https://github.com/facebookresearch/kernel_bench_verified/blob/main/KernelBench/level1/64_conv_transposed_1D.py",
-    "task_name": "Transposed Conv1D",
-    "extract_as": "bench60-run-20261024-141933-596f02b0-kbv-04-a0002"
+    "task_name": "One-Dimensional Transposed Convolution",
+    "extract_as": "bench60-run-20261024-141933-596f02b0-kbv-04-a0002",
+    "aliases": [
+      "Transposed Conv1D"
+    ]
   },
   {
     "package_id": "ai-for-ai-infrastructure/KBV/KBV-05/8030a4b7c4c94dce",
     "benchmark": "KBV",
     "task": "KBV-05",
-    "path": "tasks/ai-for-ai-infrastructure/KernelBench-Verified/Conv2D with Asymmetric Input and Square Kernel/task.tgz",
+    "path": "tasks/ai-for-ai-infrastructure/KernelBench-Verified/2D Convolution with Asymmetric Input and Square Kernel/2D Convolution with Asymmetric Input and Square Kernel.tgz",
     "sha256": "8030a4b7c4c94dce4efc5761f4ba4355be842aca2326fe4bacac9b92042ec5f3",
     "bytes": 84664,
     "included_files": 38,
@@ -166,14 +193,17 @@
     "runtime_secret": null,
     "changes": [],
     "source": "https://github.com/facebookresearch/kernel_bench_verified/blob/main/KernelBench/level1/55_conv_standard_2D__asymmetric_input__square_kernel.py",
-    "task_name": "Conv2D with Asymmetric Input and Square Kernel",
-    "extract_as": "bench60-run-20261024-141933-596f02b0-kbv-05-a0002"
+    "task_name": "2D Convolution with Asymmetric Input and Square Kernel",
+    "extract_as": "bench60-run-20261024-141933-596f02b0-kbv-05-a0002",
+    "aliases": [
+      "Conv2D with Asymmetric Input and Square Kernel"
+    ]
   },
   {
     "package_id": "ai-for-ai-infrastructure/KBV/KBV-06/031c422c58b8823b",
     "benchmark": "KBV",
     "task": "KBV-06",
-    "path": "tasks/ai-for-ai-infrastructure/KernelBench-Verified/Matrix Multiplication with Both Operands Transposed/task.tgz",
+    "path": "tasks/ai-for-ai-infrastructure/KernelBench-Verified/Matrix Multiplication with Both Operands Transposed/Matrix Multiplication with Both Operands Transposed.tgz",
     "sha256": "031c422c58b8823b137223c8e718e09ebb30d5a3b912b97fa27347f93bee6738",
     "bytes": 82819,
     "included_files": 38,
@@ -190,7 +220,7 @@
     "package_id": "ai-for-ai-infrastructure/KBV/KBV-07/720beb35cfc0f39f",
     "benchmark": "KBV",
     "task": "KBV-07",
-    "path": "tasks/ai-for-ai-infrastructure/KernelBench-Verified/Dilated Transposed Conv1D/task.tgz",
+    "path": "tasks/ai-for-ai-infrastructure/KernelBench-Verified/Dilated One-Dimensional Transposed Convolution/Dilated One-Dimensional Transposed Convolution.tgz",
     "sha256": "720beb35cfc0f39fd133b0a8c306c162419e0f52562903fe28fc15a19b0435cf",
     "bytes": 84239,
     "included_files": 38,
@@ -200,14 +230,17 @@
     "runtime_secret": null,
     "changes": [],
     "source": "https://github.com/facebookresearch/kernel_bench_verified/blob/main/KernelBench/level1/74_conv_transposed_1D_dilated.py",
-    "task_name": "Dilated Transposed Conv1D",
-    "extract_as": "bench60-run-20261024-135008-2b647a47-kbv-07-a0004"
+    "task_name": "Dilated One-Dimensional Transposed Convolution",
+    "extract_as": "bench60-run-20261024-135008-2b647a47-kbv-07-a0004",
+    "aliases": [
+      "Dilated Transposed Conv1D"
+    ]
   },
   {
     "package_id": "ai-for-ai-infrastructure/KBV/KBV-08/476516578bd26f6d",
     "benchmark": "KBV",
     "task": "KBV-08",
-    "path": "tasks/ai-for-ai-infrastructure/KernelBench-Verified/GEMM Multiply and LeakyReLU/task.tgz",
+    "path": "tasks/ai-for-ai-infrastructure/KernelBench-Verified/General Matrix Multiplication, Multiplication, and Leaky ReLU/General Matrix Multiplication, Multiplication, and Leaky ReLU.tgz",
     "sha256": "476516578bd26f6d5193fba85b97ae63e93bed608febaa62a91417e7fcabb920",
     "bytes": 83031,
     "included_files": 38,
@@ -217,14 +250,17 @@
     "runtime_secret": null,
     "changes": [],
     "source": "https://github.com/facebookresearch/kernel_bench_verified/blob/main/KernelBench/level2/12_Gemm_Multiply_LeakyReLU.py",
-    "task_name": "GEMM Multiply and LeakyReLU",
-    "extract_as": "bench60-run-20261024-141933-596f02b0-kbv-08-a0002"
+    "task_name": "General Matrix Multiplication, Multiplication, and Leaky ReLU",
+    "extract_as": "bench60-run-20261024-141933-596f02b0-kbv-08-a0002",
+    "aliases": [
+      "GEMM Multiply and LeakyReLU"
+    ]
   },
   {
     "package_id": "ai-for-ai-infrastructure/KBV/KBV-09/7dd40ad28a213ae5",
     "benchmark": "KBV",
     "task": "KBV-09",
-    "path": "tasks/ai-for-ai-infrastructure/KernelBench-Verified/GEMM ReLU and Divide/task.tgz",
+    "path": "tasks/ai-for-ai-infrastructure/KernelBench-Verified/General Matrix Multiplication, ReLU, and Division/General Matrix Multiplication, ReLU, and Division.tgz",
     "sha256": "7dd40ad28a213ae5e8ea6bb95b6f8011a7d30f62a6abeded820c577a126002aa",
     "bytes": 82713,
     "included_files": 38,
@@ -234,14 +270,17 @@
     "runtime_secret": null,
     "changes": [],
     "source": "https://github.com/facebookresearch/kernel_bench_verified/blob/main/KernelBench/level2/63_Gemm_ReLU_Divide.py",
-    "task_name": "GEMM ReLU and Divide",
-    "extract_as": "bench60-run-20261024-141933-596f02b0-kbv-09-a0002"
+    "task_name": "General Matrix Multiplication, ReLU, and Division",
+    "extract_as": "bench60-run-20261024-141933-596f02b0-kbv-09-a0002",
+    "aliases": [
+      "GEMM ReLU and Divide"
+    ]
   },
   {
     "package_id": "ai-for-ai-infrastructure/KBV/KBV-10/c0771a7e3c5b7c42",
     "benchmark": "KBV",
     "task": "KBV-10",
-    "path": "tasks/ai-for-ai-infrastructure/KernelBench-Verified/Matrix Multiplication Divide and GELU/task.tgz",
+    "path": "tasks/ai-for-ai-infrastructure/KernelBench-Verified/Matrix Multiplication, Division, and GELU/Matrix Multiplication, Division, and GELU.tgz",
     "sha256": "c0771a7e3c5b7c42733088df647909e04cf999dd9dcd7e8ba27e2a6f1348e271",
     "bytes": 83173,
     "included_files": 38,
@@ -251,14 +290,17 @@
     "runtime_secret": null,
     "changes": [],
     "source": "https://github.com/facebookresearch/kernel_bench_verified/blob/main/KernelBench/level2/86_Matmul_Divide_GELU.py",
-    "task_name": "Matrix Multiplication Divide and GELU",
-    "extract_as": "bench60-run-20261024-142557-868f7c49-kbv-10-a0002"
+    "task_name": "Matrix Multiplication, Division, and GELU",
+    "extract_as": "bench60-run-20261024-142557-868f7c49-kbv-10-a0002",
+    "aliases": [
+      "Matrix Multiplication Divide and GELU"
+    ]
   },
   {
     "package_id": "ai-for-engineering/OPT/OPT-01/238825f7c961cd8c",
     "benchmark": "OPT",
     "task": "OPT-01",
-    "path": "tasks/ai-for-engineering/OPT-Bench/Maximum Clique/task.tgz",
+    "path": "tasks/ai-for-engineering/OPT-Bench/Maximum Clique Problem/Maximum Clique Problem.tgz",
     "sha256": "238825f7c961cd8c9d16f39960dfa1f5d6aa88b2d9f1ef328cdf7b4fb2e374c5",
     "bytes": 25309,
     "included_files": 19,
@@ -268,14 +310,17 @@
     "runtime_secret": null,
     "changes": [],
     "source": "https://huggingface.co/datasets/OPT-Bench/OPT-Bench",
-    "task_name": "Maximum Clique",
-    "extract_as": "bench60-run-20261023-190848-bdfaa041-opt-01"
+    "task_name": "Maximum Clique Problem",
+    "extract_as": "bench60-run-20261023-190848-bdfaa041-opt-01",
+    "aliases": [
+      "Maximum Clique"
+    ]
   },
   {
     "package_id": "ai-for-engineering/OPT/OPT-02/9ef056aee1e6edd2",
     "benchmark": "OPT",
     "task": "OPT-02",
-    "path": "tasks/ai-for-engineering/OPT-Bench/Set Cover/task.tgz",
+    "path": "tasks/ai-for-engineering/OPT-Bench/Set Cover Problem/Set Cover Problem.tgz",
     "sha256": "9ef056aee1e6edd200b742305a595a4bf464a1503efe42942b6741882d7cbb46",
     "bytes": 13462,
     "included_files": 19,
@@ -285,14 +330,17 @@
     "runtime_secret": null,
     "changes": [],
     "source": "https://huggingface.co/datasets/OPT-Bench/OPT-Bench",
-    "task_name": "Set Cover",
-    "extract_as": "bench60-run-20261023-190848-bdfaa041-opt-02-a0002"
+    "task_name": "Set Cover Problem",
+    "extract_as": "bench60-run-20261023-190848-bdfaa041-opt-02-a0002",
+    "aliases": [
+      "Set Cover"
+    ]
   },
   {
     "package_id": "ai-for-engineering/OPT/OPT-03/b740342ce83e3ac7",
     "benchmark": "OPT",
     "task": "OPT-03",
-    "path": "tasks/ai-for-engineering/OPT-Bench/Traveling Salesman Problem/task.tgz",
+    "path": "tasks/ai-for-engineering/OPT-Bench/Traveling Salesman Problem/Traveling Salesman Problem.tgz",
     "sha256": "b740342ce83e3ac7a906351befa63b93436a38cd611dc3367e782826a8618058",
     "bytes": 18178,
     "included_files": 19,
@@ -309,7 +357,7 @@
     "package_id": "ai-for-engineering/OPT/OPT-04/5ae9cac032066b86",
     "benchmark": "OPT",
     "task": "OPT-04",
-    "path": "tasks/ai-for-engineering/OPT-Bench/Graph Coloring/task.tgz",
+    "path": "tasks/ai-for-engineering/OPT-Bench/Graph Coloring Problem/Graph Coloring Problem.tgz",
     "sha256": "5ae9cac032066b863fb376a4b99afd2af7a585b399b3231466ee93cbbcf0194b",
     "bytes": 24668,
     "included_files": 19,
@@ -319,14 +367,17 @@
     "runtime_secret": null,
     "changes": [],
     "source": "https://huggingface.co/datasets/OPT-Bench/OPT-Bench",
-    "task_name": "Graph Coloring",
-    "extract_as": "bench60-run-20261023-190848-bdfaa041-opt-04"
+    "task_name": "Graph Coloring Problem",
+    "extract_as": "bench60-run-20261023-190848-bdfaa041-opt-04",
+    "aliases": [
+      "Graph Coloring"
+    ]
   },
   {
     "package_id": "ai-for-engineering/OPT/OPT-05/1f132f0f59d428c5",
     "benchmark": "OPT",
     "task": "OPT-05",
-    "path": "tasks/ai-for-engineering/OPT-Bench/Hamiltonian Cycle/task.tgz",
+    "path": "tasks/ai-for-engineering/OPT-Bench/Hamiltonian Cycle Problem/Hamiltonian Cycle Problem.tgz",
     "sha256": "1f132f0f59d428c5bc49564fe522c183ea89d53b33bd6e645a50d1ef444bfb0c",
     "bytes": 14276,
     "included_files": 19,
@@ -336,14 +387,17 @@
     "runtime_secret": null,
     "changes": [],
     "source": "https://huggingface.co/datasets/OPT-Bench/OPT-Bench",
-    "task_name": "Hamiltonian Cycle",
-    "extract_as": "bench60-run-20261023-190848-bdfaa041-opt-05"
+    "task_name": "Hamiltonian Cycle Problem",
+    "extract_as": "bench60-run-20261023-190848-bdfaa041-opt-05",
+    "aliases": [
+      "Hamiltonian Cycle"
+    ]
   },
   {
     "package_id": "ai-for-engineering/OPT/OPT-06/0f11dc64869cdbc9",
     "benchmark": "OPT",
     "task": "OPT-06",
-    "path": "tasks/ai-for-engineering/OPT-Bench/Predict Future Sales/task.tgz",
+    "path": "tasks/ai-for-engineering/OPT-Bench/Predict Future Sales/Predict Future Sales.tgz",
     "sha256": "0f11dc64869cdbc96b58b3faf680fb342bd782945e40f6e6eae3d6d776b30f9b",
     "bytes": 17508,
     "included_files": 17,
@@ -360,7 +414,7 @@
     "package_id": "ai-for-engineering/OPT/OPT-07/bb6e1d845aebead1",
     "benchmark": "OPT",
     "task": "OPT-07",
-    "path": "tasks/ai-for-engineering/OPT-Bench/Telstra Network Disruptions/task.tgz",
+    "path": "tasks/ai-for-engineering/OPT-Bench/Telstra Network Disruptions/Telstra Network Disruptions.tgz",
     "sha256": "bb6e1d845aebead14bbbe8a9081448bed0ceee061dc388ecec6c728923caf2c6",
     "bytes": 18082,
     "included_files": 17,
@@ -377,7 +431,7 @@
     "package_id": "ai-for-engineering/OPT/OPT-08/9ed8a6dc1b9f4df9",
     "benchmark": "OPT",
     "task": "OPT-08",
-    "path": "tasks/ai-for-engineering/OPT-Bench/Book Sales Forecasting/task.tgz",
+    "path": "tasks/ai-for-engineering/OPT-Bench/Book Sales Forecasting (Tabular Playground Series, September 2022)/Book Sales Forecasting (Tabular Playground Series, September 2022).tgz",
     "sha256": "9ed8a6dc1b9f4df9140dd0a691ff64580bd8f7d1d9a2e118dbdcbfdfc9a81331",
     "bytes": 16983,
     "included_files": 17,
@@ -387,14 +441,17 @@
     "runtime_secret": null,
     "changes": [],
     "source": "https://huggingface.co/datasets/OPT-Bench/OPT-Bench",
-    "task_name": "Book Sales Forecasting",
-    "extract_as": "bench60-run-20261023-164757-b7491b1b-opt-08-a0002"
+    "task_name": "Book Sales Forecasting (Tabular Playground Series, September 2022)",
+    "extract_as": "bench60-run-20261023-164757-b7491b1b-opt-08-a0002",
+    "aliases": [
+      "Book Sales Forecasting"
+    ]
   },
   {
     "package_id": "ai-for-engineering/OPT/OPT-09/97d715fd1b142ead",
     "benchmark": "OPT",
     "task": "OPT-09",
-    "path": "tasks/ai-for-engineering/OPT-Bench/Air Pollution Prediction/task.tgz",
+    "path": "tasks/ai-for-engineering/OPT-Bench/Air Pollution Prediction (Tabular Playground Series, July 2021)/Air Pollution Prediction (Tabular Playground Series, July 2021).tgz",
     "sha256": "97d715fd1b142ead759325058d7cb82ae8120b4149e0f207866d166acf736a4e",
     "bytes": 17317,
     "included_files": 17,
@@ -404,14 +461,17 @@
     "runtime_secret": null,
     "changes": [],
     "source": "https://huggingface.co/datasets/OPT-Bench/OPT-Bench",
-    "task_name": "Air Pollution Prediction",
-    "extract_as": "bench60-run-20261023-182633-75f3a406-opt-09-a0002"
+    "task_name": "Air Pollution Prediction (Tabular Playground Series, July 2021)",
+    "extract_as": "bench60-run-20261023-182633-75f3a406-opt-09-a0002",
+    "aliases": [
+      "Air Pollution Prediction"
+    ]
   },
   {
     "package_id": "ai-for-engineering/OPT/OPT-10/a3e1d57a69c497dc",
     "benchmark": "OPT",
     "task": "OPT-10",
-    "path": "tasks/ai-for-engineering/OPT-Bench/Sentiment Analysis on Movie Reviews/task.tgz",
+    "path": "tasks/ai-for-engineering/OPT-Bench/Sentiment Analysis on Movie Reviews/Sentiment Analysis on Movie Reviews.tgz",
     "sha256": "a3e1d57a69c497dc3774f92b2341d8a0ed984bbf53ecc281760bc44c3a1293a5",
     "bytes": 17246,
     "included_files": 17,
@@ -428,7 +488,7 @@
     "package_id": "ai-for-ai-research/PB/PB-05/6c6132e8d9482d5e",
     "benchmark": "PB",
     "task": "PB-05",
-    "path": "tasks/ai-for-ai-research/PaperBench/pinn/task.tgz",
+    "path": "tasks/ai-for-ai-research/PaperBench/Challenges in Training PINNs - A Loss Landscape Perspective/Challenges in Training PINNs - A Loss Landscape Perspective.tgz",
     "sha256": "6c6132e8d9482d5e66fc888780b6c01a14506b6a5e60c1a4eea392b3fa0d6383",
     "bytes": 422566,
     "included_files": 50,
@@ -442,14 +502,17 @@
       "portable-configuration"
     ],
     "source": "https://github.com/openai/frontier-evals/tree/51052cede8cc608f95bb00346635e03759013e5a/project/paperbench/data/papers/pinn",
-    "task_name": "pinn",
-    "extract_as": "bench60-run-20261031-205050-8b64be3b-pb-05-a0004"
+    "task_name": "Challenges in Training PINNs: A Loss Landscape Perspective",
+    "extract_as": "bench60-run-20261031-205050-8b64be3b-pb-05-a0004",
+    "aliases": [
+      "pinn"
+    ]
   },
   {
     "package_id": "ai-for-ai-research/PB/PB-06/b72e8cb6281a980e",
     "benchmark": "PB",
     "task": "PB-06",
-    "path": "tasks/ai-for-ai-research/PaperBench/rice/task.tgz",
+    "path": "tasks/ai-for-ai-research/PaperBench/RICE - Breaking Through the Training Bottlenecks of Reinforcement Learning with Explanation/RICE - Breaking Through the Training Bottlenecks of Reinforcement Learning with Explanation.tgz",
     "sha256": "b72e8cb6281a980edb7c33d4b686105eea1f05c8e125951fca0e07070a8e6d05",
     "bytes": 355451,
     "included_files": 51,
@@ -463,14 +526,17 @@
       "portable-configuration"
     ],
     "source": "https://github.com/openai/frontier-evals/tree/main/project/paperbench",
-    "task_name": "rice",
-    "extract_as": "bench60-run-20261027-164406-9a2cdfcf-pb-06-a0009"
+    "task_name": "RICE: Breaking Through the Training Bottlenecks of Reinforcement Learning with Explanation",
+    "extract_as": "bench60-run-20261027-164406-9a2cdfcf-pb-06-a0009",
+    "aliases": [
+      "rice"
+    ]
   },
   {
     "package_id": "ai-for-ai-research/PB/PB-08/207517e216236e45",
     "benchmark": "PB",
     "task": "PB-08",
-    "path": "tasks/ai-for-ai-research/PaperBench/adaptive-pruning/task.tgz",
+    "path": "tasks/ai-for-ai-research/PaperBench/APT - Adaptive Pruning and Tuning Pretrained Language Models for Efficient Training and Inference/APT - Adaptive Pruning and Tuning Pretrained Language Models for Efficient Training and Inference.tgz",
     "sha256": "207517e216236e45f57361a3e90bd81adb4e9f06f3f27687df995045bdcc8cf5",
     "bytes": 332583,
     "included_files": 50,
@@ -484,14 +550,17 @@
       "portable-configuration"
     ],
     "source": "https://github.com/openai/frontier-evals/tree/main/project/paperbench",
-    "task_name": "adaptive-pruning",
-    "extract_as": "bench60-run-20261031-205050-8b64be3b-pb-08-a0003"
+    "task_name": "APT: Adaptive Pruning and Tuning Pretrained Language Models for Efficient Training and Inference",
+    "extract_as": "bench60-run-20261031-205050-8b64be3b-pb-08-a0003",
+    "aliases": [
+      "adaptive-pruning"
+    ]
   },
   {
     "package_id": "ai-for-ai-research/PB/PB-09/f38c5739823d17e5",
     "benchmark": "PB",
     "task": "PB-09",
-    "path": "tasks/ai-for-ai-research/PaperBench/test-time-model-adaptation/task.tgz",
+    "path": "tasks/ai-for-ai-research/PaperBench/Test-Time Model Adaptation with Only Forward Passes/Test-Time Model Adaptation with Only Forward Passes.tgz",
     "sha256": "f38c5739823d17e544d69d8a0183eaaf53915533f8d3933d01203421a1957b7c",
     "bytes": 334486,
     "included_files": 53,
@@ -506,14 +575,17 @@
       "removed-credential"
     ],
     "source": "https://github.com/openai/frontier-evals/tree/main/project/paperbench",
-    "task_name": "test-time-model-adaptation",
-    "extract_as": "bench60-run-20261027-164658-f7719c63-pb-09-a0008"
+    "task_name": "Test-Time Model Adaptation with Only Forward Passes",
+    "extract_as": "bench60-run-20261027-164658-f7719c63-pb-09-a0008",
+    "aliases": [
+      "test-time-model-adaptation"
+    ]
   },
   {
     "package_id": "ai-for-ai-research/PB/PB-10/968611adf1a76fbb",
     "benchmark": "PB",
     "task": "PB-10",
-    "path": "tasks/ai-for-ai-research/PaperBench/all-in-one/task.tgz",
+    "path": "tasks/ai-for-ai-research/PaperBench/All-in-one simulation-based inference/All-in-one simulation-based inference.tgz",
     "sha256": "968611adf1a76fbb93733c2da7b700a4b3bc5edf8874906a0ac4d07312d6b0c0",
     "bytes": 339903,
     "included_files": 50,
@@ -527,14 +599,17 @@
       "portable-configuration"
     ],
     "source": "https://arxiv.org/abs/2609.24972",
-    "task_name": "all-in-one",
-    "extract_as": "bench60-run-20261027-165053-82efe6af-pb-10-a0005"
+    "task_name": "All-in-one simulation-based inference",
+    "extract_as": "bench60-run-20261027-165053-82efe6af-pb-10-a0005",
+    "aliases": [
+      "all-in-one"
+    ]
   },
   {
     "package_id": "general-long-horizon-tasks/TB2/TB2-01/9aa59aeff5d47905",
     "benchmark": "TB2",
     "task": "TB2-01",
-    "path": "tasks/general-long-horizon-tasks/Terminal-Bench 2.1/sam-cell-seg/task.tgz",
+    "path": "tasks/general-long-horizon-tasks/Terminal-Bench 2.1/Histopathology Cell Segmentation with MobileSAM/Histopathology Cell Segmentation with MobileSAM.tgz",
     "sha256": "9aa59aeff5d4790503d40e92fe27adcfd945ac7149945ef26eae37d196a5a624",
     "bytes": 21994,
     "included_files": 14,
@@ -544,14 +619,17 @@
     "runtime_secret": null,
     "changes": [],
     "source": "https://github.com/harbor-framework/terminal-bench-2-1/tree/main/tasks/sam-cell-seg",
-    "task_name": "sam-cell-seg",
-    "extract_as": "bench60-run-20261023-220109-4a98df51-tb2-01-a0003"
+    "task_name": "Histopathology Cell Segmentation with MobileSAM",
+    "extract_as": "bench60-run-20261023-220109-4a98df51-tb2-01-a0003",
+    "aliases": [
+      "sam-cell-seg"
+    ]
   },
   {
     "package_id": "general-long-horizon-tasks/TB2/TB2-02/fe29b2b48f01db61",
     "benchmark": "TB2",
     "task": "TB2-02",
-    "path": "tasks/general-long-horizon-tasks/Terminal-Bench 2.1/train-fasttext/task.tgz",
+    "path": "tasks/general-long-horizon-tasks/Terminal-Bench 2.1/Train fastText for Yelp Review Classification/Train fastText for Yelp Review Classification.tgz",
     "sha256": "fe29b2b48f01db614e25c5a0375bcc7fe261ed8490766004d0f5242e60fb27c7",
     "bytes": 13549,
     "included_files": 13,
@@ -561,14 +639,17 @@
     "runtime_secret": null,
     "changes": [],
     "source": "https://github.com/harbor-framework/terminal-bench-2-1/tree/main/tasks/train-fasttext",
-    "task_name": "train-fasttext",
-    "extract_as": "bench60-run-20261023-220109-4a98df51-tb2-02-a0003"
+    "task_name": "Train fastText for Yelp Review Classification",
+    "extract_as": "bench60-run-20261023-220109-4a98df51-tb2-02-a0003",
+    "aliases": [
+      "train-fasttext"
+    ]
   },
   {
     "package_id": "general-long-horizon-tasks/TB2/TB2-03/24e9c531cb52a2d7",
     "benchmark": "TB2",
     "task": "TB2-03",
-    "path": "tasks/general-long-horizon-tasks/Terminal-Bench 2.1/filter-js-from-html/task.tgz",
+    "path": "tasks/general-long-horizon-tasks/Terminal-Bench 2.1/Filter JavaScript from HTML/Filter JavaScript from HTML.tgz",
     "sha256": "24e9c531cb52a2d7dee1aa0a459b080f6c7c63592d56a2619e5a0739728ef02c",
     "bytes": 12932,
     "included_files": 11,
@@ -578,14 +659,17 @@
     "runtime_secret": null,
     "changes": [],
     "source": "https://github.com/harbor-framework/terminal-bench-2-1/tree/main/tasks/filter-js-from-html",
-    "task_name": "filter-js-from-html",
-    "extract_as": "bench60-run-20261023-204616-93c895eb-tb2-03-a0006"
+    "task_name": "Filter JavaScript from HTML",
+    "extract_as": "bench60-run-20261023-204616-93c895eb-tb2-03-a0006",
+    "aliases": [
+      "filter-js-from-html"
+    ]
   },
   {
     "package_id": "general-long-horizon-tasks/TB2/TB2-04/dbf8800837740dfe",
     "benchmark": "TB2",
     "task": "TB2-04",
-    "path": "tasks/general-long-horizon-tasks/Terminal-Bench 2.1/make-doom-for-mips/task.tgz",
+    "path": "tasks/general-long-horizon-tasks/Terminal-Bench 2.1/Build Doom for a MIPS Virtual Machine/Build Doom for a MIPS Virtual Machine.tgz",
     "sha256": "dbf8800837740dfe42155acb561547b460a6d302cecb7020f0940583335c0881",
     "bytes": 30035,
     "included_files": 14,
@@ -595,14 +679,17 @@
     "runtime_secret": null,
     "changes": [],
     "source": "https://github.com/harbor-framework/terminal-bench-2-1/tree/main/tasks/make-doom-for-mips",
-    "task_name": "make-doom-for-mips",
-    "extract_as": "bench60-run-20261023-215753-ef6aa867-tb2-04-a0006"
+    "task_name": "Build Doom for a MIPS Virtual Machine",
+    "extract_as": "bench60-run-20261023-215753-ef6aa867-tb2-04-a0006",
+    "aliases": [
+      "make-doom-for-mips"
+    ]
   },
   {
     "package_id": "general-long-horizon-tasks/TB2/TB2-05/ca4840a7ff3fd766",
     "benchmark": "TB2",
     "task": "TB2-05",
-    "path": "tasks/general-long-horizon-tasks/Terminal-Bench 2.1/torch-pipeline-parallelism/task.tgz",
+    "path": "tasks/general-long-horizon-tasks/Terminal-Bench 2.1/Pipeline-Parallel LLaMA Training in PyTorch/Pipeline-Parallel LLaMA Training in PyTorch.tgz",
     "sha256": "ca4840a7ff3fd766b08647664b2d958bd00fcfe9f034c89def54628ee447a94c",
     "bytes": 15034,
     "included_files": 11,
@@ -612,14 +699,17 @@
     "runtime_secret": null,
     "changes": [],
     "source": "https://github.com/harbor-framework/terminal-bench-2-1/tree/main/tasks/torch-pipeline-parallelism",
-    "task_name": "torch-pipeline-parallelism",
-    "extract_as": "bench60-run-20261023-215612-f6fcfb8e-tb2-05-a0006"
+    "task_name": "Pipeline-Parallel LLaMA Training in PyTorch",
+    "extract_as": "bench60-run-20261023-215612-f6fcfb8e-tb2-05-a0006",
+    "aliases": [
+      "torch-pipeline-parallelism"
+    ]
   },
   {
     "package_id": "general-long-horizon-tasks/TB2/TB2-06/3564094247380421",
     "benchmark": "TB2",
     "task": "TB2-06",
-    "path": "tasks/general-long-horizon-tasks/Terminal-Bench 2.1/gpt2-codegolf/task.tgz",
+    "path": "tasks/general-long-horizon-tasks/Terminal-Bench 2.1/GPT-2 Code Golf/GPT-2 Code Golf.tgz",
     "sha256": "35640942473804211fec1cb8a93637b737ebd8ab31cb697d3d7d330144e6fc98",
     "bytes": 13191,
     "included_files": 11,
@@ -629,14 +719,17 @@
     "runtime_secret": null,
     "changes": [],
     "source": "https://github.com/harbor-framework/terminal-bench-2-1/tree/main/tasks/gpt2-codegolf",
-    "task_name": "gpt2-codegolf",
-    "extract_as": "bench60-run-20261023-220109-4a98df51-tb2-06-a0003"
+    "task_name": "GPT-2 Code Golf",
+    "extract_as": "bench60-run-20261023-220109-4a98df51-tb2-06-a0003",
+    "aliases": [
+      "gpt2-codegolf"
+    ]
   },
   {
     "package_id": "general-long-horizon-tasks/TB2/TB2-07/79e2860c820d6923",
     "benchmark": "TB2",
     "task": "TB2-07",
-    "path": "tasks/general-long-horizon-tasks/Terminal-Bench 2.1/extract-moves-from-video/task.tgz",
+    "path": "tasks/general-long-horizon-tasks/Terminal-Bench 2.1/Extract Player Commands from a Zork Video/Extract Player Commands from a Zork Video.tgz",
     "sha256": "79e2860c820d6923e26c6d5ce865c5dadaf93c1cc0db24621cd8b311b5faec84",
     "bytes": 14187,
     "included_files": 12,
@@ -646,14 +739,17 @@
     "runtime_secret": null,
     "changes": [],
     "source": "https://github.com/harbor-framework/terminal-bench-2-1/tree/main/tasks/extract-moves-from-video",
-    "task_name": "extract-moves-from-video",
-    "extract_as": "bench60-run-20261023-215753-ef6aa867-tb2-07-a0003"
+    "task_name": "Extract Player Commands from a Zork Video",
+    "extract_as": "bench60-run-20261023-215753-ef6aa867-tb2-07-a0003",
+    "aliases": [
+      "extract-moves-from-video"
+    ]
   },
   {
     "package_id": "general-long-horizon-tasks/TB2/TB2-08/fd2faf547ca7099b",
     "benchmark": "TB2",
     "task": "TB2-08",
-    "path": "tasks/general-long-horizon-tasks/Terminal-Bench 2.1/protein-assembly/task.tgz",
+    "path": "tasks/general-long-horizon-tasks/Terminal-Bench 2.1/Constrained Protein Assembly/Constrained Protein Assembly.tgz",
     "sha256": "fd2faf547ca7099b355c15a0f694e32dcf5f58a34a18e768d8a2ceff4dadbac7",
     "bytes": 18325,
     "included_files": 14,
@@ -663,14 +759,17 @@
     "runtime_secret": null,
     "changes": [],
     "source": "https://github.com/harbor-framework/terminal-bench-2-1/tree/main/tasks/protein-assembly",
-    "task_name": "protein-assembly",
-    "extract_as": "bench60-run-20261023-215753-ef6aa867-tb2-08-a0002"
+    "task_name": "Constrained Protein Assembly",
+    "extract_as": "bench60-run-20261023-215753-ef6aa867-tb2-08-a0002",
+    "aliases": [
+      "protein-assembly"
+    ]
   },
   {
     "package_id": "general-long-horizon-tasks/TB2/TB2-09/e8722d9241b61f6d",
     "benchmark": "TB2",
     "task": "TB2-09",
-    "path": "tasks/general-long-horizon-tasks/Terminal-Bench 2.1/install-windows-3.11/task.tgz",
+    "path": "tasks/general-long-horizon-tasks/Terminal-Bench 2.1/Install Windows for Workgroups 3.11 in QEMU/Install Windows for Workgroups 3.11 in QEMU.tgz",
     "sha256": "e8722d9241b61f6d1b00f8a113d87ece19da37927a7c04a8d539d4b26686d578",
     "bytes": 24267,
     "included_files": 20,
@@ -680,14 +779,17 @@
     "runtime_secret": null,
     "changes": [],
     "source": "https://github.com/harbor-framework/terminal-bench-2-1/tree/main/tasks/install-windows-3.11",
-    "task_name": "install-windows-3.11",
-    "extract_as": "bench60-run-20261023-204616-93c895eb-tb2-09-a0004"
+    "task_name": "Install Windows for Workgroups 3.11 in QEMU",
+    "extract_as": "bench60-run-20261023-204616-93c895eb-tb2-09-a0004",
+    "aliases": [
+      "install-windows-3.11"
+    ]
   },
   {
     "package_id": "general-long-horizon-tasks/TB2/TB2-10/314a431dea6cd2d3",
     "benchmark": "TB2",
     "task": "TB2-10",
-    "path": "tasks/general-long-horizon-tasks/Terminal-Bench 2.1/query-optimize/task.tgz",
+    "path": "tasks/general-long-horizon-tasks/Terminal-Bench 2.1/Optimize an Open English WordNet Query in SQLite/Optimize an Open English WordNet Query in SQLite.tgz",
     "sha256": "314a431dea6cd2d3f8d334f3e864f324fe1b53ee4778476d4ef5b5b4175669b6",
     "bytes": 15969,
     "included_files": 13,
@@ -697,14 +799,17 @@
     "runtime_secret": null,
     "changes": [],
     "source": "https://github.com/harbor-framework/terminal-bench-2-1/tree/main/tasks/query-optimize",
-    "task_name": "query-optimize",
-    "extract_as": "bench60-run-20261023-204616-93c895eb-tb2-10-a0004"
+    "task_name": "Optimize an Open English WordNet Query in SQLite",
+    "extract_as": "bench60-run-20261023-204616-93c895eb-tb2-10-a0004",
+    "aliases": [
+      "query-optimize"
+    ]
   },
   {
     "package_id": "ai-for-science/TBS/TBS-01/f75afea70733fdac",
     "benchmark": "TBS",
     "task": "TBS-01",
-    "path": "tasks/ai-for-science/Terminal-Bench-Science/onsager-ising-lean/task.tgz",
+    "path": "tasks/ai-for-science/Terminal-Bench-Science/Formalize Onsager’s Free Energy for the Two-Dimensional Ising Model in Lean/Formalize Onsager’s Free Energy for the Two-Dimensional Ising Model in Lean.tgz",
     "sha256": "f75afea70733fdac0f8cda0c38f5fe55bad82230a714405aab09e9de8d9dd60c",
     "bytes": 30755,
     "included_files": 30,
@@ -714,14 +819,17 @@
     "runtime_secret": null,
     "changes": [],
     "source": "https://github.com/harbor-framework/terminal-bench-science/tree/v0.1.0/tasks/mathematical-sciences/formal-mathematics/onsager-ising-lean",
-    "task_name": "onsager-ising-lean",
-    "extract_as": "bench60-run-20261103-140126-60c55a31-tbs-01"
+    "task_name": "Formalize Onsager’s Free Energy for the Two-Dimensional Ising Model in Lean",
+    "extract_as": "bench60-run-20261103-140126-60c55a31-tbs-01",
+    "aliases": [
+      "onsager-ising-lean"
+    ]
   },
   {
     "package_id": "ai-for-science/TBS/TBS-02/5a76dde45b63e31c",
     "benchmark": "TBS",
     "task": "TBS-02",
-    "path": "tasks/ai-for-science/Terminal-Bench-Science/inverse-waveguide-shape/task.tgz",
+    "path": "tasks/ai-for-science/Terminal-Bench-Science/Recover the Axial Refractive-Index Profile of an Optical Waveguide/Recover the Axial Refractive-Index Profile of an Optical Waveguide.tgz",
     "sha256": "5a76dde45b63e31c099be70fdfcee6deeffdbe3fb724da6a0219519b37a392a0",
     "bytes": 290511,
     "included_files": 78,
@@ -731,14 +839,17 @@
     "runtime_secret": null,
     "changes": [],
     "source": "https://github.com/harbor-framework/terminal-bench-science/tree/v0.1.0/tasks/physical-sciences/physics/inverse-waveguide-shape",
-    "task_name": "inverse-waveguide-shape",
-    "extract_as": "bench60-run-20261025-154839-cacd18c2-tbs-02-a0002"
+    "task_name": "Recover the Axial Refractive-Index Profile of an Optical Waveguide",
+    "extract_as": "bench60-run-20261025-154839-cacd18c2-tbs-02-a0002",
+    "aliases": [
+      "inverse-waveguide-shape"
+    ]
   },
   {
     "package_id": "ai-for-science/TBS/TBS-03/c94142b4a9db97c0",
     "benchmark": "TBS",
     "task": "TBS-03",
-    "path": "tasks/ai-for-science/Terminal-Bench-Science/small-area-equivalence/task.tgz",
+    "path": "tasks/ai-for-science/Terminal-Bench-Science/Small-Area Survey Estimation and Joint Prediction/Small-Area Survey Estimation and Joint Prediction.tgz",
     "sha256": "c94142b4a9db97c02dce427d18d8b3a1f560e19c1cd023e752acab5bc57164e1",
     "bytes": 471270,
     "included_files": 36,
@@ -748,14 +859,17 @@
     "runtime_secret": null,
     "changes": [],
     "source": "https://github.com/harbor-framework/terminal-bench-science/tree/v0.1.0/tasks/mathematical-sciences/statistics/small-area-equivalence",
-    "task_name": "small-area-equivalence",
-    "extract_as": "bench60-run-20261023-215445-46209080-tbs-03-a0006"
+    "task_name": "Small-Area Survey Estimation and Joint Prediction",
+    "extract_as": "bench60-run-20261023-215445-46209080-tbs-03-a0006",
+    "aliases": [
+      "small-area-equivalence"
+    ]
   },
   {
     "package_id": "ai-for-science/TBS/TBS-06/bd17c189d0e2796d",
     "benchmark": "TBS",
     "task": "TBS-06",
-    "path": "tasks/ai-for-science/Terminal-Bench-Science/navigation-sensor-calibration/task.tgz",
+    "path": "tasks/ai-for-science/Terminal-Bench-Science/Off-Road Navigation Sensor Calibration and Trajectory Estimation/Off-Road Navigation Sensor Calibration and Trajectory Estimation.tgz",
     "sha256": "bd17c189d0e2796d107cea3af97378a655cf40634d2829e47fd3c18facaa473e",
     "bytes": 1986861,
     "included_files": 66,
@@ -765,14 +879,17 @@
     "runtime_secret": null,
     "changes": [],
     "source": "https://github.com/harbor-framework/terminal-bench-science/tree/v0.1.0/tasks/engineering-sciences/electrical-engineering/navigation-sensor-calibration",
-    "task_name": "navigation-sensor-calibration",
-    "extract_as": "bench60-run-20261023-215445-46209080-tbs-06-a0004"
+    "task_name": "Off-Road Navigation Sensor Calibration and Trajectory Estimation",
+    "extract_as": "bench60-run-20261023-215445-46209080-tbs-06-a0004",
+    "aliases": [
+      "navigation-sensor-calibration"
+    ]
   },
   {
     "package_id": "ai-for-science/TBS/TBS-07/b140678da24e85c9",
     "benchmark": "TBS",
     "task": "TBS-07",
-    "path": "tasks/ai-for-science/Terminal-Bench-Science/koopman-mfg-id/task.tgz",
+    "path": "tasks/ai-for-science/Terminal-Bench-Science/Koopman Mean Field Game Identification and Equilibrium Prediction/Koopman Mean Field Game Identification and Equilibrium Prediction.tgz",
     "sha256": "b140678da24e85c96997e29946c44fa83794ad3c93b54cca69741f5dd2aadbea",
     "bytes": 31319,
     "included_files": 18,
@@ -782,14 +899,17 @@
     "runtime_secret": null,
     "changes": [],
     "source": "https://github.com/harbor-framework/terminal-bench-science/tree/v0.1.0/tasks/mathematical-sciences/applied-mathematics/koopman-mfg-id",
-    "task_name": "koopman-mfg-id",
-    "extract_as": "bench60-run-20261025-154839-cacd18c2-tbs-07-a0003"
+    "task_name": "Koopman Mean Field Game Identification and Equilibrium Prediction",
+    "extract_as": "bench60-run-20261025-154839-cacd18c2-tbs-07-a0003",
+    "aliases": [
+      "koopman-mfg-id"
+    ]
   },
   {
     "package_id": "ai-for-science/TBS/TBS-08/125a5d7606b5e456",
     "benchmark": "TBS",
     "task": "TBS-08",
-    "path": "tasks/ai-for-science/Terminal-Bench-Science/highdim-mediation-debiasing/task.tgz",
+    "path": "tasks/ai-for-science/Terminal-Bench-Science/High-Dimensional Causal Mediation and Debiasing/High-Dimensional Causal Mediation and Debiasing.tgz",
     "sha256": "125a5d7606b5e45654224b378cd3dc86d0ae4289e5e1ba742f476f49b1deff2c",
     "bytes": 42691,
     "included_files": 24,
@@ -799,14 +919,17 @@
     "runtime_secret": null,
     "changes": [],
     "source": "https://github.com/harbor-framework/terminal-bench-science/tree/v0.1.0/tasks/mathematical-sciences/statistics/highdim-mediation-debiasing",
-    "task_name": "highdim-mediation-debiasing",
-    "extract_as": "bench60-run-20261025-154540-1355a5a5-tbs-08-a0003"
+    "task_name": "High-Dimensional Causal Mediation and Debiasing",
+    "extract_as": "bench60-run-20261025-154540-1355a5a5-tbs-08-a0003",
+    "aliases": [
+      "highdim-mediation-debiasing"
+    ]
   },
   {
     "package_id": "ai-for-science/TBS/TBS-09/c62d7902eb1f4c7b",
     "benchmark": "TBS",
     "task": "TBS-09",
-    "path": "tasks/ai-for-science/Terminal-Bench-Science/cmb-cross-inference/task.tgz",
+    "path": "tasks/ai-for-science/Terminal-Bench-Science/Multifrequency Cosmic Microwave Background Polarization Inference/Multifrequency Cosmic Microwave Background Polarization Inference.tgz",
     "sha256": "c62d7902eb1f4c7bb6ce3e21d1935bd8fa605e19c083f87980eebf7985c8aa79",
     "bytes": 89437,
     "included_files": 29,
@@ -816,14 +939,17 @@
     "runtime_secret": null,
     "changes": [],
     "source": "https://github.com/harbor-framework/terminal-bench-science/tree/v0.1.0/tasks/physical-sciences/astronomy/cmb-cross-inference",
-    "task_name": "cmb-cross-inference",
-    "extract_as": "bench60-run-20261025-154839-cacd18c2-tbs-09-a0005"
+    "task_name": "Multifrequency Cosmic Microwave Background Polarization Inference",
+    "extract_as": "bench60-run-20261025-154839-cacd18c2-tbs-09-a0005",
+    "aliases": [
+      "cmb-cross-inference"
+    ]
   },
   {
     "package_id": "ai-for-science/TBS/TBS-10/2d872592831aa15c",
     "benchmark": "TBS",
     "task": "TBS-10",
-    "path": "tasks/ai-for-science/Terminal-Bench-Science/linked-cell-suppression/task.tgz",
+    "path": "tasks/ai-for-science/Terminal-Bench-Science/Complementary Cell Suppression Across Linked Statistical Tables/Complementary Cell Suppression Across Linked Statistical Tables.tgz",
     "sha256": "2d872592831aa15c212a7abb4b62f282ebb8d790146e6ac5f22c2634acd79b26",
     "bytes": 856262,
     "included_files": 54,
@@ -833,7 +959,10 @@
     "runtime_secret": null,
     "changes": [],
     "source": "https://github.com/harbor-framework/terminal-bench-science/tree/v0.1.0/tasks/mathematical-sciences/operations-research/linked-cell-suppression",
-    "task_name": "linked-cell-suppression",
-    "extract_as": "bench60-run-20261025-154839-cacd18c2-tbs-10-a0003"
+    "task_name": "Complementary Cell Suppression Across Linked Statistical Tables",
+    "extract_as": "bench60-run-20261025-154839-cacd18c2-tbs-10-a0003",
+    "aliases": [
+      "linked-cell-suppression"
+    ]
   }
 ]

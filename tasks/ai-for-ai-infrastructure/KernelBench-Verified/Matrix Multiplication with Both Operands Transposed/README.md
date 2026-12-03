@@ -2,7 +2,7 @@
 
 KernelBench-Verified · KBV-06 · 两个操作数均转置的矩阵乘法
 
-[Download the Harbor task](task.tgz) · [Runtime requirements](../../../../docs/running.md)
+[Download the Harbor task](Matrix%20Multiplication%20with%20Both%20Operands%20Transposed.tgz) · [Runtime requirements](../../../../docs/running.md)
 
 Select the research model when launching the run. All models use this package.
 

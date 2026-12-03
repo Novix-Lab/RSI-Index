@@ -2,7 +2,7 @@
 
 OPT-Bench · OPT-10 · 影评情感分类
 
-[Download the Harbor task](task.tgz) · [Runtime requirements](../../../../docs/running.md)
+[Download the Harbor task](Sentiment%20Analysis%20on%20Movie%20Reviews.tgz) · [Runtime requirements](../../../../docs/running.md)
 
 Select the research model when launching the run. All models use this package.
 

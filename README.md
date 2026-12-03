@@ -58,7 +58,7 @@ The demonstration checks that the original OPT-01 scorer completes all five inst
 
 ## Task packages
 
-Download `task.tgz` from a question directory or unpack it by study ID or task name. The [package catalog](manifests/packages.json) records the chosen revision and its source. See [runtime requirements](docs/running.md) for external assets and hardware.
+Download the `.tgz` named for the paper’s task from its question directory or unpack it by study ID or task name. The [package catalog](manifests/packages.json) records the chosen revision and its source. See [runtime requirements](docs/running.md) for external assets and hardware.
 
 ## Repository
 

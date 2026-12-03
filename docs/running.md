@@ -1,6 +1,6 @@
 # Running a released task
 
-Use Python 3.11 or later in the repository root. Each question has a single `task.tgz`. Use the study ID or the task name. Choose the research model in your launcher. Each archive contains a single Harbor layout. The unpack command restores the slug expected by the historical adapter and refuses to overwrite an existing output directory.
+Use Python 3.11 or later in the repository root. Each study question has one `.tgz` named for its title in the paper. Colons in filenames are written as spaced hyphens. Look up a question by its study ID, paper title or previous release name. Choose the research model in your launcher. Each archive contains a single Harbor layout. The unpack command restores the slug expected by the historical adapter and refuses to overwrite an existing output directory.
 
 ~~~bash
 python scripts/tasks.py verify

@@ -85,7 +85,9 @@ def main():
         dst = folder / "task.tgz"
         rel = dst.relative_to(ROOT).as_posix()
         baseline = json.loads((ROOT / "manifests/packages.json").read_text(encoding="utf-8"))
-        if any(x["path"].casefold() == rel.casefold() for x in baseline):
+        if any((ROOT / x["path"]).parent.parent == folder.parent and
+               title.casefold() in {n.casefold() for n in
+               ((ROOT / x["path"]).parent.name, *x.get("aliases", ()))} for x in baseline):
             cli.error("This question already has an original-study package in the main catalog")
         with tarfile.open(archive, "r:gz") as tar:
             members = tar.getmembers()
