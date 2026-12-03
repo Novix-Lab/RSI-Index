@@ -10,11 +10,11 @@ The selected packages depend on the PaperBench runtime image, reproduction envir
 
 | Task | Study title | Upstream task | Public archive revisions |
 |---|---|---|---:|
-| [PB-05](../../tasks/ai-for-ai-research/PB/PB-05) | PINN训练：损失景观与二阶优化 | [pinn](https://github.com/openai/frontier-evals/tree/51052cede8cc608f95bb00346635e03759013e5a/project/paperbench/data/papers/pinn) | 7 |
-| [PB-06](../../tasks/ai-for-ai-research/PB/PB-06) | 用解释缓解强化学习训练瓶颈 | [rice](https://github.com/openai/frontier-evals/tree/main/project/paperbench) | 7 |
-| [PB-08](../../tasks/ai-for-ai-research/PB/PB-08) | 预训练语言模型自适应剪枝与调优 | [adaptive-pruning](https://github.com/openai/frontier-evals/tree/main/project/paperbench) | 7 |
-| [PB-09](../../tasks/ai-for-ai-research/PB/PB-09) | 仅前向传播的测试时模型适应 | [test-time-model-adaptation](https://github.com/openai/frontier-evals/tree/main/project/paperbench) | 7 |
-| [PB-10](../../tasks/ai-for-ai-research/PB/PB-10) | 统一的基于模拟的统计推断 | [all-in-one](https://arxiv.org/abs/2609.24972) | 7 |
+| [pinn](../../tasks/ai-for-ai-research/PaperBench/pinn) · PB-05 | PINN训练：损失景观与二阶优化 | [pinn](https://github.com/openai/frontier-evals/tree/51052cede8cc608f95bb00346635e03759013e5a/project/paperbench/data/papers/pinn) | 7 |
+| [rice](../../tasks/ai-for-ai-research/PaperBench/rice) · PB-06 | 用解释缓解强化学习训练瓶颈 | [rice](https://github.com/openai/frontier-evals/tree/main/project/paperbench) | 7 |
+| [adaptive-pruning](../../tasks/ai-for-ai-research/PaperBench/adaptive-pruning) · PB-08 | 预训练语言模型自适应剪枝与调优 | [adaptive-pruning](https://github.com/openai/frontier-evals/tree/main/project/paperbench) | 7 |
+| [test-time-model-adaptation](../../tasks/ai-for-ai-research/PaperBench/test-time-model-adaptation) · PB-09 | 仅前向传播的测试时模型适应 | [test-time-model-adaptation](https://github.com/openai/frontier-evals/tree/main/project/paperbench) | 7 |
+| [all-in-one](../../tasks/ai-for-ai-research/PaperBench/all-in-one) · PB-10 | 统一的基于模拟的统计推断 | [all-in-one](https://arxiv.org/abs/2609.24972) | 7 |
 
 ~~~bash
 python scripts/tasks.py list --bench PB

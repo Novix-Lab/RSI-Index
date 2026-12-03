@@ -155,6 +155,7 @@ def verify(rows, packages):
     if (len(taxonomy), len(suites), sum(b["tasks"] for b in suites)) != (5, 13, 104):
         raise ValueError("Benchmark taxonomy mismatch")
     expected = {b["code"]: b["tasks"] for b in suites if b["packages_in_this_release"]}
+    suite_names = {b["code"]: b["name"] for b in suites if b["packages_in_this_release"]}
     if counts != {bench: 7 * n for bench, n in expected.items()}:
         raise ValueError("Release coverage differs from taxonomy")
     models = {r["model"] for r in rows}
@@ -162,10 +163,26 @@ def verify(rows, packages):
         raise ValueError("Incomplete model coverage")
     if {p.relative_to(ROOT).as_posix() for p in (ROOT / "tasks").rglob("*.tgz")} != {p["path"] for p in packages.values()}:
         raise ValueError("Archive directory differs from the package catalog")
+    task_dirs = {}
+    for p in packages.values():
+        name = p["task_name"]
+        if len(relative(name).parts) != 1 or re.fullmatch(r"[A-Za-z0-9]+-[0-9]+", name):
+            raise ValueError("Expected a task name for the directory")
+        folder = Path("tasks", categories[p["benchmark"]], suite_names[p["benchmark"]], name)
+        if p["path"] != (folder / (p["sha256"][:16] + ".tgz")).as_posix():
+            raise ValueError("Archive path does not match task name")
+        if task_dirs.setdefault(p["task"], folder) != folder:
+            raise ValueError("Task has multiple directory names")
+    directories = set(task_dirs.values())
+    if len(directories) != 48:
+        raise ValueError("Expected 48 named task directories")
+    for folder in directories | {d.parent for d in directories} | {d.parent.parent for d in directories}:
+        if not (ROOT / folder / "README.md").is_file():
+            raise ValueError(f"Missing directory index at {folder}")
     for row in rows:
         p = packages[row["package_id"]]
         expected_id = "/".join((categories[row["benchmark"]], row["benchmark"], row["task"], p["sha256"][:16]))
-        if p["package_id"] != expected_id or p["path"] != f"tasks/{expected_id}.tgz" or row["category"] != categories[row["benchmark"]]:
+        if p["package_id"] != expected_id or row["category"] != categories[row["benchmark"]]:
             raise ValueError("Archive taxonomy or digest prefix mismatch")
         if (p["benchmark"], p["task"]) != (row["benchmark"], row["task"]):
             raise ValueError(f"Task binding mismatch: {row['task']}")
