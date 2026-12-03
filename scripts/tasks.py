@@ -48,8 +48,8 @@ def find(rows, task, model):
     raise ValueError(f"No run for {task} and {model}")
 
 
-def inspect(package, target=None):
-    path = ROOT / relative(package["path"])
+def inspect(package, target=None, archive_path=None):
+    path = archive_path if archive_path is not None else ROOT / relative(package["path"])
     if path.stat().st_size != package["bytes"] or file_hash(path) != package["sha256"]:
         raise ValueError(f"Archive digest mismatch: {path}")
     files, assets, total = set(), [], 0
@@ -142,6 +142,10 @@ def unpack(row, package, out, source=None, fetch=False, require=False):
     return final
 
 
+def additions():
+    return json.loads((ROOT / "manifests/contributed-packages.json").read_text(encoding="utf-8"))
+
+
 def verify(rows, packages):
     cells = {(r["task"], r["model"]) for r in rows}
     counts = Counter(r["benchmark"] for r in rows)
@@ -161,8 +165,25 @@ def verify(rows, packages):
     models = {r["model"] for r in rows}
     if len(models) != 7 or any({m for t, m in cells if t == task} != models for task, _ in cells):
         raise ValueError("Incomplete model coverage")
-    if {p.relative_to(ROOT).as_posix() for p in (ROOT / "tasks").rglob("*.tgz")} != {p["path"] for p in packages.values()}:
+    extra = additions()
+    base_paths = {p["path"] for p in packages.values()}
+    extra_paths = {p["path"] for p in extra}
+    if len(extra_paths) != len(extra) or base_paths & extra_paths:
+        raise ValueError("Duplicate archive registration")
+    if {p.relative_to(ROOT).as_posix() for p in (ROOT / "tasks").rglob("*.tgz")} != base_paths | extra_paths:
         raise ValueError("Archive directory differs from the package catalog")
+    owners = {b["name"].casefold(): c["directory"] for c in taxonomy for b in c["benchmarks"]}
+    for p in extra:
+        parts = relative(p["path"]).parts
+        c, b, t = p["category"], p["benchmark"], p["task_name"]
+        if (c not in {x["directory"] for x in taxonomy} or owners.setdefault(b.casefold(), c) != c
+                or parts != ("tasks", c, b, t, p["sha256"][:16] + ".tgz")
+                or len(relative(p["extract_as"]).parts) != 1):
+            raise ValueError("Invalid contributed package registration")
+        for depth in (2, 3, 4):
+            if not ROOT.joinpath(*parts[:depth], "README.md").is_file():
+                raise ValueError("Missing contributed package directory index")
+        inspect(p)
     task_dirs = {}
     for p in packages.values():
         name = p["task_name"]
@@ -189,12 +210,21 @@ def verify(rows, packages):
     for p in packages.values():
         inspect(p)
     print(f"Verified {len(rows)} model-task mappings and {len(packages)} public package revisions.")
+    if extra:
+        print(f"Verified {len(extra)} additional package revisions outside the original study.")
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest="command", required=True)
     sub.add_parser("verify")
+    sub.add_parser("list-extra")
+    extra_cmd = sub.add_parser("unpack-extra")
+    extra_cmd.add_argument("path", help="Archive path printed by list-extra")
+    extra_cmd.add_argument("--out", type=Path, required=True)
+    extra_cmd.add_argument("--asset-dir", type=Path)
+    extra_cmd.add_argument("--fetch", action="store_true")
+    extra_cmd.add_argument("--require-assets", action="store_true")
     ls = sub.add_parser("list")
     ls.add_argument("--bench", type=str.upper)
     for action in ("show", "unpack"):
@@ -210,6 +240,14 @@ def main():
     rows, packages = load()
     if args.command == "verify":
         verify(rows, packages)
+    elif args.command == "list-extra":
+        for p in additions():
+            print(p["path"])
+    elif args.command == "unpack-extra":
+        p = next((x for x in additions() if x["path"] == args.path), None)
+        if p is None:
+            parser.error("Unknown additional package. Use list-extra to see registered paths.")
+        print(unpack(p, p, args.out, args.asset_dir, args.fetch, args.require_assets))
     elif args.command == "list":
         for row in rows:
             if not args.bench or args.bench == row["benchmark"]:

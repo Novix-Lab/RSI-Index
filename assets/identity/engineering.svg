@@ -1,18 +1,3 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img" aria-labelledby="t d">
-<title id="t">Precision engineering</title><desc id="d">An axonometric drawing of a machined block with a central bore.</desc>
-<defs><linearGradient id="plate" x1="0%" y1="0%" x2="80%" y2="100%"><stop offset="0%" stop-color="#35756A"/><stop offset="55%" stop-color="#153D3B"/><stop offset="100%" stop-color="#0E292C"/></linearGradient><linearGradient id="rim" x1="0%" y1="0%" x2="80%" y2="100%"><stop offset="0%" stop-color="#D8FFE6"/><stop offset="23%" stop-color="#80D8B6"/><stop offset="56%" stop-color="#153D3B"/><stop offset="100%" stop-color="#80D8B6"/></linearGradient><linearGradient id="enamel" x1="0%" y1="0%" x2="80%" y2="100%"><stop offset="0%" stop-color="#D8FFE6"/><stop offset="45%" stop-color="#80D8B6"/><stop offset="100%" stop-color="#35756A"/></linearGradient><pattern id="grid" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r=".7" fill="#D8FFE6" opacity=".24"/></pattern></defs>
-<style>.map{fill:none;stroke:#D8FFE6;stroke-width:1;opacity:.22}</style>
-<path d="M20 3H76L93 20V76L76 93H20L3 76V20Z" fill="url(#plate)" stroke="#0E292C" stroke-width="2.8" stroke-linejoin="round"/>
-<path d="M20 3H76L93 20V76L76 93H20L3 76V20Z" fill="none" stroke="url(#rim)" stroke-width="1.8" stroke-linejoin="round"/>
-<path d="M21 8H74L88 22V74L74 88H22L8 74V22Z" fill="url(#grid)" stroke="#80D8B6" stroke-width=".8" opacity=".66"/>
-<path d="M10 28v-6l12-12h6m40 76h6l12-12v-6" stroke="#D8FFE6" stroke-width="1" opacity=".77" fill="none"/>
-<g class="map"><path d="m11 58 49 21m-35-48 53 23M18 41v28m60-38v31"/></g>
-<path d="M19 35 49 21 77 34 47 49Z" fill="url(#enamel)" stroke="#D9FDE3" stroke-width="1.3"/>
-<path d="m19 35 28 14v28L19 63Z" fill="#448F79" stroke="#112F35" stroke-width="1.3"/>
-<path d="m47 49 30-15v28L47 77Z" fill="#2F665F" stroke="#173538" stroke-width="1.3"/>
-<ellipse cx="48" cy="35" rx="13" ry="6.4" fill="#173F41" stroke="#DEF7D6" stroke-width="1.6"/>
-<path d="M36 37q12-9 24 0" fill="none" stroke="#50A78C" stroke-width="2"/>
-<path d="m51 53 21-10v6L51 60Z" fill="#183F3F" stroke="#63A895" stroke-width="1"/>
-<path d="m24 47 17 8m-17-3 17 8m-17-3 12 6" fill="none" stroke="#B9E7C8" stroke-width="1.1" opacity=".85"/>
-<path d="m18 72 26 12m-28-10 4-5m22 17 4-5m34-43 4-2m-4 27 4-2m-2-26v26" fill="none" stroke="#A4D4B6" stroke-width="1"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" role="img" aria-label="engineering">
+<rect x="1" y="1" width="46" height="46" rx="7" fill="#191B31" stroke="#3E415A"/><g color="#47D8A1" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" d="M11 8a10 10 0 0 0 10 15l12 15a4.5 4.5 0 0 0 7-6L25 19A10 10 0 0 0 12 7l7 7-5 5-7-7z"/><circle cx="36" cy="35" r="1.8" fill="#1A1C32"/></g>
 </svg>

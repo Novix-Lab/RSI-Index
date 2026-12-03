@@ -1,18 +1,34 @@
 <p align="right"><sub><b>English</b> · <a href="README.zh-CN.md">简体中文</a></sub></p>
 
-<p align="center"><img src="assets/identity/iris.svg" width="590" alt="RSI-Index five-colour project mark"></p>
+<p align="center"><img src="assets/identity/puzzle.svg" width="575" alt="RSI-Index five-piece puzzle"></p>
 
 <h1 align="center">RSI-Index</h1>
 
 <p align="center"><strong>Large-Scale Evaluation Infrastructure for Recursive Self-Improvement</strong></p>
 
-<p align="center"><strong>6</strong> benchmarks &nbsp;·&nbsp; <strong>48</strong> tasks &nbsp;·&nbsp; <strong>7</strong> models &nbsp;·&nbsp; <strong>336</strong> model–task pairs</p>
+<p align="center">
+  <a href="docs/taxonomy.md"><img alt="6 benchmarks" src="assets/badges/suites.svg" height="25"></a>
+  <a href="tasks/"><img alt="48 tasks" src="assets/badges/tasks.svg" height="25"></a>
+  <img alt="7 models" src="assets/badges/models.svg" height="25">
+</p>
+<p align="center">
+  <a href="docs/running.md"><img alt="Harbor task format" src="assets/badges/harbor.svg" height="25"></a>
+  <a href="#quick-start"><img alt="Python 3.11 or later" src="assets/badges/python.svg" height="25"></a>
+  <a href="docs/running.md"><img alt="CPU or GPU, depending on task" src="assets/badges/compute.svg" height="25"></a>
+</p>
 
 <p align="center"><a href="tasks/">Browse tasks</a> &nbsp; / &nbsp; <a href="#quick-start">Run an example</a> &nbsp; / &nbsp; <a href="assets/overview.png">Study overview</a></p>
 
 [Package catalog](manifests/packages.json)
 
-<p align="center"><code>Implement</code> &rarr; <code>Self-check</code> &rarr; <code>Revise</code> &rarr; <code>Verify</code></p>
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/workflow/novix-en-mobile.svg">
+    <img src="assets/workflow/novix-en.svg" alt="Task package, Novix execution, isolated verification, normalization, RSI-Index">
+  </picture>
+</p>
+
+The diagram shows the Novix evaluation design.
 
 ## Benchmark coverage
 
@@ -20,11 +36,11 @@ The full design covers **13 benchmarks and 104 questions**. The six linked suite
 
 | Capability category | Packaged benchmarks | Other benchmarks in the design |
 |---|---|---|
-| <img src="assets/identity/horizon.svg" width="48" height="48" align="absmiddle" alt=""> [General Long-Horizon Tasks](tasks/general-long-horizon-tasks/) | [Terminal-Bench 2.1](docs/benchmarks/tb2.md) | RSI-Exam |
-| <img src="assets/identity/engineering.svg" width="48" height="48" align="absmiddle" alt=""> [AI for Engineering](tasks/ai-for-engineering/) | [OPT-Bench](docs/benchmarks/opt.md) | Frontier-Eng |
-| <img src="assets/identity/science.svg" width="48" height="48" align="absmiddle" alt=""> [AI for Science](tasks/ai-for-science/) | [Terminal-Bench-Science](docs/benchmarks/tbs.md) | ASI-Bench, NatureBench |
-| <img src="assets/identity/research.svg" width="48" height="48" align="absmiddle" alt=""> [AI for AI Research](tasks/ai-for-ai-research/) | [PaperBench](docs/benchmarks/pb.md) | PostTrainBench, MLS-Bench |
-| <img src="assets/identity/infrastructure.svg" width="48" height="48" align="absmiddle" alt=""> [AI for AI Infrastructure](tasks/ai-for-ai-infrastructure/) | [KernelBench-Verified](docs/benchmarks/kbv.md), [FlashInfer-Bench](docs/benchmarks/fib.md) | KernelGenBench |
+| <img src="assets/identity/horizon.svg" width="32" height="32" align="absmiddle" alt=""> [General Long-Horizon Tasks](tasks/general-long-horizon-tasks/) | [Terminal-Bench 2.1](docs/benchmarks/tb2.md) | RSI-Exam |
+| <img src="assets/identity/engineering.svg" width="32" height="32" align="absmiddle" alt=""> [AI for Engineering](tasks/ai-for-engineering/) | [OPT-Bench](docs/benchmarks/opt.md) | Frontier-Eng |
+| <img src="assets/identity/science.svg" width="32" height="32" align="absmiddle" alt=""> [AI for Science](tasks/ai-for-science/) | [Terminal-Bench-Science](docs/benchmarks/tbs.md) | ASI-Bench, NatureBench |
+| <img src="assets/identity/research.svg" width="32" height="32" align="absmiddle" alt=""> [AI for AI Research](tasks/ai-for-ai-research/) | [PaperBench](docs/benchmarks/pb.md) | PostTrainBench, MLS-Bench |
+| <img src="assets/identity/infrastructure.svg" width="32" height="32" align="absmiddle" alt=""> [AI for AI Infrastructure](tasks/ai-for-ai-infrastructure/) | [KernelBench-Verified](docs/benchmarks/kbv.md), [FlashInfer-Bench](docs/benchmarks/fib.md) | KernelGenBench |
 
 The [full task inventory](docs/taxonomy.md) gives the selected question count, hardware and research time for all 13 benchmarks.
 
@@ -50,3 +66,5 @@ The demonstration checks that the original OPT-01 scorer completes all five inst
 | [scripts](scripts/) | Package inspection, verification, extraction and the OPT-01 scoring example |
 
 See [licensing and upstream credits](THIRD_PARTY.md) and [citation metadata](CITATION.cff).
+
+[Contribute a benchmark package](docs/add-benchmark.md)

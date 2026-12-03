@@ -1,0 +1,118 @@
+"""Register a redistributable Harbor task."""
+import argparse
+import gzip
+import json
+from pathlib import Path, PureWindowsPath
+import re
+import shutil
+import tarfile
+import tempfile
+from urllib.parse import quote
+
+from tasks import ROOT, additions, file_hash, inspect, relative
+
+
+def component(name):
+    if (len(relative(name).parts) != 1 or re.search(r'[<>|?*"\x00-\x1f]', name)
+            or PureWindowsPath(name).is_reserved() or name.endswith((" ", "."))):
+        raise ValueError(f"Invalid directory name: {name!r}")
+    return name
+
+
+def source_archive(source, destination):
+    if not source.is_dir():
+        raise ValueError("Source must be a clean Harbor directory")
+    files = []
+    for p in sorted(source.rglob("*")):
+        n = p.relative_to(source).as_posix()
+        if p.is_symlink() or (hasattr(p, "is_junction") and p.is_junction()):
+            raise ValueError(f"Remove links from the source: {n}")
+        if p.name in {".git", ".env", "__pycache__", "runtime-credentials"} or p.name.startswith(".env."):
+            raise ValueError(f"Remove private or generated material: {n}")
+        if p.is_file():
+            files.append((p, relative(n)))
+        elif not p.is_dir():
+            raise ValueError(f"Not a regular file: {n}")
+    with destination.open("wb") as f, gzip.GzipFile(filename="", fileobj=f, mode="wb", mtime=0) as gz:
+        with tarfile.open(fileobj=gz, mode="w|") as archive:
+            for p, n in files:
+                info = tarfile.TarInfo("task/" + str(n))
+                info.size = p.stat().st_size
+                info.mode = 0o755 if p.suffix == ".sh" or (p.stat().st_mode & 0o111) else 0o644
+                with p.open("rb") as stream:
+                    archive.addfile(info, stream)
+
+
+def append_index(path, title, label, link):
+    text = path.read_text(encoding="utf-8") if path.exists() else f"# {title}\n"
+    if f"]({link})" not in text:
+        if "\n## Additional packages\n" not in text:
+            text = text.rstrip() + "\n\n## Additional packages\n"
+        label = label.replace("[", r"\[").replace("]", r"\]")
+        text = text.rstrip() + f"\n\n- [{label}]({link})\n"
+        path.write_text(text, encoding="utf-8", newline="\n")
+
+
+def main():
+    cli = argparse.ArgumentParser(description=__doc__)
+    cli.add_argument("--category", required=True, help="One of the five directory names under tasks/")
+    cli.add_argument("--bench", required=True, help="Full benchmark name")
+    cli.add_argument("--task", required=True, help="Task name in the directory browser")
+    inp = cli.add_mutually_exclusive_group(required=True)
+    inp.add_argument("--source", type=Path, help="Directory containing task.toml")
+    inp.add_argument("--archive", type=Path, help="Existing release-format .tgz with regular files under task/")
+    cli.add_argument("--extract-as", default="task", help="Directory name required by the adapter when unpacked")
+    args = cli.parse_args()
+    cat, bench, title, slug = map(component, (args.category, args.bench, args.task, args.extract_as))
+    tax = json.loads((ROOT / "manifests/taxonomy.json").read_text(encoding="utf-8"))
+    categories = {c["directory"]: c["category"] for c in tax}
+    if cat not in categories:
+        cli.error("Unknown category. Choose from " + ", ".join(categories))
+    catalog = additions()
+    names = [(c["directory"], b["name"]) for c in tax for b in c["benchmarks"]]
+    names += [(p["category"], p["benchmark"]) for p in catalog]
+    if any(b.casefold() == bench.casefold() and (c, b) != (cat, bench) for c, b in names):
+        cli.error("Use the benchmark's existing spelling and category")
+    folder = ROOT / "tasks" / cat / bench / title
+    with tempfile.TemporaryDirectory() as tmp:
+        if args.source is not None:
+            archive = Path(tmp) / "package.tgz"
+            source_archive(args.source, archive)
+        else:
+            archive = args.archive
+        digest = file_hash(archive)
+        dst = folder / (digest[:16] + ".tgz")
+        rel = dst.relative_to(ROOT).as_posix()
+        with tarfile.open(archive, "r:gz") as tar:
+            members = tar.getmembers()
+            if any(not m.isfile() for m in members):
+                cli.error("Archive must have only regular file entries. Use --source with the reviewed unpacked directory instead.")
+            locks = []
+            if "task/assets.lock.json" in tar.getnames():
+                locks = json.load(tar.extractfile("task/assets.lock.json"))["files"]
+        p = dict(category=cat, benchmark=bench, task_name=title, extract_as=slug, path=rel,
+                 sha256=digest, bytes=archive.stat().st_size, included_files=len(members), external_assets=len(locks))
+        inspect(p, archive_path=archive)
+        for entry in catalog:
+            if entry["path"] == rel and entry == p and dst.is_file() and file_hash(dst) == digest:
+                print("Already registered:", rel)
+                return
+        if dst.exists() or any(x["path"].casefold() == rel.casefold() for x in catalog):
+            cli.error("The destination already exists with another registration")
+        folder.mkdir(parents=True, exist_ok=True)
+        with archive.open("rb") as src, dst.open("xb") as target:
+            shutil.copyfileobj(src, target)
+        append_index(folder.parent.parent / "README.md", categories[cat], bench, quote(bench, safe="") + "/")
+        append_index(folder.parent / "README.md", bench, title, quote(title, safe="") + "/")
+        append_index(folder / "README.md", title, digest[:16], dst.name)
+        catalog.append(p)
+        dest = ROOT / "manifests/contributed-packages.json"
+        updated = json.dumps(sorted(catalog, key=lambda x: x["path"]), indent=2, ensure_ascii=False) + "\n"
+        temp = dest.with_suffix(".json.tmp")
+        temp.write_text(updated, encoding="utf-8", newline="\n")
+        temp.replace(dest)
+        print(rel)
+
+
+if __name__ == "__main__":
+    main()
