@@ -4,13 +4,13 @@
 
 ## 1. 选分类和文件夹名
 
-| 新题包所属领域 | `--category` 的值 | 已规划的其他 benchmark 示例 |
+| 新题包所属领域 | `--category` 的值 | 已登记的 benchmark（`--bench` 的值） |
 |---|---|---|
-| 通用长程任务 | `general-long-horizon-tasks` | RSI-Exam |
-| 工程 | `ai-for-engineering` | Frontier-Eng |
-| 科学研究 | `ai-for-science` | ASI-Bench、NatureBench |
-| AI 研究 | `ai-for-ai-research` | PostTrainBench、MLS-Bench |
-| AI 基础设施 | `ai-for-ai-infrastructure` | KernelGenBench |
+| 通用长程任务 | `general-long-horizon-tasks` | [Terminal-Bench 2.1](../tasks/general-long-horizon-tasks/Terminal-Bench%202.1/)、[RSI-Exam](../tasks/general-long-horizon-tasks/RSI-Exam/) |
+| 工程 | `ai-for-engineering` | [OPT-Bench](../tasks/ai-for-engineering/OPT-Bench/)、[Frontier-Eng](../tasks/ai-for-engineering/Frontier-Eng/) |
+| 科学研究 | `ai-for-science` | [Terminal-Bench-Science](../tasks/ai-for-science/Terminal-Bench-Science/)、[ASI-Bench](../tasks/ai-for-science/ASI-Bench/)、[NatureBench](../tasks/ai-for-science/NatureBench/) |
+| AI 研究 | `ai-for-ai-research` | [PaperBench](../tasks/ai-for-ai-research/PaperBench/)、[PostTrainBench](../tasks/ai-for-ai-research/PostTrainBench/)、[MLS-Bench](../tasks/ai-for-ai-research/MLS-Bench/) |
+| AI 基础设施 | `ai-for-ai-infrastructure` | [KernelGenBench](../tasks/ai-for-ai-infrastructure/KernelGenBench/)、[KernelBench-Verified](../tasks/ai-for-ai-infrastructure/KernelBench-Verified/)、[FlashInfer-Bench](../tasks/ai-for-ai-infrastructure/FlashInfer-Bench/) |
 
 已列入[研究设计](../manifests/taxonomy.json)的 13 个 benchmark 都已有目录。用 `--bench` 指定名称，脚本会自动找到所属分类。首次添加清单之外的 benchmark 时，另填 `--category`。题目文件夹用公开题目名，例如 `DiscoveryWorld`。新 benchmark 也可以挂在现有五类下。只添加题包不用调整原研究设计。
 
