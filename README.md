@@ -2,8 +2,8 @@
 
 <p align="center">
   <picture>
-    <source media="(max-width: 600px)" srcset="assets/identity/puzzle-mobile.svg">
-    <img src="assets/identity/puzzle.svg" width="760" alt="RSI-Index puzzle: General Long-Horizon Tasks, AI for Engineering, AI for Science, AI for AI Research, AI for AI Infrastructure.">
+    <source media="(max-width: 480px)" srcset="assets/identity/puzzle-mobile.svg" width="340" height="182">
+    <img src="assets/identity/puzzle.svg" width="600" alt="RSI-Index puzzle: General Long-Horizon Tasks, AI for Engineering, AI for Science, AI for AI Research, AI for AI Infrastructure.">
   </picture>
 </p>
 

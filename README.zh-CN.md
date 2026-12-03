@@ -2,8 +2,8 @@
 
 <p align="center">
   <picture>
-    <source media="(max-width: 600px)" srcset="assets/identity/puzzle-zh-mobile.svg">
-    <img src="assets/identity/puzzle-zh.svg" width="760" alt="RSI-Index 五色拼图：通用长程任务、工程、科学研究、AI 研究和 AI 基础设施。">
+    <source media="(max-width: 480px)" srcset="assets/identity/puzzle-zh-mobile.svg" width="340" height="182">
+    <img src="assets/identity/puzzle-zh.svg" width="600" alt="RSI-Index 五色拼图：通用长程任务、工程、科学研究、AI 研究和 AI 基础设施。">
   </picture>
 </p>
 
