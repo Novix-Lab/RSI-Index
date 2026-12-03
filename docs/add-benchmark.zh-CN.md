@@ -30,47 +30,18 @@ DiscoveryWorld/
 
 如果某些数据须另行获取，可按[现有外置资产格式](running.md)提供 `assets.lock.json`。它的 `files` 数组逐个记录 `path`、`bytes`、`sha256` 和整数 `mode`，可公开下载的文件可再给固定版本的 `url`。保留适用的许可证和上游版本说明。打包器会收录源目录内所有普通文件，请事先排除令牌、私钥、私有数据和无再分发权的文件。历史运行日志或评分回执也不需要放进题包。
 
-## 3. 在仓库根目录登记
+## 3. 登记并提交题包
 
-下面以 RSI-Exam 的 DiscoveryWorld 演示路径。请替换为自己的实际源目录。
+在仓库根目录操作。下面以 RSI-Exam 的 DiscoveryWorld 为例，把 benchmark、题名和源目录换成自己的即可。同一批有多道题，就在 `git add` 之前每题执行一次 Python 登记命令。
 
 ~~~shell
 git switch -c add-rsi-exam
 python scripts/add_package.py --bench "RSI-Exam" --task "DiscoveryWorld" --source "../incoming/DiscoveryWorld"
-~~~
-
-手里已有本仓库格式的归档时，把最后的 `--source "..."` 替换为 `--archive "../incoming/task.tgz"`。此方式保留原归档的字节。归档内每个成员都应是 `task/` 下的普通文件。已有归档如果带有显式目录条目或不同的顶层名，可把审核过的题目目录交给 `--source` 重新封装。适配层如依赖固定的解包目录名，可增加 `--extract-as "原运行要求的目录名"`。
-
-| 路径 | 谁来填写 |
-|---|---|
-| `tasks/<分类>/<benchmark 全名>/<题目名>/task.tgz` | 脚本写入题包 |
-| 上述分类、benchmark、题目目录下各自的 `README.md` | 脚本添加导航链接。你可以在 benchmark 页补充来源、硬件和评分方法 |
-| `manifests/contributed-packages.json` | 脚本登记文件路径、完整 SHA-256、大小、文件数、外置资产数和解包目录名 |
-| `THIRD_PARTY.md`、`licenses/` | 引入新上游或新许可时，由贡献者补充来源和适用的许可文件 |
-
-每题只有一个 `task.tgz`。运行时由用户指定研究模型。相同归档重复登记不会增加一行。更新已登记的贡献题包时，同一命令加 `--replace`，Git 会保留旧版历史。一个 benchmark 有多道题时，每题执行一次。原题包清单 `manifests/packages.json` 保持不变。
-
-## 4. 校验、试解包并推送
-
-~~~shell
-python scripts/tasks.py verify
-python scripts/tasks.py list-extra
-~~~
-
-复制 `list-extra` 输出的一行完整仓库相对路径，将其作为下面命令的第一个参数。输出目录须允许创建一个新任务子目录。若存在外置资产，可加 `--asset-dir` 指向已获授权的本地文件。
-
-~~~shell
-python scripts/tasks.py unpack-extra "<上一步输出的归档路径>" --out work/check --require-assets
-~~~
-
-`verify` 会检查目录、哈希、配置语法及文件清单。要声明新题已实跑通过，还应在其声明的 CPU 或 GPU 环境里用已知候选跑这道题自己的评分器，并核对回执。仓库自带的 OPT-01 演示不能证明其他题的评分器可用。
-
-~~~shell
-git status --short
-git add -- "tasks/general-long-horizon-tasks" manifests/contributed-packages.json
-git diff --cached --stat
+git add -- tasks/ manifests/contributed-packages.json
 git commit -m "Add DiscoveryWorld to RSI-Exam"
-git push -u origin add-rsi-exam
+git push -u origin HEAD
 ~~~
 
-若本次还改了许可证或 benchmark 说明，一并暂存。推送后从该分支向 `main` 发起 PR，合并后即可在首页对应分类中找到题包。
+推送后，在 GitHub 向 `main` 发起一个 PR 即可。登记脚本会生成题包、更新目录链接，并把 SHA-256 写入 `manifests/contributed-packages.json`。CI 自动校验题包结构和哈希。
+
+已有符合仓库格式的 `.tgz` 时，可把 `--source` 换成 `--archive "../incoming/task.tgz"`。更新已登记的贡献题包时加 `--replace`。若引入新的第三方来源或许可证，将对应说明和许可文件一并提交。
