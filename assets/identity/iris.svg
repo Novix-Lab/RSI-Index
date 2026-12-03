@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="116" viewBox="0 0 500 116" role="img" aria-labelledby="title desc">
+  <title id="title">RSI-Index project mark</title>
+  <desc id="desc">Five coloured folds form an iris around a common centre, one for each evaluation domain.</desc>
+  <defs>
+    <linearGradient id="ink" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#22394B"/><stop offset="1" stop-color="#111E2E"/></linearGradient>
+    <pattern id="dots" x="3" y="4" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".65" fill="#D6E5EC" opacity=".14"/></pattern>
+  </defs>
+  <style>
+    .label{fill:#53687b;font:600 11.5px 'Segoe UI',Arial,sans-serif;letter-spacing:2px}
+    .rail{stroke:#91a6b4;fill:none}
+    @media (prefers-color-scheme:dark){.label{fill:#aec4d2}.rail{stroke:#637e90}}
+    @media (prefers-reduced-motion:no-preference){.iris{animation:turn 6s ease-in-out 1;transform-origin:0 0}@keyframes turn{0%{transform:rotate(-14deg)}65%,100%{transform:rotate(0deg)}}}
+  </style>
+  <g class="rail" stroke-width="1" opacity=".75">
+    <path d="M49 71h119l21-13h10m102 0h10l21 13h119"/>
+    <path d="M49 68v6m402-6v6"/>
+  </g>
+  <g class="label" text-anchor="middle"><text x="108" y="61">NOVIX LAB</text><text x="392" y="61">FIVE DOMAINS</text></g>
+  <g transform="translate(250 58)">
+    <rect x="-46" y="-46" width="92" height="92" rx="24" fill="url(#ink)" stroke="#667f91" stroke-width=".8"/>
+    <rect x="-43" y="-43" width="86" height="86" rx="21" fill="url(#dots)" stroke="#c7dce8" stroke-opacity=".18" stroke-width=".7"/>
+    <g class="iris">
+    <g transform="rotate(0)">
+      <path fill="#6DB9F0" d="M-6-12C-4-21 4-29 15-32L25-24C14-22 5-15 2-7Z"/>
+      <path fill="#6DB9F0" opacity=".56" d="M2-7C5-15 14-22 25-24L20-17C14-15 9-11 7-6Z"/>
+      <path d="M-4-13Q1-24 13-29" fill="none" stroke="#fff" stroke-opacity=".43" stroke-width=".75"/>
+    </g>
+    <g transform="rotate(72)">
+      <path fill="#60CFB1" d="M-6-12C-4-21 4-29 15-32L25-24C14-22 5-15 2-7Z"/>
+      <path fill="#60CFB1" opacity=".56" d="M2-7C5-15 14-22 25-24L20-17C14-15 9-11 7-6Z"/>
+      <path d="M-4-13Q1-24 13-29" fill="none" stroke="#fff" stroke-opacity=".43" stroke-width=".75"/>
+    </g>
+    <g transform="rotate(144)">
+      <path fill="#F3B76C" d="M-6-12C-4-21 4-29 15-32L25-24C14-22 5-15 2-7Z"/>
+      <path fill="#F3B76C" opacity=".56" d="M2-7C5-15 14-22 25-24L20-17C14-15 9-11 7-6Z"/>
+      <path d="M-4-13Q1-24 13-29" fill="none" stroke="#fff" stroke-opacity=".43" stroke-width=".75"/>
+    </g>
+    <g transform="rotate(216)">
+      <path fill="#B9A3ED" d="M-6-12C-4-21 4-29 15-32L25-24C14-22 5-15 2-7Z"/>
+      <path fill="#B9A3ED" opacity=".56" d="M2-7C5-15 14-22 25-24L20-17C14-15 9-11 7-6Z"/>
+      <path d="M-4-13Q1-24 13-29" fill="none" stroke="#fff" stroke-opacity=".43" stroke-width=".75"/>
+    </g>
+    <g transform="rotate(288)">
+      <path fill="#F18EA2" d="M-6-12C-4-21 4-29 15-32L25-24C14-22 5-15 2-7Z"/>
+      <path fill="#F18EA2" opacity=".56" d="M2-7C5-15 14-22 25-24L20-17C14-15 9-11 7-6Z"/>
+      <path d="M-4-13Q1-24 13-29" fill="none" stroke="#fff" stroke-opacity=".43" stroke-width=".75"/>
+    </g>
+    </g>
+    <path d="M0-4.7Q.8-1 .8-1L4.7 0 1 1 0 4.7-1 1-4.7 0-1-1Z" fill="#f3f5e9"/>
+  </g>
+</svg>
