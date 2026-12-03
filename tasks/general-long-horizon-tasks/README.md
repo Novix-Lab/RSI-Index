@@ -1,5 +1,6 @@
 # General Long-Horizon Tasks
 
-| Benchmark | Released tasks |
+| Benchmark | Original release packages |
 |---|---:|
 | [Terminal-Bench 2.1](Terminal-Bench%202.1/) | 10 |
+| [RSI-Exam](RSI-Exam/) | 0 |

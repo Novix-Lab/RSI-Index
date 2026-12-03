@@ -12,7 +12,7 @@
 | AI 研究 | `ai-for-ai-research` | PostTrainBench、MLS-Bench |
 | AI 基础设施 | `ai-for-ai-infrastructure` | KernelGenBench |
 
-已列入[研究设计](../manifests/taxonomy.json)的 benchmark 沿用登记的全名、大小写和分类。题目文件夹用公开题目名，例如 `DiscoveryWorld`。新 benchmark 也可以挂在现有五类下。只添加题包不用调整原研究设计。
+已列入[研究设计](../manifests/taxonomy.json)的 13 个 benchmark 都已有目录。用 `--bench` 指定名称，脚本会自动找到所属分类。首次添加清单之外的 benchmark 时，另填 `--category`。题目文件夹用公开题目名，例如 `DiscoveryWorld`。新 benchmark 也可以挂在现有五类下。只添加题包不用调整原研究设计。
 
 ## 2. 准备一份干净的题目目录
 
@@ -36,7 +36,7 @@ DiscoveryWorld/
 
 ~~~shell
 git switch -c add-rsi-exam
-python scripts/add_package.py --category general-long-horizon-tasks --bench "RSI-Exam" --task "DiscoveryWorld" --source "../incoming/DiscoveryWorld"
+python scripts/add_package.py --bench "RSI-Exam" --task "DiscoveryWorld" --source "../incoming/DiscoveryWorld"
 ~~~
 
 手里已有本仓库格式的归档时，把最后的 `--source "..."` 替换为 `--archive "../incoming/task.tgz"`。此方式保留原归档的字节。归档内每个成员都应是 `task/` 下的普通文件。已有归档如果带有显式目录条目或不同的顶层名，可把审核过的题目目录交给 `--source` 重新封装。适配层如依赖固定的解包目录名，可增加 `--extract-as "原运行要求的目录名"`。

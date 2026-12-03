@@ -1,3 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" role="img" aria-label="research">
-<rect x="1" y="1" width="46" height="46" rx="7" fill="#191B31" stroke="#3E415A"/><g color="#B69AFE" stroke-linecap="round" stroke-linejoin="round"><g stroke="currentColor" stroke-width="2.6" fill="none"><path d="m10 18 12 6 13-13m-13 13 14 8m-14-8-9 12"/></g><g fill="currentColor"><circle cx="10" cy="18" r="4"/><circle cx="22" cy="24" r="5"/><circle cx="35" cy="11" r="4"/><circle cx="36" cy="32" r="4"/><circle cx="13" cy="36" r="4"/></g></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" role="img" aria-label="research">
+  <rect x="1" y="1" width="22" height="22" rx="4.7" fill="#1B1D32" stroke="#41445D" stroke-width=".8"/>
+  <path d="M4.8 2.4h7.3" stroke="#BBA3FF" stroke-width=".65" opacity=".38" stroke-linecap="round"/>
+  <g fill="none" stroke="#BBA3FF" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+  <path d="m5.5 9.2 5.7 3.1 5.9-6M11.2 12.3l6.8 4m-6.8-4-4.6 5.8"/>
+  <g fill="#BBA3FF" stroke="none"><circle cx="5.5" cy="9.2" r="1.6"/><circle cx="17.1" cy="6.3" r="1.75"/><circle cx="18" cy="16.3" r="1.7"/><circle cx="6.6" cy="18.1" r="1.6"/></g>
+  <circle cx="11.2" cy="12.3" r="2.1" fill="#29243F" stroke="#EADDFF"/>
+  </g>
 </svg>

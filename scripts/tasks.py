@@ -153,6 +153,11 @@ def verify(packages):
     categories = {b["code"]: c["directory"] for c in taxonomy for b in c["benchmarks"] if b["packages_in_this_release"]}
     if (len(taxonomy), len(suites), sum(b["tasks"] for b in suites)) != (5, 13, 104):
         raise ValueError("Benchmark taxonomy mismatch")
+    for c in taxonomy:
+        for b in c["benchmarks"]:
+            index = ROOT / "tasks" / c["directory"] / b["name"] / "README.md"
+            if not index.is_file():
+                raise ValueError(f"Missing benchmark directory index: {index}")
     expected = {b["code"]: b["tasks"] for b in suites if b["packages_in_this_release"]}
     suite_names = {b["code"]: b["name"] for b in suites if b["packages_in_this_release"]}
     if Counter(p["benchmark"] for p in packages.values()) != expected:

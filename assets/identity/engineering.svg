@@ -1,3 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" role="img" aria-label="engineering">
-<rect x="1" y="1" width="46" height="46" rx="7" fill="#191B31" stroke="#3E415A"/><g color="#47D8A1" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" d="M11 8a10 10 0 0 0 10 15l12 15a4.5 4.5 0 0 0 7-6L25 19A10 10 0 0 0 12 7l7 7-5 5-7-7z"/><circle cx="36" cy="35" r="1.8" fill="#1A1C32"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" role="img" aria-label="engineering">
+  <rect x="1" y="1" width="22" height="22" rx="4.7" fill="#1B1D32" stroke="#41445D" stroke-width=".8"/>
+  <path d="M4.8 2.4h7.3" stroke="#6CE2B3" stroke-width=".65" opacity=".38" stroke-linecap="round"/>
+  <g fill="none" stroke="#6CE2B3" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M8.8 4.8a4 4 0 0 1 4.4 5.5l5.4 5.3a2.2 2.2 0 1 1-3.1 3.1l-5.4-5.4a4.1 4.1 0 0 1-5.4-5.2l2.7 2.4 2.7-2.7-2.5-2.7Z" fill="#6CE2B3" fill-opacity=".15"/>
+  <path d="m12.6 12.6 3.3 3.3" stroke="#CCF9E7" stroke-width=".85"/>
+  <circle cx="17.1" cy="17.2" r=".65" fill="#CCF9E7" stroke="none"/>
+  </g>
 </svg>

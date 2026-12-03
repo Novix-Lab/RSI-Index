@@ -55,7 +55,7 @@ def append_index(path, title, label, link):
 
 def main():
     cli = argparse.ArgumentParser(description=__doc__)
-    cli.add_argument("--category", required=True, help="One of the five directory names under tasks/")
+    cli.add_argument("--category", help="Category directory. Inferred for known benchmarks.")
     cli.add_argument("--bench", required=True, help="Full benchmark name")
     cli.add_argument("--task", required=True, help="Task name in the directory browser")
     inp = cli.add_mutually_exclusive_group(required=True)
@@ -64,16 +64,23 @@ def main():
     cli.add_argument("--replace", action="store_true", help="Replace an already registered contributed package in place")
     cli.add_argument("--extract-as", default="task", help="Directory name required by the adapter when unpacked")
     args = cli.parse_args()
-    cat, bench, title, slug = map(component, (args.category, args.bench, args.task, args.extract_as))
+    bench, title, slug = map(component, (args.bench, args.task, args.extract_as))
     tax = json.loads((ROOT / "manifests/taxonomy.json").read_text(encoding="utf-8"))
     categories = {c["directory"]: c["category"] for c in tax}
-    if cat not in categories:
-        cli.error("Unknown category. Choose from " + ", ".join(categories))
     catalog = additions()
     names = [(c["directory"], b["name"]) for c in tax for b in c["benchmarks"]]
     names += [(p["category"], p["benchmark"]) for p in catalog]
-    if any(b.casefold() == bench.casefold() and (c, b) != (cat, bench) for c, b in names):
-        cli.error("Use the benchmark's existing spelling and category")
+    matches = {(c, b) for c, b in names if b.casefold() == bench.casefold()}
+    if len(matches) > 1:
+        cli.error("Ambiguous benchmark in catalog: " + bench)
+    if matches:
+        cat, bench = matches.pop()
+        if args.category is not None and args.category != cat:
+            cli.error(f"{bench} belongs to {cat}")
+    else:
+        cat = args.category
+        if cat not in categories:
+            cli.error("For a new benchmark, specify --category from: " + ", ".join(categories))
     folder = ROOT / "tasks" / cat / bench / title
     with tempfile.TemporaryDirectory() as tmp:
         if args.source is not None:
