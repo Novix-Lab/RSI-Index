@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="976" height="230" viewBox="0 0 976 230" lang="en" role="img" aria-labelledby="title desc"><title id="title">Novix evaluation workflow</title><desc id="desc">Task package → Novix execution → Isolated verification → Normalization → RSI-Index</desc>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="976" height="207" viewBox="0 0 976 230" lang="en" role="img" aria-labelledby="title desc"><title id="title">Novix evaluation workflow</title><desc id="desc">Task package → Novix execution → Isolated verification → Normalization → RSI-Index</desc>
   <defs>
     <linearGradient id="panel" x1="0" y1="0" x2=".9" y2="1"><stop stop-color="#111D32"/><stop offset=".53" stop-color="#111A2B"/><stop offset="1" stop-color="#121524"/></linearGradient>
     <linearGradient id="metal" x2=".7" y2="1"><stop stop-color="#81F7ED"/><stop offset=".45" stop-color="#36D5DF"/><stop offset="1" stop-color="#147D98"/></linearGradient>
