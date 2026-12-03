@@ -47,6 +47,16 @@ def find(packages, task):
     return matches[0]
 
 
+def check_package_input(name):
+    path = PurePosixPath(name.casefold())
+    if (path.name in {"experiment_log.md", "trajectory.jsonl"} or
+            path.parts[-2:] == ("manifests", "runs.csv") or
+            (path.parts[-3:-1] == ("logs", "verifier") and
+             path.name in {"reward.json", "reward.txt", "score_details.json"}) or
+            path.parts[-2:] == ("selfchecks", "public-score.json")):
+        raise ValueError(f"Remove generated run output from the package: {name}")
+
+
 def inspect(package, target=None, archive_path=None):
     path = archive_path if archive_path is not None else ROOT / relative(package["path"])
     if path.stat().st_size != package["bytes"] or file_hash(path) != package["sha256"]:
@@ -58,6 +68,7 @@ def inspect(package, target=None, archive_path=None):
             if len(full.parts) < 2 or full.parts[0] != "task" or not member.isfile():
                 raise ValueError(f"Unexpected member: {member.name}")
             name = str(PurePosixPath(*full.parts[1:]))
+            check_package_input(name)
             total += member.size
             if name in files or member.size > 128 * 1024**2 or total > 512 * 1024**2:
                 raise ValueError(f"Duplicate or oversized file: {name}")
@@ -79,6 +90,7 @@ def inspect(package, target=None, archive_path=None):
     locked = set()
     for a in assets:
         n = str(relative(a["path"]))
+        check_package_input(n)
         if n in files or n in locked or not re.fullmatch("[a-f0-9]{64}", a["sha256"]):
             raise ValueError(f"Invalid asset manifest: {n}")
         locked.add(n)
