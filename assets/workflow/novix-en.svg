@@ -1,3 +1,98 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="976" height="141" viewBox="0 0 976 141" role="img" aria-label="Novix evaluation workflow">
-<defs><marker id="tip" markerWidth="5" markerHeight="5" refX="4" refY="2.5" orient="auto"><path d="m0 0 5 2.5-5 2.5Z" fill="#8294A2"/></marker></defs><g transform="translate(3 3)"><rect x=".7" y=".7" width="179.6" height="130.6" rx="8" fill="#F8FAFB" stroke="#BDCAD4"/><rect x="1" y="10" width="3" height="112" rx="1.5" fill="#287195"/><g transform="translate(51 35)"><path d="M15 40V18h20l7 7h22v26H15Z" fill="#84B9DF"/><path d="M29 13h26l6 6v25H29Z" fill="#FFF" stroke="#447B9D"/><path d="M35 22h18m-18 6h15" stroke="#5889A6" stroke-width="2"/><path d="M11 34h58l-6 19H17Z" fill="#599FCA"/></g><circle cx="17" cy="21" r="8" fill="#287195"/><text x="17" y="24.8" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="10.5" fill="#fff">A</text><text x="31" y="26" font-family="Segoe UI,Microsoft YaHei,Arial,sans-serif" font-size="14" font-weight="650" fill="#243B4E">Task package</text><text x="90.5" y="113" text-anchor="middle" font-family="Segoe UI,Microsoft YaHei,Arial,sans-serif" font-size="11.8" fill="#526778">Instructions &amp; environment</text></g><path d="M185 69.0h10" fill="none" stroke="#8294A2" stroke-width="1.5" marker-end="url(#tip)"/><g transform="translate(200 3)"><rect x=".7" y=".7" width="179.6" height="130.6" rx="8" fill="#F8FAFB" stroke="#BDCAD4"/><rect x="1" y="10" width="3" height="112" rx="1.5" fill="#AA6326"/><g transform="translate(51 35)"><rect x="20" y="15" width="28" height="28" rx="3" fill="#F8CA8D" stroke="#BC702F" stroke-width="2"/><path d="M24 10v5m7-5v5m7-5v5m7-5v5M24 43v5m7-5v5m7-5v5m7-5v5M15 20h5m-5 8h5m-5 8h5m28-16h5m-5 8h5m-5 8h5" stroke="#BD722E" stroke-width="2"/><path d="M27 22h6v6h-6Zm8 0h6v14h-6Zm-8 8h6v6h-6Z" fill="#B66A28"/><path d="M51 17q20-4 20 10m-4-2 4 5 4-5M70 35q0 13-17 11m4-3-6 3 6 3" fill="none" stroke="#BC702F" stroke-width="2"/></g><circle cx="17" cy="21" r="8" fill="#AA6326"/><text x="17" y="24.8" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="10.5" fill="#fff">B</text><text x="31" y="26" font-family="Segoe UI,Microsoft YaHei,Arial,sans-serif" font-size="14" font-weight="650" fill="#243B4E">Novix execution</text><text x="90.5" y="113" text-anchor="middle" font-family="Segoe UI,Microsoft YaHei,Arial,sans-serif" font-size="11.8" fill="#526778">Implement · check · revise</text></g><path d="M382 69.0h10" fill="none" stroke="#8294A2" stroke-width="1.5" marker-end="url(#tip)"/><g transform="translate(397 3)"><rect x=".7" y=".7" width="179.6" height="130.6" rx="8" fill="#F8FAFB" stroke="#BDCAD4"/><rect x="1" y="10" width="3" height="112" rx="1.5" fill="#2F8174"/><g transform="translate(51 35)"><path d="M7 15h20l5 6h7v26H7Z" fill="#DAECE7" stroke="#498982"/><path d="M11 27h23m-23 5h14" stroke="#498982" stroke-width="2"/><path d="M44 10v41" stroke="#74A99C" stroke-width="2" stroke-dasharray="3 3"/><path d="m61 15 13 5v9q0 10-13 15-13-5-13-15v-9Z" fill="#A8DACA" stroke="#368575" stroke-width="1.5"/><path d="m54 28 5 5 9-11" stroke="#276F62" stroke-width="3" fill="none"/></g><circle cx="17" cy="21" r="8" fill="#2F8174"/><text x="17" y="24.8" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="10.5" fill="#fff">C</text><text x="31" y="26" font-family="Segoe UI,Microsoft YaHei,Arial,sans-serif" font-size="14" font-weight="650" fill="#243B4E">Isolated verification</text><text x="90.5" y="113" text-anchor="middle" font-family="Segoe UI,Microsoft YaHei,Arial,sans-serif" font-size="11.8" fill="#526778">Freeze candidate · run checks</text></g><path d="M579 69.0h10" fill="none" stroke="#8294A2" stroke-width="1.5" marker-end="url(#tip)"/><g transform="translate(594 3)"><rect x=".7" y=".7" width="179.6" height="130.6" rx="8" fill="#F8FAFB" stroke="#BDCAD4"/><rect x="1" y="10" width="3" height="112" rx="1.5" fill="#7958A2"/><g transform="translate(51 35)"><path d="M12 11v36h58" stroke="#867498" stroke-width="1.8" fill="none"/><path d="M13 45Q31 25 68 15v31H13Z" fill="#E5D7F3"/><path d="M13 45Q31 25 68 15" fill="none" stroke="#8659AD" stroke-width="2.8"/><path d="M45 45V23H13" stroke="#B9A4CD" stroke-dasharray="3 2" fill="none"/><circle cx="45" cy="23" r="3" fill="#8052A3"/></g><circle cx="17" cy="21" r="8" fill="#7958A2"/><text x="17" y="24.8" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="10.5" fill="#fff">D</text><text x="31" y="26" font-family="Segoe UI,Microsoft YaHei,Arial,sans-serif" font-size="14" font-weight="650" fill="#243B4E">Normalization</text><text x="90.5" y="113" text-anchor="middle" font-family="Segoe UI,Microsoft YaHei,Arial,sans-serif" font-size="11.8" fill="#526778">Map raw scores to one scale</text></g><path d="M776 69.0h10" fill="none" stroke="#8294A2" stroke-width="1.5" marker-end="url(#tip)"/><g transform="translate(791 3)"><rect x=".7" y=".7" width="179.6" height="130.6" rx="8" fill="#F8FAFB" stroke="#BDCAD4"/><rect x="1" y="10" width="3" height="112" rx="1.5" fill="#AD476E"/><g transform="translate(51 35)"><circle cx="21" cy="31" r="11" stroke="#B7CCDB" stroke-width="5" fill="none"/><path d="M21 20a11 11 0 0 1 10 15" stroke="#C34D78" stroke-width="5" fill="none"/><path d="M37 32h8m-3-3 3 3-3 3" fill="none" stroke="#667D8D" stroke-width="1.7"/><path d="M50 42V31h5v11Z" fill="#AC91CB"/><path d="M58 42V24h5v18Z" fill="#57A89B"/><path d="M66 42V15h5v27Z" fill="#CA7898"/></g><circle cx="17" cy="21" r="8" fill="#AD476E"/><text x="17" y="24.8" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="10.5" fill="#fff">E</text><text x="31" y="26" font-family="Segoe UI,Microsoft YaHei,Arial,sans-serif" font-size="14" font-weight="650" fill="#243B4E">RSI-Index</text><text x="90.5" y="113" text-anchor="middle" font-family="Segoe UI,Microsoft YaHei,Arial,sans-serif" font-size="11.8" fill="#526778">Weight tasks · combine scores</text></g>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="976" height="230" viewBox="0 0 976 230" lang="en" role="img" aria-labelledby="title desc"><title id="title">Novix evaluation workflow</title><desc id="desc">Task package → Novix execution → Isolated verification → Normalization → RSI-Index</desc>
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2=".9" y2="1"><stop stop-color="#111D32"/><stop offset=".53" stop-color="#111A2B"/><stop offset="1" stop-color="#121524"/></linearGradient>
+    <linearGradient id="metal" x2=".7" y2="1"><stop stop-color="#81F7ED"/><stop offset=".45" stop-color="#36D5DF"/><stop offset="1" stop-color="#147D98"/></linearGradient>
+    <linearGradient id="pane" x2="1" y2="1"><stop stop-color="#25576B"/><stop offset="1" stop-color="#143044"/></linearGradient>
+    <linearGradient id="beam" gradientUnits="userSpaceOnUse" x1="0" x2="98" y1="0" y2="0"><stop stop-color="#217087" stop-opacity=".5"/><stop offset=".58" stop-color="#36D1D2"/><stop offset="1" stop-color="#94F5EE"/></linearGradient>
+    <radialGradient id="aura"><stop stop-color="#1F9DAE" stop-opacity=".32"/><stop offset=".56" stop-color="#168A9F" stop-opacity=".15"/><stop offset="1" stop-color="#137488" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" stroke="#68ACBE" opacity=".085" fill="none" stroke-width=".65"/></pattern>
+    <filter id="bloom" x="-40%" y="-40%" width="180%" height="180%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="2.6"/></filter>
+    <style>
+      text{font-family:'Segoe UI','Microsoft YaHei','Noto Sans CJK SC',Arial,sans-serif}
+      .mono{font-family:Consolas,'SFMono-Regular',monospace}
+      .wire,.bright{fill:none;stroke:#65E8ED;stroke-width:2}
+      .bright{stroke:#C2FFFA;stroke-width:2.6}.hair{stroke-width:1.25}.dim{opacity:.45}
+      .shade,.sheet,.face,.side,.top{stroke:#75E6EC;stroke-width:1.3;fill:url(#pane)}
+      .sheet{fill:#18394A;stroke:#A8FBF8;stroke-width:1.8}.face{fill:url(#metal)}.side{fill:#207A90}.top{fill:#ABF7EE}
+    </style>
+    <g id="glyph-0" stroke-linejoin="round" stroke-linecap="round"><path class="shade" d="m7 31 25-12 25 12-25 13Z"/><path class="side" d="m8 35 23 11v15L8 50Z"/><path class="face" d="m33 46 23-11v15L33 61Z"/>
+<path class="wire" d="m8 34 24 12 24-12m-24 12v14"/><path class="wire hair" d="m13 44 8 4m-8 0 4 2m23 2 9-4"/>
+<path class="sheet" d="M20 6h20l7 7v17l-15 7-12-5Z"/><path class="wire hair" d="M39 7v8h7m-21 4h14m-14 5h10"/>
+<path class="face" d="m8 31 12 5 12 6-7 6L4 37Zm24 11 24-11 4 7-21 10Z"/></g>
+    <g id="glyph-1" stroke-linejoin="round" stroke-linecap="round"><path class="shade" d="M8 13h42a3 3 0 0 1 3 3v24H8Z"/><path class="wire" d="M9 13h41a3 3 0 0 1 3 3v10M8 36V16a3 3 0 0 1 3-3m-3 8h45"/>
+<g fill="#A5FBFC"><circle cx="13" cy="17.2" r="1.2"/><circle cx="17.5" cy="17.2" r="1.2"/></g>
+<path class="bright" d="m16 28 5 4-5 4m10 0h8"/><path class="wire" d="M9 41h24m-17 5h17"/>
+<path class="face" d="M39 38a10 10 0 0 1 17-2l3-3v10h-10l3.1-3a6.5 6.5 0 0 0-10.5-.3ZM57 49a10.2 10.2 0 0 1-17.5 2l-3.1 3v-9.8h10l-3 2.9a6.5 6.5 0 0 0 10.4.5Z"/></g>
+    <g id="glyph-2" stroke-linejoin="round" stroke-linecap="round"><path class="wire dim" stroke-dasharray="2 3.8" d="M6 14v40m4-45h20m9 47h18V33"/>
+<path class="wire" d="M12 22v-9h10m21 0h9v9M12 42v9h8"/>
+<path class="shade" d="m32 10 19 8v15c0 11-8.7 18.6-19 23-10.3-4.4-19-12-19-23V18Z"/>
+<path class="face" d="m32 14 15.5 6.3v12.9c0 8.4-7.5 15.5-15.5 19.2-8-3.7-15.5-10.8-15.5-19.2V20.3Z"/>
+<path class="wire hair" d="M32 48c-6.1-3.7-11.2-9-11.2-15.6V23l8.2-3.4"/>
+<path class="bright" stroke-width="3.2" d="m24.7 33.4 5.2 5.4 10-11.6"/><circle cx="52" cy="50" r="2.1" fill="#AAFCFF"/></g>
+    <g id="glyph-3" stroke-linejoin="round" stroke-linecap="round"><path class="wire dim hair" d="M13 14h40m-40 10h40m-40 11h40m-30-24v38m10-38v38m11-38v38"/>
+<path class="wire" d="M10 9v43h47"/><path class="shade" d="M14 46c6.1 0 11.7-1.3 16.7-8.7C39.8 23.7 40.5 17.5 54 17v31H14Z" stroke="none"/>
+<path class="bright" d="M14 46c6.1 0 11.7-1.3 16.7-8.7C39.8 23.7 40.5 17.5 54 17"/>
+<path class="wire hair" stroke-dasharray="2.5 3" d="M12 32h22.4v18.5"/>
+<circle cx="34.4" cy="32" r="3" fill="#BAFFFF" stroke="#22C8D3" stroke-width="1.6"/>
+<path class="wire hair" d="m6.5 13 3.5-4 3.5 4m40 35.5 3.5 3.5-3.5 3.5"/></g>
+    <g id="glyph-4" stroke-linejoin="round" stroke-linecap="round"><path class="shade" d="m5 46 17-8.4 36 11.6-17 9Z"/><path class="wire hair" d="m5 50 36 12 17-9"/>
+<path class="side" d="M12 42V32l7 2.4v10Z"/><path class="face" d="m19 34.4 5.4-3.1v10L19 44.4Z"/><path class="top" d="m12 32 5.5-3.2 6.9 2.5-5.4 3.1Z"/>
+<path class="side" d="M26 46V25l7 2.4v21Z"/><path class="face" d="m33 27.4 5.5-3v21L33 48.4Z"/><path class="top" d="m26 25 5.5-3 7 2.4-5.5 3Z"/>
+<path class="side" d="M40 50V16l7 2.4v34Z"/><path class="face" d="m47 18.4 5.5-3.1v34L47 52.4Z"/><path class="top" d="m40 16 5.5-3 7 2.3-5.5 3.1Z"/>
+<path class="wire hair" d="m10 23 6.5-6 5.2 1.1L32 8"/><circle cx="32.2" cy="8" r="2" fill="#C6FFFF"/></g>
+  </defs>
+<rect x="1" y="1" width="974" height="228" rx="14" fill="url(#panel)" stroke="#34465C" stroke-width="1.5"/>
+  <rect x="6" y="6" width="964" height="218" rx="10" fill="url(#grid)"/>
+  <path d="M16 29v-9l4-4h13m910 0h13l4 4v9M16 201v9l4 4h13m910 0h13l4-4v-9" stroke="#5596A4" opacity=".68" fill="none" stroke-width="1"/>
+
+  <g transform="translate(26 22)" fill="#55DBDE"><path d="M0 12V0h3.5l7 7V0H14v12h-3.3l-7.1-7.3V12Z"/><path d="m16 0 3.5 0-3.5 5Z" opacity=".6"/></g>
+  <text x="52" y="33" text-anchor="start" fill="#BCF5F0" font-size="13" font-weight="650" class="mono" letter-spacing="2.4">NOVIX</text>
+  <path d="M108 20v16" stroke="#3B6073"/>
+  <text x="120" y="34" text-anchor="start" fill="#EAF6F7" font-size="19" font-weight="650" >Evaluation workflow</text>
+  <text x="949" y="32" text-anchor="end" fill="#89AEBB" font-size="10" font-weight="500" class="mono" letter-spacing="1.15">RSI-INDEX  /  A—E</text>
+  <path d="M24 49H952" stroke="#314557"/><path d="M24 49h36" stroke="#6DE0DA" stroke-width="1.6"/>
+<g transform="translate(151 107)"><path d="M0 0h98" fill="none" stroke="#41C3CD" stroke-width="4" opacity=".14" filter="url(#bloom)"/><path d="M0 0h98" stroke="url(#beam)" stroke-width="1.4"/><path d="m91 -4.2 7 4.2-7 4.2" fill="none" stroke="#83ECE7" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><circle r="1.7" fill="#4AB6C3"/></g>
+  <g transform="translate(104 107) scale(1.04)">
+    <ellipse rx="65" ry="53" fill="url(#aura)"/>
+    <path d="M-40-4a40.2 40.2 0 0 1 16-28m50 1a40.2 40.2 0 0 1 13 23M36 18a40.2 40.2 0 0 1-12 14m-51-3a40 40 0 0 1-10-15" fill="none" stroke="#69BAC7" opacity=".29" stroke-width="1"/>
+    <g transform="translate(-32 -32)"><use xlink:href="#glyph-0" filter="url(#bloom)" opacity=".44"/><use xlink:href="#glyph-0"/></g>
+  </g>
+<g transform="translate(57 75)"><path d="M-8-6.5h12l4 3.5v10H-8Z" fill="#152B3D" stroke="#487083" stroke-width=".8"/><text x="0" y="3.4" text-anchor="middle" fill="#9CE3E2" font-size="9.6" font-weight="650" class="mono">A</text></g>
+<text x="104" y="175" text-anchor="middle" fill="#EAF6F7" font-size="17.2" font-weight="650" >Task package</text>
+<text x="104" y="199" text-anchor="middle" fill="#BBCCD7" font-size="12.6" font-weight="500" >Instructions &amp; environment</text>
+<g transform="translate(343 107)"><path d="M0 0h98" fill="none" stroke="#41C3CD" stroke-width="4" opacity=".14" filter="url(#bloom)"/><path d="M0 0h98" stroke="url(#beam)" stroke-width="1.4"/><path d="m91 -4.2 7 4.2-7 4.2" fill="none" stroke="#83ECE7" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><circle r="1.7" fill="#4AB6C3"/></g>
+  <g transform="translate(296 107) scale(1.04)">
+    <ellipse rx="65" ry="53" fill="url(#aura)"/>
+    <path d="M-40-4a40.2 40.2 0 0 1 16-28m50 1a40.2 40.2 0 0 1 13 23M36 18a40.2 40.2 0 0 1-12 14m-51-3a40 40 0 0 1-10-15" fill="none" stroke="#69BAC7" opacity=".29" stroke-width="1"/>
+    <g transform="translate(-32 -32)"><use xlink:href="#glyph-1" filter="url(#bloom)" opacity=".44"/><use xlink:href="#glyph-1"/></g>
+  </g>
+<g transform="translate(249 75)"><path d="M-8-6.5h12l4 3.5v10H-8Z" fill="#152B3D" stroke="#487083" stroke-width=".8"/><text x="0" y="3.4" text-anchor="middle" fill="#9CE3E2" font-size="9.6" font-weight="650" class="mono">B</text></g>
+<text x="296" y="175" text-anchor="middle" fill="#EAF6F7" font-size="17.2" font-weight="650" >Novix execution</text>
+<text x="296" y="199" text-anchor="middle" fill="#BBCCD7" font-size="12.6" font-weight="500" >Implement · check · revise</text>
+<g transform="translate(535 107)"><path d="M0 0h98" fill="none" stroke="#41C3CD" stroke-width="4" opacity=".14" filter="url(#bloom)"/><path d="M0 0h98" stroke="url(#beam)" stroke-width="1.4"/><path d="m91 -4.2 7 4.2-7 4.2" fill="none" stroke="#83ECE7" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><circle r="1.7" fill="#4AB6C3"/></g>
+  <g transform="translate(488 107) scale(1.04)">
+    <ellipse rx="65" ry="53" fill="url(#aura)"/>
+    <path d="M-40-4a40.2 40.2 0 0 1 16-28m50 1a40.2 40.2 0 0 1 13 23M36 18a40.2 40.2 0 0 1-12 14m-51-3a40 40 0 0 1-10-15" fill="none" stroke="#69BAC7" opacity=".29" stroke-width="1"/>
+    <g transform="translate(-32 -32)"><use xlink:href="#glyph-2" filter="url(#bloom)" opacity=".44"/><use xlink:href="#glyph-2"/></g>
+  </g>
+<g transform="translate(441 75)"><path d="M-8-6.5h12l4 3.5v10H-8Z" fill="#152B3D" stroke="#487083" stroke-width=".8"/><text x="0" y="3.4" text-anchor="middle" fill="#9CE3E2" font-size="9.6" font-weight="650" class="mono">C</text></g>
+<text x="488" y="175" text-anchor="middle" fill="#EAF6F7" font-size="17.2" font-weight="650" >Isolated verification</text>
+<text x="488" y="199" text-anchor="middle" fill="#BBCCD7" font-size="12.6" font-weight="500" >Freeze candidate · run checks</text>
+<g transform="translate(727 107)"><path d="M0 0h98" fill="none" stroke="#41C3CD" stroke-width="4" opacity=".14" filter="url(#bloom)"/><path d="M0 0h98" stroke="url(#beam)" stroke-width="1.4"/><path d="m91 -4.2 7 4.2-7 4.2" fill="none" stroke="#83ECE7" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><circle r="1.7" fill="#4AB6C3"/></g>
+  <g transform="translate(680 107) scale(1.04)">
+    <ellipse rx="65" ry="53" fill="url(#aura)"/>
+    <path d="M-40-4a40.2 40.2 0 0 1 16-28m50 1a40.2 40.2 0 0 1 13 23M36 18a40.2 40.2 0 0 1-12 14m-51-3a40 40 0 0 1-10-15" fill="none" stroke="#69BAC7" opacity=".29" stroke-width="1"/>
+    <g transform="translate(-32 -32)"><use xlink:href="#glyph-3" filter="url(#bloom)" opacity=".44"/><use xlink:href="#glyph-3"/></g>
+  </g>
+<g transform="translate(633 75)"><path d="M-8-6.5h12l4 3.5v10H-8Z" fill="#152B3D" stroke="#487083" stroke-width=".8"/><text x="0" y="3.4" text-anchor="middle" fill="#9CE3E2" font-size="9.6" font-weight="650" class="mono">D</text></g>
+<text x="680" y="175" text-anchor="middle" fill="#EAF6F7" font-size="17.2" font-weight="650" >Normalization</text>
+<text x="680" y="199" text-anchor="middle" fill="#BBCCD7" font-size="12.6" font-weight="500" >Map raw scores to one scale</text>
+  <g transform="translate(872 107) scale(1.04)">
+    <ellipse rx="65" ry="53" fill="url(#aura)"/>
+    <path d="M-40-4a40.2 40.2 0 0 1 16-28m50 1a40.2 40.2 0 0 1 13 23M36 18a40.2 40.2 0 0 1-12 14m-51-3a40 40 0 0 1-10-15" fill="none" stroke="#69BAC7" opacity=".29" stroke-width="1"/>
+    <g transform="translate(-32 -32)"><use xlink:href="#glyph-4" filter="url(#bloom)" opacity=".44"/><use xlink:href="#glyph-4"/></g>
+  </g>
+<g transform="translate(825 75)"><path d="M-8-6.5h12l4 3.5v10H-8Z" fill="#152B3D" stroke="#487083" stroke-width=".8"/><text x="0" y="3.4" text-anchor="middle" fill="#9CE3E2" font-size="9.6" font-weight="650" class="mono">E</text></g>
+<text x="872" y="175" text-anchor="middle" fill="#EAF6F7" font-size="17.2" font-weight="650" >RSI-Index</text>
+<text x="872" y="199" text-anchor="middle" fill="#BBCCD7" font-size="12.6" font-weight="500" >Weight tasks · combine scores</text>
 </svg>
