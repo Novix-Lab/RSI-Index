@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "Please cite this software when referring to the RSI-Index task package release."
+title: "RSI-Index: Large-Scale Evaluation Infrastructure for Recursive Self-Improvement"
+authors:
+  - name: "Novix Lab"
+repository-code: "https://github.com/Novix-Lab/RSI-Index"
+type: software
