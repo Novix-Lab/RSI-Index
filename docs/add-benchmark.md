@@ -5,7 +5,7 @@
 Contributions can ship before model evaluation. Keep run logs, score tables and grading receipts outside the repository.
 
 1. Select a benchmark from [the taxonomy](../manifests/taxonomy.json) and use its public task title. All 13 benchmarks have directories. The helper infers the category from `--bench`. Supply `--category` when registering a previously unknown benchmark.
-2. Prepare a clean directory containing `instruction.md`, `task.toml`, `environment/Dockerfile` and `tests/test.sh`. Include every required helper, upstream attribution and any applicable redistribution license. For external data, see [asset restoration](running.md). Review all files for secrets and private material before packing.
+2. Prepare a clean directory containing `instruction.md`, `task.toml`, `environment/Dockerfile` and `tests/test.sh`. If you have a reference solution, you can include it in an optional `solution/` directory. On Linux, Harbor’s Oracle agent runs it via `solution/solve.sh`. Include every required helper, upstream attribution and any applicable redistribution license. For external data, see [asset restoration](running.md). Review all files for secrets and private material before packing.
 3. Register and submit the package. From the repository root, substitute your benchmark, task title and source directory in the example below. For a batch, run the Python command once per task before `git add`.
 
 ~~~shell

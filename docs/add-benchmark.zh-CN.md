@@ -16,7 +16,7 @@
 
 ## 2. 准备一份干净的题目目录
 
-传给 `--source` 的目录里应该直接看到 `task.toml`。四个必需文件如下，题目依赖的其他代码也要保留。
+传给 `--source` 的目录里应该直接看到 `task.toml`。下面列出四个必需文件，以及可选的参考解目录。题目依赖的其他代码也要保留。
 
 ~~~text
 DiscoveryWorld/
@@ -24,8 +24,10 @@ DiscoveryWorld/
 ├── task.toml               Harbor 配置、研究和验证预算、计算资源
 ├── environment/
 │   └── Dockerfile          构建解题环境，其 COPY 引用的文件也要附齐
-└── tests/
-    └── test.sh             评分入口，以及它所调用的验证器和依赖
+├── tests/
+│   └── test.sh             评分入口，以及它所调用的验证器和依赖
+└── solution/               可选。没有参考解时可省略整个目录
+    └── solve.sh            供 Harbor 的 Oracle agent 运行参考解（Linux）
 ~~~
 
 如果某些数据须另行获取，可按[现有外置资产格式](running.md)提供 `assets.lock.json`。它的 `files` 数组逐个记录 `path`、`bytes`、`sha256` 和整数 `mode`，可公开下载的文件可再给固定版本的 `url`。保留适用的许可证和上游版本说明。打包器会收录源目录内所有普通文件，请事先排除令牌、私钥、私有数据和无再分发权的文件。历史运行日志或评分回执也不需要放进题包。
