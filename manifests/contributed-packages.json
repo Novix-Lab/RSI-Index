@@ -1,1 +1,112 @@
-[]
+[
+  {
+    "category": "general-long-horizon-tasks",
+    "benchmark": "RSI-Exam",
+    "task_name": "City-Scale Traffic Signal Control Optimization",
+    "extract_as": "citywide_signal_coordination",
+    "path": "tasks/general-long-horizon-tasks/RSI-Exam/City-Scale Traffic Signal Control Optimization/task.tgz",
+    "sha256": "7cf52d2795a6aab63c192fc1d6edce357d710c6891db6f2556c86576cb4ce5a0",
+    "bytes": 116478,
+    "included_files": 24,
+    "external_assets": 0
+  },
+  {
+    "category": "general-long-horizon-tasks",
+    "benchmark": "RSI-Exam",
+    "task_name": "Device I-V Regime Extrapolation",
+    "extract_as": "device_iv_regime_extrapolation",
+    "path": "tasks/general-long-horizon-tasks/RSI-Exam/Device I-V Regime Extrapolation/task.tgz",
+    "sha256": "16c72d1a95fd47e832c2ab070259dee9c1ed61bc28f193cae858a61f98978ada",
+    "bytes": 63825,
+    "included_files": 21,
+    "external_assets": 0
+  },
+  {
+    "category": "general-long-horizon-tasks",
+    "benchmark": "RSI-Exam",
+    "task_name": "DiscoveryWorld",
+    "extract_as": "discoveryworld_agent_harness_low2",
+    "path": "tasks/general-long-horizon-tasks/RSI-Exam/DiscoveryWorld/task.tgz",
+    "sha256": "fb92934e21c7b9ce5d6f6d77226c778b9a7096ad238f3229d3fd97a9b2689319",
+    "bytes": 30024,
+    "included_files": 21,
+    "external_assets": 0
+  },
+  {
+    "category": "general-long-horizon-tasks",
+    "benchmark": "RSI-Exam",
+    "task_name": "Distribution Feeder Model Calibration from Smart-Meter Data",
+    "extract_as": "feeder_phase_impedance_inversion",
+    "path": "tasks/general-long-horizon-tasks/RSI-Exam/Distribution Feeder Model Calibration from Smart-Meter Data/task.tgz",
+    "sha256": "0c511c2d9b218d48922a97dff9318728b2ebb894f1c95f16f43befecf51ca757",
+    "bytes": 1005046,
+    "included_files": 23,
+    "external_assets": 0
+  },
+  {
+    "category": "general-long-horizon-tasks",
+    "benchmark": "RSI-Exam",
+    "task_name": "EDA Standard-Cell Gate Sizing Optimization",
+    "extract_as": "eda_gate_sizing",
+    "path": "tasks/general-long-horizon-tasks/RSI-Exam/EDA Standard-Cell Gate Sizing Optimization/task.tgz",
+    "sha256": "c0a553d0c6631e6bed4d2175040a2997eddcc3607164c02aa41d64f3dc0d2343",
+    "bytes": 40493,
+    "included_files": 32,
+    "external_assets": 0
+  },
+  {
+    "category": "general-long-horizon-tasks",
+    "benchmark": "RSI-Exam",
+    "task_name": "FinScope DCF Valuation",
+    "extract_as": "finscope_dcf_valuation",
+    "path": "tasks/general-long-horizon-tasks/RSI-Exam/FinScope DCF Valuation/task.tgz",
+    "sha256": "5b904ec99ad19be1a6c358860195b814ecb660de153b29742037dfc2e802e516",
+    "bytes": 118571,
+    "included_files": 33,
+    "external_assets": 0
+  },
+  {
+    "category": "general-long-horizon-tasks",
+    "benchmark": "RSI-Exam",
+    "task_name": "LLM Agent Memory Architecture Design",
+    "extract_as": "locomo_longterm_memory",
+    "path": "tasks/general-long-horizon-tasks/RSI-Exam/LLM Agent Memory Architecture Design/task.tgz",
+    "sha256": "7fb66ecc6bf3bc5b82e5587499e6e74c67584d8b3d3683c8a493d67a793021f7",
+    "bytes": 29328,
+    "included_files": 28,
+    "external_assets": 1
+  },
+  {
+    "category": "general-long-horizon-tasks",
+    "benchmark": "RSI-Exam",
+    "task_name": "Multi-Matter Legal Research and Analysis Agent",
+    "extract_as": "legal_matter_caseload_regulatory",
+    "path": "tasks/general-long-horizon-tasks/RSI-Exam/Multi-Matter Legal Research and Analysis Agent/task.tgz",
+    "sha256": "bc1219408ee5a063d45296fcd3abdd337f71bfce98088736fc15c13aaf462e51",
+    "bytes": 124934,
+    "included_files": 28,
+    "external_assets": 1052
+  },
+  {
+    "category": "general-long-horizon-tasks",
+    "benchmark": "RSI-Exam",
+    "task_name": "TDD Network Contraction Planning",
+    "extract_as": "tddn_contraction_planning",
+    "path": "tasks/general-long-horizon-tasks/RSI-Exam/TDD Network Contraction Planning/task.tgz",
+    "sha256": "9cfdd90b48219f5fde00cdd6adbb50747bbc403beb3c7f0ee7001213200f574a",
+    "bytes": 173954,
+    "included_files": 112,
+    "external_assets": 0
+  },
+  {
+    "category": "general-long-horizon-tasks",
+    "benchmark": "RSI-Exam",
+    "task_name": "Unsupervised PBMC scATAC Batch Integration",
+    "extract_as": "pbmc_batch_correction",
+    "path": "tasks/general-long-horizon-tasks/RSI-Exam/Unsupervised PBMC scATAC Batch Integration/task.tgz",
+    "sha256": "354416d295d17b2050abd4dd3d270e62a425bbb2ada81df42dfa443d0e36fb13",
+    "bytes": 15781,
+    "included_files": 21,
+    "external_assets": 0
+  }
+]
