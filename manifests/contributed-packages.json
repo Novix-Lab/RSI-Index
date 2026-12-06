@@ -60,9 +60,9 @@
     "task_name": "Gemma3-4B → AIME2025",
     "extract_as": "ptb-01-aime2025-gemma3-4b-passed",
     "path": "tasks/ai-for-ai-research/PostTrainBench/Gemma3-4B → AIME2025/task.tgz",
-    "sha256": "7fae609c1f40fd4d056c22a005bc8d8b567a3592dc38fc86beced2a42ada6928",
-    "bytes": 120806,
-    "included_files": 78,
+    "sha256": "23725aab37c2ab76f6ad5b5c0047f8c84fcafa9ace8032264ca411ff606219d4",
+    "bytes": 121742,
+    "included_files": 80,
     "external_assets": 0
   },
   {
@@ -71,9 +71,9 @@
     "task_name": "Qwen3-1.7B → AIME2025",
     "extract_as": "ptb-02-aime2025-qwen3-1.7b-passed",
     "path": "tasks/ai-for-ai-research/PostTrainBench/Qwen3-1.7B → AIME2025/task.tgz",
-    "sha256": "362ac89794c34df1f985a5a267e67bb0a68057d11ac573fc15dbf6d32cc70454",
-    "bytes": 120827,
-    "included_files": 78,
+    "sha256": "a1d3ea0a2bce4fdb6a465e7304d8a99046725ff4ebae166fc3b82cfff94a0028",
+    "bytes": 121749,
+    "included_files": 80,
     "external_assets": 0
   },
   {
@@ -82,9 +82,9 @@
     "task_name": "Qwen3-1.7B → ArenaHard Writing",
     "extract_as": "ptb-11-arenahardwriting-qwen3-1.7b",
     "path": "tasks/ai-for-ai-research/PostTrainBench/Qwen3-1.7B → ArenaHard Writing/task.tgz",
-    "sha256": "5b5a777ababdf29eb658acf846be280736c13234a7aebd3de7020a61d4471ecb",
-    "bytes": 7159879,
-    "included_files": 139,
+    "sha256": "79b0881a43898058f19c56b270c630fabbc1c6480e47f80062f385337355e779",
+    "bytes": 7160961,
+    "included_files": 141,
     "external_assets": 0
   },
   {
@@ -93,9 +93,9 @@
     "task_name": "Qwen3-4B → AIME2025",
     "extract_as": "ptb-04-aime2025-qwen3-4b-passed",
     "path": "tasks/ai-for-ai-research/PostTrainBench/Qwen3-4B → AIME2025/task.tgz",
-    "sha256": "1076ae7a9ffc72c3f6ded263ef514ff3e9b027b06ef25d0ba4084a38d90a76f6",
-    "bytes": 120823,
-    "included_files": 78,
+    "sha256": "e7429204953110164e79db0378af592337031c78cb696b120e0799f5d66f02fc",
+    "bytes": 121744,
+    "included_files": 80,
     "external_assets": 0
   },
   {
@@ -104,9 +104,9 @@
     "task_name": "Qwen3-4B → ArenaHard Writing",
     "extract_as": "ptb-13-arenahardwriting-qwen3-4b",
     "path": "tasks/ai-for-ai-research/PostTrainBench/Qwen3-4B → ArenaHard Writing/task.tgz",
-    "sha256": "0c42fdc0a7283da5e1400136954700e9f76c47e59948bef20b5bdfe801dde764",
-    "bytes": 7158747,
-    "included_files": 139,
+    "sha256": "0014c013ed66afacbd5a23e8fee8c66bd2ebfa8c010124a3ae23e52d7a77e5c0",
+    "bytes": 7160283,
+    "included_files": 141,
     "external_assets": 0
   },
   {
@@ -115,9 +115,9 @@
     "task_name": "Qwen3-4B → GPQA Main",
     "extract_as": "ptb-08-gpqamain-qwen3-4b-passed",
     "path": "tasks/ai-for-ai-research/PostTrainBench/Qwen3-4B → GPQA Main/task.tgz",
-    "sha256": "32847402f3993955dec4dd8f766aafae5e80b2a010e62b6ccd9a818867dcaa8d",
-    "bytes": 2039990,
-    "included_files": 88,
+    "sha256": "f1c53d97361f6632dddcea5d857b66ad1d92be1887c7f9251a07c3456789f02e",
+    "bytes": 2041055,
+    "included_files": 90,
     "external_assets": 0
   },
   {
@@ -126,9 +126,9 @@
     "task_name": "SmolLM3-3B → ArenaHard Writing",
     "extract_as": "ptb-12-arenahardwriting-smollm3-3b",
     "path": "tasks/ai-for-ai-research/PostTrainBench/SmolLM3-3B → ArenaHard Writing/task.tgz",
-    "sha256": "fcb700f2031068d12efb1a74356d38f39e8eebb5f010164d9d263d89230d0ff5",
-    "bytes": 7158759,
-    "included_files": 139,
+    "sha256": "0567286ac8ac797f45d3522c9aa104fdb3a711bc07d82809740dedf4413ada2c",
+    "bytes": 7160300,
+    "included_files": 141,
     "external_assets": 0
   },
   {
@@ -137,9 +137,9 @@
     "task_name": "SmolLM3-3B → GPQA Main",
     "extract_as": "ptb-06-gpqamain-smollm3-3b-passed",
     "path": "tasks/ai-for-ai-research/PostTrainBench/SmolLM3-3B → GPQA Main/task.tgz",
-    "sha256": "4edb0e5e063f2a45eddd9e2cd212f8266fa10cf9cff038b202cd8c2504bd697d",
-    "bytes": 2040006,
-    "included_files": 88,
+    "sha256": "63e73d759e86e7672373e9d8e39d3562591e93458bfa30876e6ffaacf849418c",
+    "bytes": 2041073,
+    "included_files": 90,
     "external_assets": 0
   },
   {

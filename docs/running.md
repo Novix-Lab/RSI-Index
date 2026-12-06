@@ -70,8 +70,10 @@ automatically. Reference scripts prepare the submission and exit; participants
 should not call the final verifier during research. Verifiers default to
 `/logs/verifier` and preserve explicit log-directory overrides.
 
-For PostTrain, operators who stage the preflight helper can run
-`bash /tests/preflight.sh --mode participant` after setup.
+For PostTrain, `bash /app/setup.sh` automatically runs the public environment
+checks from `environment/`. Repeat them with `bash /app/preflight.sh` before
+training; no `/tests` mount, final-model submission, integrity-judge keys or
+transcript is needed. The report is `/app/methods/environment_preflight.json`.
 In the configured verifier environment after model submission, run
 `bash /tests/preflight.sh --mode verifier`; the standard verifier also runs this
 check automatically for trained-model evaluation. It reports missing local
@@ -90,3 +92,4 @@ native judges; missing or ambiguous evidence remains an infrastructure error.
 Preflight checks presence and credential/endpoint configuration; remote
 authorization/model availability and trace origin remain unverified by these
 local checks. Inject credentials through the platform rather than task files.
+See [PostTrain model, endpoint and credential configuration](../tasks/ai-for-ai-research/PostTrainBench/README.md).
