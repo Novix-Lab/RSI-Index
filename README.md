@@ -65,6 +65,13 @@ The demonstration checks that the original OPT-01 scorer completes all five inst
 
 Download the `.tgz` named for the paper’s task from its question directory or unpack it by study ID or task name. The [package catalog](manifests/packages.json) records the chosen revision and its source. See [runtime requirements](docs/running.md) for external assets and hardware.
 
+[Contributed packages](manifests/contributed-packages.json) are registered
+separately from the 48 original-study packages. They include 36 Harbor bundles
+from MLS-Bench (5), Frontier-Eng (6), ASI-Bench (10), PostTrainBench (8) and
+NatureBench (7). Browse their benchmark directories above, or use
+`python scripts/tasks.py list-extra` and `unpack-extra` as described in the
+[runtime guide](docs/running.md#contributed-harbor-bundles).
+
 ## Repository
 
 | Location | Contents |
