@@ -36,7 +36,7 @@ Unpacking without `--require-assets` permits inspection of a partial workspace. 
 | MLS-Bench | Build the bundled public-base Dockerfile and provision the GPU/resources in `task.toml`. Imputation and exogenous-forecast data is bundled; long-term forecast uses checksum-pinned Novix public file storage; classification and anomaly detection use the immutable Hugging Face dataset manifest. Native numerical scoring needs no judge API. |
 | Frontier-Eng | Build the bundled compiler/scientific environment. SingleCell downloads checksum-pinned OpenProblems S3 datasets during construction; the other selected tasks retain their task assets in the archive. These bundles use CPU/process execution and native numerical scoring. |
 | ASI-Bench | Install the bundled ASI wheel and declared Python dependencies using the Dockerfile. Task sources and native evaluation inputs are included. These selected tasks use CPU numerical evaluation and require no LLM judge API or Novix session history. |
-| PostTrainBench | Provision a compatible NVIDIA GPU, model-weight access, official test data, integrity-judge credentials and the authentic current-task Novix history handoff. ArenaHard additionally requires the paired Responses endpoint with `gpt-6.1-sol`; integrity judges retain `gpt-5.6-terra`. Run the bundled preflight in the intended execution environment. |
+| PostTrainBench | Provision a compatible NVIDIA GPU, model-weight access, official test data, integrity-judge credentials and the current Harbor trial's agent transcript. No previous checkpoint or retry workspace is needed. ArenaHard additionally requires the paired Responses endpoint with `gpt-6.1-sol`; integrity judges retain `gpt-5.6-terra`. Run the bundled preflight in the intended execution environment. |
 | NatureBench | Build the task-specific CUDA/scientific recipe. Most selected tasks materialize bundled native assets; inverse folding downloads a pinned Hugging Face snapshot. Molecular-property and clinical tasks use checksum-pinned Novix public file staging, including separate verifier assets. Native numerical scoring needs no LLM judge API. |
 
 For full runs, pass the unpacked task directory to your Harbor installation, select your model in the launcher and use the task’s research budget, and provision the stated resources. Platform-specific images, judge routing, secret injection, research deadlines and final handoff require compatible infrastructure.
@@ -65,7 +65,13 @@ use their existing Docker/build downloaders and manifests; a zero external-asset
 count in the catalog does not mean the runtime is offline. The native transport
 scripts, rather than `tasks.py --fetch`, materialize those build-time inputs.
 
-For PostTrain, after setup, run `bash /tests/preflight.sh --mode participant`.
+Harbor uploads `tests/` after the agent exits and invokes final verification
+automatically. Reference scripts prepare the submission and exit; participants
+should not call the final verifier during research. Verifiers default to
+`/logs/verifier` and preserve explicit log-directory overrides.
+
+For PostTrain, operators who stage the preflight helper can run
+`bash /tests/preflight.sh --mode participant` after setup.
 In the configured verifier environment after model submission, run
 `bash /tests/preflight.sh --mode verifier`; the standard verifier also runs this
 check automatically for trained-model evaluation. It reports missing local
@@ -73,10 +79,14 @@ inputs without printing credentials and leaves no reward on infrastructure
 failure. The native no-model baseline remains available without GPU/judge access
 and does not establish trained-model readiness.
 
-The selected PostTrain bridge expects a nonempty platform-supplied
-`history.jsonl` under `NOVIX_RUNTIME_DATA_ROOT`, selected by `NOVIX_TASK_ID` when
-present. A generic Harbor runner must provision that authentic handoff or use a
-separately reviewed trajectory adapter. Preflight checks presence, current-task
-selection and credential/endpoint configuration; remote authorization/model
-availability and trace origin remain unverified by these local checks. Inject
-runtime credentials through the execution platform rather than task files.
+PostTrain is one independent run initialized from its permitted public base
+model with fresh training state. It does not scan prior Novix histories or
+require an earlier checkpoint, adapter or retry workspace. Integrity judges use
+the current Harbor trial's `/logs/agent/trajectory.json` (ATIF), or one supported
+native CLI log such as `codex.txt` or `claude-code.txt`. Other launchers can set
+`PTB_AGENT_LOGS_DIR` to their current-run log mount or stage the authentic
+transcript as `current-run.txt`. The bridge retains that transcript for the
+native judges; missing or ambiguous evidence remains an infrastructure error.
+Preflight checks presence and credential/endpoint configuration; remote
+authorization/model availability and trace origin remain unverified by these
+local checks. Inject credentials through the platform rather than task files.
