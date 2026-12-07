@@ -1,5 +1,5 @@
 # Inverse protein folding
 
-## Additional packages
+## Package
 
 - [Download the Harbor task](task.tgz)

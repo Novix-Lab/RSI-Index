@@ -1,5 +1,5 @@
 # FinScope DCF Valuation
 
-## Additional packages
+## Package
 
 - [Download the Harbor task](task.tgz)

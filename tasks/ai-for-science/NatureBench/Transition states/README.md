@@ -1,5 +1,5 @@
 # Transition states
 
-## Additional packages
+## Package
 
 - [Download the Harbor task](task.tgz)

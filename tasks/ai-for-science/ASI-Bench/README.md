@@ -2,10 +2,10 @@
 
 [AI for Science](../) · [Study design](../../../docs/taxonomy.md)
 
-Ten contributed scientific tasks are available below. Each archive retains
+Ten scientific tasks are available below. Each archive retains
 the native numerical evaluator, pinned ASI wheel and task sources. These author
 bundles have no optional oracle implementation. See
-[runtime requirements](../../../docs/running.md#contributed-harbor-bundles) and
+[runtime requirements](../../../docs/running.md#task-runtime-handouts) and
 [upstream credits](../../../THIRD_PARTY.md).
 
 From the repository root, register a Harbor task under ASI-Bench with its public title and source directory.
@@ -16,7 +16,7 @@ python scripts/add_package.py --bench "ASI-Bench" --task "<task title>" --source
 
 [Contribution guide](../../../docs/add-benchmark.md) · [中文登记指南](../../../docs/add-benchmark.zh-CN.md)
 
-## Additional packages
+## Tasks
 
 - [N-body close encounters](N-body%20close%20encounters/)
 

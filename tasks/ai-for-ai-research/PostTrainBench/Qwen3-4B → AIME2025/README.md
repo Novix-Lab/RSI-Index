@@ -1,5 +1,5 @@
 # Qwen3-4B → AIME2025
 
-## Additional packages
+## Package
 
 - [Download the Harbor task](task.tgz)

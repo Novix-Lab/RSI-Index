@@ -1,5 +1,5 @@
 # ATen as_strided
 
-## Additional packages
+## Package
 
 - [Download the Harbor task](task.tgz)

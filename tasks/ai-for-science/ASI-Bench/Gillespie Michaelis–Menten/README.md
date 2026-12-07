@@ -1,5 +1,5 @@
 # Gillespie Michaelis–Menten
 
-## Additional packages
+## Package
 
 - [Download the Harbor task](task.tgz)

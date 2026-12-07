@@ -9,7 +9,7 @@ import tarfile
 import tempfile
 from urllib.parse import quote
 
-from tasks import ROOT, additions, file_hash, inspect, relative
+from tasks import ROOT, file_hash, inspect, load, relative
 
 
 def component(name):
@@ -43,11 +43,11 @@ def source_archive(source, destination):
                     archive.addfile(info, stream)
 
 
-def append_index(path, title, label, link):
+def append_index(path, title, label, link, section="Tasks"):
     text = path.read_text(encoding="utf-8") if path.exists() else f"# {title}\n"
     if f"]({link})" not in text:
-        if "\n## Additional packages\n" not in text:
-            text = text.rstrip() + "\n\n## Additional packages\n"
+        if f"\n## {section}\n" not in text:
+            text = text.rstrip() + f"\n\n## {section}\n"
         label = label.replace("[", r"\[").replace("]", r"\]")
         text = text.rstrip() + f"\n\n- [{label}]({link})\n"
         path.write_text(text, encoding="utf-8", newline="\n")
@@ -61,13 +61,14 @@ def main():
     inp = cli.add_mutually_exclusive_group(required=True)
     inp.add_argument("--source", type=Path, help="Directory containing task.toml")
     inp.add_argument("--archive", type=Path, help="Existing release-format .tgz with regular files under task/")
-    cli.add_argument("--replace", action="store_true", help="Replace an already registered contributed package in place")
-    cli.add_argument("--extract-as", default="task", help="Directory name required by the adapter when unpacked")
+    cli.add_argument("--replace", action="store_true", help="Replace an intact registered package in place")
+    cli.add_argument("--extract-as", help="Extraction directory (defaults to task, or the registered directory when replacing)")
     args = cli.parse_args()
-    bench, title, slug = map(component, (args.bench, args.task, args.extract_as))
+    bench, title = map(component, (args.bench, args.task))
+    slug = component(args.extract_as) if args.extract_as is not None else None
     tax = json.loads((ROOT / "manifests/taxonomy.json").read_text(encoding="utf-8"))
     categories = {c["directory"]: c["category"] for c in tax}
-    catalog = additions()
+    catalog = list(load().values())
     names = [(c["directory"], b["name"]) for c in tax for b in c["benchmarks"]]
     names += [(p["category"], p["benchmark"]) for p in catalog]
     matches = {(c, b) for c, b in names if b.casefold() == bench.casefold()}
@@ -82,6 +83,13 @@ def main():
         if cat not in categories:
             cli.error("For a new benchmark, specify --category from: " + ", ".join(categories))
     folder = ROOT / "tasks" / cat / bench / title
+    prior = next((p for p in catalog if Path(p["path"]).parent.as_posix().casefold()
+                  == folder.relative_to(ROOT).as_posix().casefold()), None)
+    if prior and Path(prior["path"]).parent != folder.relative_to(ROOT):
+        cli.error("Use the registered task title and capitalization")
+    if not prior and any(p["category"] == cat and p["benchmark"] == bench and
+                         title.casefold() in {n.casefold() for n in p.get("aliases", ())} for p in catalog):
+        cli.error("This task title is already an alias for a registered task")
     with tempfile.TemporaryDirectory() as tmp:
         if args.source is not None:
             archive = Path(tmp) / "package.tgz"
@@ -89,13 +97,8 @@ def main():
         else:
             archive = args.archive
         digest = file_hash(archive)
-        dst = folder / "task.tgz"
+        dst = ROOT / prior["path"] if prior else folder / "task.tgz"
         rel = dst.relative_to(ROOT).as_posix()
-        baseline = json.loads((ROOT / "manifests/packages.json").read_text(encoding="utf-8"))
-        if any((ROOT / x["path"]).parent.parent == folder.parent and
-               title.casefold() in {n.casefold() for n in
-               ((ROOT / x["path"]).parent.name, *x.get("aliases", ()))} for x in baseline):
-            cli.error("This question already has an original-study package in the main catalog")
         with tarfile.open(archive, "r:gz") as tar:
             members = tar.getmembers()
             if any(not m.isfile() for m in members):
@@ -103,17 +106,22 @@ def main():
             locks = []
             if "task/assets.lock.json" in tar.getnames():
                 locks = json.load(tar.extractfile("task/assets.lock.json"))["files"]
-        p = dict(category=cat, benchmark=bench, task_name=title, extract_as=slug, path=rel,
+        p = dict(prior or {})
+        p.update(category=cat, benchmark=bench, task_name=prior["task_name"] if prior else title,
+                 extract_as=prior["extract_as"] if prior and args.extract_as is None else (slug or "task"), path=rel,
                  sha256=digest, bytes=archive.stat().st_size, included_files=len(members), external_assets=len(locks))
+        identity = prior["package_id"].rsplit("/", 1)[0] if prior else "/".join((cat, bench, title))
+        p["package_id"] = identity + "/" + digest[:16]
+        if "fetchable_assets" in p:
+            p["fetchable_assets"] = sum("url" in asset for asset in locks)
         inspect(p, archive_path=archive)
         for entry in catalog:
             if entry["path"] == rel and entry == p and dst.is_file() and file_hash(dst) == digest:
                 print("Already registered:", rel)
                 return
-        prior = next((x for x in catalog if x["path"].casefold() == rel.casefold()), None)
         if prior or dst.exists():
             if not (args.replace and prior and prior["path"] == rel and dst.is_file() and file_hash(dst) == prior["sha256"]):
-                cli.error("Use --replace to update an intact, registered contributed package")
+                cli.error("Use --replace to update an intact registered package")
         folder.mkdir(parents=True, exist_ok=True)
         if prior:
             with tempfile.TemporaryDirectory(dir=folder) as stage:
@@ -126,9 +134,14 @@ def main():
                 shutil.copyfileobj(src, target)
         append_index(folder.parent.parent / "README.md", categories[cat], bench, quote(bench, safe="") + "/")
         append_index(folder.parent / "README.md", bench, title, quote(title, safe="") + "/")
-        append_index(folder / "README.md", title, "Download the Harbor task", dst.name)
+        append_index(folder / "README.md", title, "Download the Harbor task", quote(dst.name, safe=""), section="Package")
+        if prior:
+            index = folder / "README.md"
+            text = index.read_text(encoding="utf-8")
+            text = text.replace(f"SHA-256: `{prior['sha256']}`", f"SHA-256: `{digest}`")
+            index.write_text(text, encoding="utf-8", newline="\n")
         catalog.append(p)
-        dest = ROOT / "manifests/contributed-packages.json"
+        dest = ROOT / "manifests/packages.json"
         updated = json.dumps(sorted(catalog, key=lambda x: x["path"]), indent=2, ensure_ascii=False) + "\n"
         temp = dest.with_suffix(".json.tmp")
         temp.write_text(updated, encoding="utf-8", newline="\n")

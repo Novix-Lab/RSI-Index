@@ -1,5 +1,5 @@
 # Multi-Matter Legal Research and Analysis Agent
 
-## Additional packages
+## Package
 
 - [Download the Harbor task](task.tgz)

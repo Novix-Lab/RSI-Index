@@ -39,11 +39,11 @@ DiscoveryWorld/
 ~~~shell
 git switch -c add-rsi-exam
 python scripts/add_package.py --bench "RSI-Exam" --task "DiscoveryWorld" --source "../incoming/DiscoveryWorld"
-git add -- tasks/ manifests/contributed-packages.json
+git add -- tasks/ manifests/packages.json
 git commit -m "Add DiscoveryWorld to RSI-Exam"
 git push -u origin HEAD
 ~~~
 
-推送后，在 GitHub 向 `main` 发起一个 PR 即可。登记脚本会生成题包、更新目录链接，并把 SHA-256 写入 `manifests/contributed-packages.json`。CI 自动校验题包结构和哈希。
+推送后，在 GitHub 向 `main` 发起一个 PR 即可。登记脚本会生成题包、更新目录链接，并把 SHA-256 写入 `manifests/packages.json`。CI 自动校验题包结构和哈希。
 
-已有符合仓库格式的 `.tgz` 时，可把 `--source` 换成 `--archive "../incoming/task.tgz"`。更新已登记的贡献题包时加 `--replace`。若引入新的第三方来源或许可证，将对应说明和许可文件一并提交。
+已有符合仓库格式的 `.tgz` 时，可把 `--source` 换成 `--archive "../incoming/task.tgz"`。更新已登记的题包时加 `--replace`。若引入新的第三方来源或许可证，将对应说明和许可文件一并提交。

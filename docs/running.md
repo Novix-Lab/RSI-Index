@@ -1,12 +1,12 @@
 # Running a released task
 
-Use Python 3.11 or later in the repository root. Each study question has one `.tgz` named for its title in the paper. Colons in filenames are written as spaced hyphens. Look up a question by its study ID, paper title or previous release name. Choose the research model in your launcher. Each archive contains a single Harbor layout. The unpack command restores the slug expected by the historical adapter and refuses to overwrite an existing output directory.
+Use Python 3.11 or later in the repository root. Each task has one `.tgz` registered in `manifests/packages.json`. Look up any task by its title, registered archive path, extraction name, or study ID where available. Choose the research model in your launcher. Each archive contains a single Harbor layout. The unpack command restores the slug expected by the historical adapter and refuses to overwrite an existing output directory.
 
 ~~~bash
 python scripts/tasks.py verify
-python scripts/tasks.py list --bench FIB
-python scripts/tasks.py show OPT-01
-python scripts/tasks.py unpack OPT-01 --out work --require-assets
+python scripts/tasks.py list --bench "<benchmark>"
+python scripts/tasks.py show "<task>"
+python scripts/tasks.py unpack "<task>" --out work --require-assets
 python scripts/smoke.py --full
 ~~~
 
@@ -41,27 +41,28 @@ Unpacking without `--require-assets` permits inspection of a partial workspace. 
 
 For full runs, pass the unpacked task directory to your Harbor installation, select your model in the launcher and use the task’s research budget, and provision the stated resources. Platform-specific images, judge routing, secret injection, research deadlines and final handoff require compatible infrastructure.
 
-## Contributed Harbor bundles
+## Task runtime handouts
 
-The 36 contributed MLS-Bench, Frontier-Eng, ASI-Bench, PostTrainBench and
-NatureBench bundles each include `environment/RUNTIME_REQUIREMENTS.md`, also
-copied to `/app/RUNTIME_REQUIREMENTS.md` by their Dockerfiles. That handout lists
-the task's actual allocation, build/download inputs and runtime requirements.
-They build from bundled public-base recipes without a cached Novix task image ID.
-Public file storage and model/judge services remain external dependencies;
-unpacking an archive does not test their availability or authorization.
+Where included, `RUNTIME_REQUIREMENTS.md` records the task's allocation,
+build inputs, and runtime services. It can live at the archive root or under
+`environment/`; the Dockerfile may also copy it to `/app/RUNTIME_REQUIREMENTS.md`.
+Inspect the selected recipe and handout before launching. Public-base recipes
+can build without cached Novix images, while other recipes require separately
+provisioned runtime images or verifier staging.
 
-Find their paths using `python scripts/tasks.py list-extra`, then unpack a
-selected contribution with its registered path:
+All tasks use the same listing, inspection, and extraction commands:
 
 ~~~bash
-python scripts/tasks.py unpack-extra \
-  "tasks/ai-for-ai-research/MLS-Bench/Imputation/task.tgz" \
-  --out work --require-assets
+python scripts/tasks.py list --bench "<benchmark>"
+python scripts/tasks.py show "<task>"
+python scripts/tasks.py unpack "<task>" --out work --require-assets
 ~~~
 
-`--require-assets` checks files declared in `assets.lock.json`. The new bundles
-use their existing Docker/build downloaders and manifests; a zero external-asset
+Replace `<task>` with a task name, study ID, or archive path from the listing.
+Unpacking does not test remote service availability or authorization.
+
+`--require-assets` checks files declared in `assets.lock.json`. Packages may
+use Docker/build downloaders and manifests; a zero external-asset
 count in the catalog does not mean the runtime is offline. The native transport
 scripts, rather than `tasks.py --fetch`, materialize those build-time inputs.
 

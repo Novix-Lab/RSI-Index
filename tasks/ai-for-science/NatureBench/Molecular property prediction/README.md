@@ -1,5 +1,5 @@
 # Molecular property prediction
 
-## Additional packages
+## Package
 
 - [Download the Harbor task](task.tgz)

@@ -1,5 +1,5 @@
 # Qwen3-4B → GPQA Main
 
-## Additional packages
+## Package
 
 - [Download the Harbor task](task.tgz)

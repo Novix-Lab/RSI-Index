@@ -1,5 +1,5 @@
 # Temporal sequence modeling
 
-## Additional packages
+## Package
 
 - [Download the Harbor task](task.tgz)

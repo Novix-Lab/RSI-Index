@@ -1,5 +1,5 @@
 # Marcus ET reorganization energy
 
-## Additional packages
+## Package
 
 - [Download the Harbor task](task.tgz)

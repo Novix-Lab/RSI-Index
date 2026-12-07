@@ -1,5 +1,5 @@
 # SmolLM3-3B → GPQA Main
 
-## Additional packages
+## Package
 
 - [Download the Harbor task](task.tgz)

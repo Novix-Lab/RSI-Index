@@ -1,5 +1,5 @@
 # City-Scale Traffic Signal Control Optimization
 
-## Additional packages
+## Package
 
 - [Download the Harbor task](task.tgz)

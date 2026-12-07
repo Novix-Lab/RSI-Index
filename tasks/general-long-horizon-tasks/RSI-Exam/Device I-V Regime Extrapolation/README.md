@@ -1,5 +1,5 @@
 # Device I-V Regime Extrapolation
 
-## Additional packages
+## Package
 
 - [Download the Harbor task](task.tgz)

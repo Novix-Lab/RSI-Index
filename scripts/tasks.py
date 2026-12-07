@@ -41,10 +41,20 @@ def load():
 def find(packages, task):
     key = task.casefold()
     matches = [p for p in packages.values() if any(key == name.casefold() for name in
-               (p["task"], p["task_name"], PurePosixPath(p["path"]).parent.name, *p.get("aliases", ())))]
+               (p.get("task", ""), p["task_name"], p["path"], p["extract_as"],
+                p["package_id"], PurePosixPath(p["path"]).parent.name, *p.get("aliases", ())))]
     if len(matches) != 1:
-        raise ValueError(f"Unknown or ambiguous question: {task}. Use its study ID.")
+        raise ValueError(f"Unknown or ambiguous task: {task}. Use a task name, study ID or archive path from list.")
     return matches[0]
+
+
+def benchmark_name(name):
+    taxonomy = json.loads((ROOT / "manifests/taxonomy.json").read_text(encoding="utf-8"))
+    for category in taxonomy:
+        for benchmark in category["benchmarks"]:
+            if name.casefold() in {benchmark["name"].casefold(), (benchmark.get("code") or "").casefold()}:
+                return benchmark["name"]
+    return name
 
 
 def check_package_input(name):
@@ -153,116 +163,82 @@ def unpack(package, out, source=None, fetch=False, require=False):
     return final
 
 
-def additions():
-    return json.loads((ROOT / "manifests/contributed-packages.json").read_text(encoding="utf-8"))
-
-
 def verify(packages):
-    if len(packages) != 48 or len({p["task"] for p in packages.values()}) != 48:
-        raise ValueError("Expected 48 distinct study questions")
     taxonomy = json.loads((ROOT / "manifests/taxonomy.json").read_text(encoding="utf-8"))
     suites = [b for c in taxonomy for b in c["benchmarks"]]
-    categories = {b["code"]: c["directory"] for c in taxonomy for b in c["benchmarks"] if b["packages_in_this_release"]}
     if (len(taxonomy), len(suites), sum(b["tasks"] for b in suites)) != (5, 13, 104):
         raise ValueError("Benchmark taxonomy mismatch")
-    for c in taxonomy:
-        for b in c["benchmarks"]:
-            index = ROOT / "tasks" / c["directory"] / b["name"] / "README.md"
-            if not index.is_file():
-                raise ValueError(f"Missing benchmark directory index: {index}")
-    expected = {b["code"]: b["tasks"] for b in suites if b["packages_in_this_release"]}
-    suite_names = {b["code"]: b["name"] for b in suites if b["packages_in_this_release"]}
-    if Counter(p["benchmark"] for p in packages.values()) != expected:
-        raise ValueError("Package coverage differs from taxonomy")
-    extra = additions()
-    base_paths = {p["path"] for p in packages.values()}
-    extra_paths = {p["path"] for p in extra}
-    if len(extra_paths) != len(extra) or base_paths & extra_paths:
-        raise ValueError("Duplicate archive registration")
-    if {p.relative_to(ROOT).as_posix() for p in (ROOT / "tasks").rglob("*.tgz")} != base_paths | extra_paths:
-        raise ValueError("Archive directory differs from the package catalog")
+    categories = {c["directory"] for c in taxonomy}
     owners = {b["name"].casefold(): c["directory"] for c in taxonomy for b in c["benchmarks"]}
-    for p in extra:
+    paths, directories, identifiers = set(), set(), set()
+    coverage = Counter()
+    for p in packages.values():
         parts = relative(p["path"]).parts
-        c, b, t = p["category"], p["benchmark"], p["task_name"]
-        if (c not in {x["directory"] for x in taxonomy} or owners.setdefault(b.casefold(), c) != c
-                or parts != ("tasks", c, b, t, "task.tgz")
+        category, benchmark = p["category"], p["benchmark"]
+        folder_name = p["task_name"].replace(": ", " - ")
+        if (category not in categories or owners.setdefault(benchmark.casefold(), category) != category
+                or len(parts) != 5 or parts[:4] != ("tasks", category, benchmark, folder_name)
+                or parts[4] not in {"task.tgz", folder_name + ".tgz"}
                 or len(relative(p["extract_as"]).parts) != 1):
-            raise ValueError("Invalid contributed package registration")
+            raise ValueError(f"Invalid package registration: {p['path']}")
+        identifier = relative(p["package_id"]).parts
+        if len(identifier) != 4 or identifier[0] != category or identifier[-1] != p["sha256"][:16]:
+            raise ValueError(f"Invalid package identifier: {p['package_id']}")
+        task_key = tuple(part.casefold() for part in parts[:4])
+        if p["path"] in paths or task_key in directories or p["package_id"] in identifiers:
+            raise ValueError(f"Duplicate task registration: {p['path']}")
+        paths.add(p["path"])
+        directories.add(task_key)
+        identifiers.add(p["package_id"])
+        coverage[(category, benchmark)] += 1
         for depth in (2, 3, 4):
             if not ROOT.joinpath(*parts[:depth], "README.md").is_file():
-                raise ValueError("Missing contributed package directory index")
+                raise ValueError(f"Missing directory index: {p['path']}")
         inspect(p)
-    task_dirs = {}
-    for p in packages.values():
-        name = p["task_name"].replace(": ", " - ")
-        if len(relative(name).parts) != 1 or re.fullmatch(r"[A-Za-z0-9]+-[0-9]+", name):
-            raise ValueError("Expected a task name for the directory")
-        folder = Path("tasks", categories[p["benchmark"]], suite_names[p["benchmark"]], name)
-        if p["path"] != (folder / (name + ".tgz")).as_posix():
-            raise ValueError("Archive path does not match task name")
-        if p["package_id"] != "/".join((categories[p["benchmark"]], p["benchmark"], p["task"], p["sha256"][:16])):
-            raise ValueError("Archive identifier does not match the selected package")
-        if len(relative(p["extract_as"]).parts) != 1:
-            raise ValueError("Invalid task extraction directory")
-        if task_dirs.setdefault(p["task"], folder) != folder:
-            raise ValueError("Task has multiple directory names")
-    directories = set(task_dirs.values())
-    if len(directories) != 48:
-        raise ValueError("Expected 48 named task directories")
-    for folder in directories | {d.parent for d in directories} | {d.parent.parent for d in directories}:
-        if not (ROOT / folder / "README.md").is_file():
-            raise ValueError(f"Missing directory index at {folder}")
-    for p in packages.values():
-        inspect(p)
-    print(f"Verified {len(packages)} task packages.")
-    if extra:
-        print(f"Verified {len(extra)} additional package revisions outside the original study.")
+    for c in taxonomy:
+        for b in c["benchmarks"]:
+            if coverage[(c["directory"], b["name"])] < b["tasks"]:
+                raise ValueError(f"Package coverage is incomplete for {b['name']}")
+    if {p.relative_to(ROOT).as_posix() for p in (ROOT / "tasks").rglob("*.tgz")} != paths:
+        raise ValueError("Archive directory differs from the package catalog")
+    print(f"Verified {len(packages)} task packages across {len(coverage)} benchmarks.")
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest="command", required=True)
     sub.add_parser("verify")
-    sub.add_parser("list-extra")
-    extra_cmd = sub.add_parser("unpack-extra")
-    extra_cmd.add_argument("path", help="Archive path printed by list-extra")
-    extra_cmd.add_argument("--out", type=Path, required=True)
-    extra_cmd.add_argument("--asset-dir", type=Path)
-    extra_cmd.add_argument("--fetch", action="store_true")
-    extra_cmd.add_argument("--require-assets", action="store_true")
     ls = sub.add_parser("list")
-    ls.add_argument("--bench", type=str.upper)
+    ls.add_argument("--bench", help="Benchmark name or short code")
     for action in ("show", "unpack"):
         cmd = sub.add_parser(action)
-        cmd.add_argument("task")
+        cmd.add_argument("task", help="Task name, study ID, archive path or package ID")
         if action == "unpack":
             cmd.add_argument("--out", type=Path, required=True)
             cmd.add_argument("--asset-dir", type=Path)
             cmd.add_argument("--fetch", action="store_true")
             cmd.add_argument("--require-assets", action="store_true")
     args = parser.parse_args()
-    packages = load()
-    if args.command == "verify":
-        verify(packages)
-    elif args.command == "list-extra":
-        for p in additions():
-            print(p["path"])
-    elif args.command == "unpack-extra":
-        p = next((x for x in additions() if x["path"] == args.path), None)
-        if p is None:
-            parser.error("Unknown additional package. Use list-extra to see registered paths.")
-        print(unpack(p, args.out, args.asset_dir, args.fetch, args.require_assets))
-    elif args.command == "list":
-        for p in sorted(packages.values(), key=lambda p: p["task"]):
-            if not args.bench or args.bench == p["benchmark"]:
-                print(p["task"], p["task_name"], p["path"], sep="\t")
-    else:
-        package = find(packages, args.task)
-        if args.command == "show":
-            print(json.dumps(package, indent=2, ensure_ascii=False))
+    try:
+        packages = load()
+        if args.command == "verify":
+            verify(packages)
+        elif args.command == "list":
+            selected = benchmark_name(args.bench).casefold() if args.bench else None
+            entries = sorted(packages.values(), key=lambda p: (p["category"], p["benchmark"], p["task_name"]))
+            if selected and not any(p["benchmark"].casefold() == selected for p in entries):
+                raise ValueError(f"Unknown benchmark: {args.bench}")
+            for p in entries:
+                if not selected or p["benchmark"].casefold() == selected:
+                    print(p["benchmark"], p.get("task", "-"), p["task_name"], p["path"], sep="\t")
         else:
-            print(unpack(package,args.out,args.asset_dir,args.fetch,args.require_assets))
+            package = find(packages, args.task)
+            if args.command == "show":
+                print(json.dumps(package, indent=2, ensure_ascii=False))
+            else:
+                print(unpack(package, args.out, args.asset_dir, args.fetch, args.require_assets))
+    except (ValueError, OSError, tarfile.TarError) as exc:
+        parser.exit(1, f"Error: {exc}\n")
 
 
 if __name__ == "__main__":

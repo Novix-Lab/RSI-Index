@@ -1,5 +1,5 @@
 # Exogenous forecast
 
-## Additional packages
+## Package
 
 - [Download the Harbor task](task.tgz)

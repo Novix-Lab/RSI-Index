@@ -1,5 +1,5 @@
 # Distribution Feeder Model Calibration from Smart-Meter Data
 
-## Additional packages
+## Package
 
 - [Download the Harbor task](task.tgz)

@@ -1,5 +1,5 @@
 # Reaction-path bifurcation
 
-## Additional packages
+## Package
 
 - [Download the Harbor task](task.tgz)

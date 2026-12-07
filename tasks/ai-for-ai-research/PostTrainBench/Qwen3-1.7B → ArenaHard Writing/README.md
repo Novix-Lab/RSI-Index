@@ -1,5 +1,5 @@
 # Qwen3-1.7B → ArenaHard Writing
 
-## Additional packages
+## Package
 
 - [Download the Harbor task](task.tgz)

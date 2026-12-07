@@ -10,7 +10,7 @@ python scripts/add_package.py --bench "KernelGenBench" --task "<task title>" --s
 
 [Contribution guide](../../../docs/add-benchmark.md) · [中文登记指南](../../../docs/add-benchmark.zh-CN.md)
 
-## Additional packages
+## Tasks
 
 - [ATen as_strided](ATen%20as_strided/)
 

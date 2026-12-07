@@ -1,5 +1,5 @@
 # KT transition, 2D XY model
 
-## Additional packages
+## Package
 
 - [Download the Harbor task](task.tgz)

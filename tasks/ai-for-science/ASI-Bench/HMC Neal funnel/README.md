@@ -1,5 +1,5 @@
 # HMC Neal funnel
 
-## Additional packages
+## Package
 
 - [Download the Harbor task](task.tgz)

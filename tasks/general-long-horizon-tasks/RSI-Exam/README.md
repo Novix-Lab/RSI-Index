@@ -16,7 +16,7 @@ These packages use Novix cleanVerify with separate exploration and verifier imag
 
 Legal and LoCoMo use assets.lock.json for separately provisioned document, conversation and protected-grader files. Restore and verify these assets before image construction. Each archive includes upstream attribution and applicable license texts.
 
-## Additional packages
+## Tasks
 
 - [City-Scale Traffic Signal Control Optimization](City-Scale%20Traffic%20Signal%20Control%20Optimization/)
 

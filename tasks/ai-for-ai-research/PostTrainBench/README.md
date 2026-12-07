@@ -2,7 +2,7 @@
 
 [AI for AI Research](../) · [Study design](../../../docs/taxonomy.md)
 
-Eight contributed tasks are listed below. Their current model, endpoint and preflight configuration follows.
+Eight tasks are listed below. Their current model, endpoint and preflight configuration follows.
 
 本目录包含八个独立的训练任务。每题从指定的公共基础模型开始，使用新的训练状态；不需要其他任务的 checkpoint、adapter、retry workspace 或 Novix session history。Harbor 的研究 agent 由 launcher 单独选择，其 model/endpoint 与下面的训练模型和 judge 配置分别管理。
 
@@ -88,7 +88,7 @@ python scripts/add_package.py --bench "PostTrainBench" --task "<task title>" --s
 
 [Contribution guide](../../../docs/add-benchmark.md) · [中文登记指南](../../../docs/add-benchmark.zh-CN.md)
 
-## Additional packages
+## Tasks
 
 - [Gemma3-4B → AIME2025](Gemma3-4B%20%E2%86%92%20AIME2025/)
 

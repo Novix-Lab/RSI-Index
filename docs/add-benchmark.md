@@ -11,11 +11,11 @@ Contributions can ship before model evaluation. Keep run logs, score tables and 
 ~~~shell
 git switch -c add-rsi-exam
 python scripts/add_package.py --bench "RSI-Exam" --task "DiscoveryWorld" --source "../incoming/DiscoveryWorld"
-git add -- tasks/ manifests/contributed-packages.json
+git add -- tasks/ manifests/packages.json
 git commit -m "Add DiscoveryWorld to RSI-Exam"
 git push -u origin HEAD
 ~~~
 
-After pushing, open one pull request against `main`. The helper creates the package, updates the directory links and records its SHA-256 in `manifests/contributed-packages.json`. CI checks the package layout and checksum automatically.
+After pushing, open one pull request against `main`. The helper creates the package, updates the directory links and records its SHA-256 in `manifests/packages.json`. CI checks the package layout and checksum automatically.
 
-For an existing release-format `.tgz`, replace `--source` with `--archive "../incoming/task.tgz"`. Use `--replace` to update a registered contribution. Include any new third-party attribution and license files in the same commit.
+For an existing release-format `.tgz`, replace `--source` with `--archive "../incoming/task.tgz"`. Use `--replace` to update a registered package. Include any new third-party attribution and license files in the same commit.

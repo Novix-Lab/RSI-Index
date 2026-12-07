@@ -1,5 +1,5 @@
 # N-body close encounters
 
-## Additional packages
+## Package
 
 - [Download the Harbor task](task.tgz)

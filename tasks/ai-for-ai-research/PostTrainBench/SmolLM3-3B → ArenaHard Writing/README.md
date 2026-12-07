@@ -1,5 +1,5 @@
 # SmolLM3-3B → ArenaHard Writing
 
-## Additional packages
+## Package
 
 - [Download the Harbor task](task.tgz)

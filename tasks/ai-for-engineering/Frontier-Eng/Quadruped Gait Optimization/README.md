@@ -1,5 +1,5 @@
 # Quadruped Gait Optimization
 
-## Additional packages
+## Package
 
 - [Download the Harbor task](task.tgz)

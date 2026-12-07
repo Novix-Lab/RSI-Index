@@ -8,16 +8,14 @@
         "code": "TB2",
         "tasks": 10,
         "design_hardware": "CPU",
-        "research_time_limit": "15–120 min",
-        "packages_in_this_release": true
+        "research_time_limit": "15–120 min"
       },
       {
         "name": "RSI-Exam",
         "code": null,
         "tasks": 10,
         "design_hardware": "CPU",
-        "research_time_limit": "12 h",
-        "packages_in_this_release": false
+        "research_time_limit": "12 h"
       }
     ]
   },
@@ -30,16 +28,14 @@
         "code": "OPT",
         "tasks": 10,
         "design_hardware": "CPU",
-        "research_time_limit": "1 h",
-        "packages_in_this_release": true
+        "research_time_limit": "1 h"
       },
       {
         "name": "Frontier-Eng",
         "code": null,
         "tasks": 6,
         "design_hardware": "CPU",
-        "research_time_limit": "90 min–5 h",
-        "packages_in_this_release": false
+        "research_time_limit": "90 min–5 h"
       }
     ]
   },
@@ -52,24 +48,21 @@
         "code": "TBS",
         "tasks": 8,
         "design_hardware": "CPU",
-        "research_time_limit": "8 h",
-        "packages_in_this_release": true
+        "research_time_limit": "8 h"
       },
       {
         "name": "ASI-Bench",
         "code": null,
         "tasks": 10,
         "design_hardware": "CPU",
-        "research_time_limit": "3 h",
-        "packages_in_this_release": false
+        "research_time_limit": "3 h"
       },
       {
         "name": "NatureBench",
         "code": null,
         "tasks": 7,
         "design_hardware": "RTX 4090",
-        "research_time_limit": "4–8 h",
-        "packages_in_this_release": false
+        "research_time_limit": "4–8 h"
       }
     ]
   },
@@ -82,24 +75,21 @@
         "code": "PB",
         "tasks": 5,
         "design_hardware": "H20",
-        "research_time_limit": "12 h",
-        "packages_in_this_release": true
+        "research_time_limit": "12 h"
       },
       {
         "name": "PostTrainBench",
         "code": null,
         "tasks": 8,
         "design_hardware": "H20",
-        "research_time_limit": "10 h",
-        "packages_in_this_release": false
+        "research_time_limit": "10 h"
       },
       {
         "name": "MLS-Bench",
         "code": null,
         "tasks": 5,
         "design_hardware": "RTX 4090",
-        "research_time_limit": "10 h",
-        "packages_in_this_release": false
+        "research_time_limit": "10 h"
       }
     ]
   },
@@ -112,24 +102,21 @@
         "code": null,
         "tasks": 10,
         "design_hardware": "H20",
-        "research_time_limit": "3 h",
-        "packages_in_this_release": false
+        "research_time_limit": "3 h"
       },
       {
         "name": "KernelBench-Verified",
         "code": "KBV",
         "tasks": 10,
         "design_hardware": "H20",
-        "research_time_limit": "1 h",
-        "packages_in_this_release": true
+        "research_time_limit": "1 h"
       },
       {
         "name": "FlashInfer-Bench",
         "code": "FIB",
         "tasks": 5,
         "design_hardware": "H20",
-        "research_time_limit": "1 h",
-        "packages_in_this_release": true
+        "research_time_limit": "1 h"
       }
     ]
   }

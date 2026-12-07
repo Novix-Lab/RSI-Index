@@ -1,5 +1,5 @@
 # LLM Agent Memory Architecture Design
 
-## Additional packages
+## Package
 
 - [Download the Harbor task](task.tgz)

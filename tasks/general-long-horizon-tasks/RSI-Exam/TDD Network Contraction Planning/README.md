@@ -1,5 +1,5 @@
 # TDD Network Contraction Planning
 
-## Additional packages
+## Package
 
 - [Download the Harbor task](task.tgz)
