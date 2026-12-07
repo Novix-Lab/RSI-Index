@@ -1,5 +1,115 @@
 [
   {
+    "category": "ai-for-ai-infrastructure",
+    "benchmark": "KernelGenBench",
+    "task_name": "ATen as_strided",
+    "extract_as": "kernelgenbench-aten-as-strided",
+    "path": "tasks/ai-for-ai-infrastructure/KernelGenBench/ATen as_strided/task.tgz",
+    "sha256": "a55ec8b5a98cd50934c462389e8c3ef9d33fe923594aa0358abdc83f2e66a1be",
+    "bytes": 8169,
+    "included_files": 7,
+    "external_assets": 0
+  },
+  {
+    "category": "ai-for-ai-infrastructure",
+    "benchmark": "KernelGenBench",
+    "task_name": "ATen bernoulli",
+    "extract_as": "kernelgenbench-aten-bernoulli",
+    "path": "tasks/ai-for-ai-infrastructure/KernelGenBench/ATen bernoulli/task.tgz",
+    "sha256": "4666a05813d2f220f1766768a362f37d02b75a194ae2043e7ca3a91daff4deae",
+    "bytes": 8253,
+    "included_files": 7,
+    "external_assets": 0
+  },
+  {
+    "category": "ai-for-ai-infrastructure",
+    "benchmark": "KernelGenBench",
+    "task_name": "ATen cumsum",
+    "extract_as": "kernelgenbench-aten-cumsum",
+    "path": "tasks/ai-for-ai-infrastructure/KernelGenBench/ATen cumsum/task.tgz",
+    "sha256": "e85dc9de5f8615907c48f2e78f3af4e1d8dfaa4a2e9440ef585ed46c0cc815a0",
+    "bytes": 8838,
+    "included_files": 8,
+    "external_assets": 0
+  },
+  {
+    "category": "ai-for-ai-infrastructure",
+    "benchmark": "KernelGenBench",
+    "task_name": "ATen linear",
+    "extract_as": "kernelgenbench-aten-linear",
+    "path": "tasks/ai-for-ai-infrastructure/KernelGenBench/ATen linear/task.tgz",
+    "sha256": "9a3eb779ab4e180267f56e067acc7fed504cd154cafdbf67068590513584baf3",
+    "bytes": 8181,
+    "included_files": 7,
+    "external_assets": 0
+  },
+  {
+    "category": "ai-for-ai-infrastructure",
+    "benchmark": "KernelGenBench",
+    "task_name": "ATen matmul",
+    "extract_as": "kernelgenbench-aten-matmul",
+    "path": "tasks/ai-for-ai-infrastructure/KernelGenBench/ATen matmul/task.tgz",
+    "sha256": "9f16dbad92ee364bdda3e5ccdca3ef6868daed742072e11346de8f44ab06475f",
+    "bytes": 7770,
+    "included_files": 7,
+    "external_assets": 0
+  },
+  {
+    "category": "ai-for-ai-infrastructure",
+    "benchmark": "KernelGenBench",
+    "task_name": "ATen sort",
+    "extract_as": "kernelgenbench-aten-sort",
+    "path": "tasks/ai-for-ai-infrastructure/KernelGenBench/ATen sort/task.tgz",
+    "sha256": "8823f1cfd84951f75391034f924fcd32e983a28bea46683e5cc798895bb999e4",
+    "bytes": 8408,
+    "included_files": 7,
+    "external_assets": 0
+  },
+  {
+    "category": "ai-for-ai-infrastructure",
+    "benchmark": "KernelGenBench",
+    "task_name": "cuBLAS cublasDtrsmBatched",
+    "extract_as": "kernelgenbench-cublas-dtrsm-batched",
+    "path": "tasks/ai-for-ai-infrastructure/KernelGenBench/cuBLAS cublasDtrsmBatched/task.tgz",
+    "sha256": "7c0a8521d4736a0b8415a7483ba396221aeca21e7ac0e80e6828618b66a64eea",
+    "bytes": 8363,
+    "included_files": 7,
+    "external_assets": 0
+  },
+  {
+    "category": "ai-for-ai-infrastructure",
+    "benchmark": "KernelGenBench",
+    "task_name": "cuBLAS cublasZgemmStridedBatched",
+    "extract_as": "kernelgenbench-cublas-zgemm-strided-batched",
+    "path": "tasks/ai-for-ai-infrastructure/KernelGenBench/cuBLAS cublasZgemmStridedBatched/task.tgz",
+    "sha256": "5eae19f06b45f6d7f4aee53e905b9b0b3e30743901c2433dac60a69cf80e63b5",
+    "bytes": 8378,
+    "included_files": 7,
+    "external_assets": 0
+  },
+  {
+    "category": "ai-for-ai-infrastructure",
+    "benchmark": "KernelGenBench",
+    "task_name": "vLLM 13 gptq_marlin_gemm",
+    "extract_as": "kernelgenbench-vllm13-gptq-marlin-gemm",
+    "path": "tasks/ai-for-ai-infrastructure/KernelGenBench/vLLM 13 gptq_marlin_gemm/task.tgz",
+    "sha256": "ee65787bfe79353ae4361142c824127ec75430659c8a37cdfa56796dd0736d9a",
+    "bytes": 8359,
+    "included_files": 7,
+    "external_assets": 0
+  },
+  {
+    "category": "ai-for-ai-infrastructure",
+    "benchmark": "KernelGenBench",
+    "task_name": "vLLM 13 paged_attention_v2",
+    "extract_as": "kernelgenbench-vllm13-paged-attention-v2",
+    "path": "tasks/ai-for-ai-infrastructure/KernelGenBench/vLLM 13 paged_attention_v2/task.tgz",
+    "sha256": "5ecbeda9dc329931e04a3bd5425ee90be54ef884fe4b01de5be0bf8aa9a1f27c",
+    "bytes": 8356,
+    "included_files": 7,
+    "external_assets": 0
+  },
+  {
     "category": "ai-for-ai-research",
     "benchmark": "MLS-Bench",
     "task_name": "Anomaly detection",
