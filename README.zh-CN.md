@@ -63,4 +63,10 @@ python scripts/smoke.py --full
 
 在题目目录中下载以论文题名命名的 `.tgz` 文件，或用题号、题目名解包。评分所需资源见[运行条件](docs/running.md)。每道题当前选用的版本和来源列在[题包清单](manifests/packages.json)中。
 
+[贡献题包清单](manifests/contributed-packages.json) 与原研究的 48 份题包分开登记。
+贡献题包包括 MLS-Bench（5）、Frontier-Eng（6）、ASI-Bench（10）、PostTrainBench（8）
+和 NatureBench（7）的 36 份 Harbor bundles。可从上方 benchmark 目录浏览，或按
+[运行指南](docs/running.md#contributed-harbor-bundles) 使用
+`python scripts/tasks.py list-extra` 和 `unpack-extra`。
+
 [第三方来源与许可](THIRD_PARTY.md) · [如何贡献新的 benchmark 题包](docs/add-benchmark.zh-CN.md)
