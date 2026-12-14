@@ -13,7 +13,7 @@
 <!-- Replace the placeholders below with these links when available:
 <a href="ARXIV_URL">📄 arXiv paper</a> · <a href="PROJECT_WEBSITE_URL">🌐 Project website</a>
 -->
-<p align="center">📄 <b>arXiv paper</b> <em>(link coming soon)</em> &nbsp; · &nbsp; 🌐 <b>Project website</b> <em>(link coming soon)</em></p>
+<p align="center">📄 <b>arXiv paper</b> <em>(https://rsi-index.sh/)</em> &nbsp; · &nbsp; 🌐 <b>Project website</b> <em>(https://rsi-index.sh/)</em></p>
 
 <p align="center">
   <a href="#domains"><img alt="13 benchmarks" src="assets/badges/suites.svg" height="25"></a>
