@@ -7,7 +7,12 @@
 
 <p align="center"><sub><b>English</b> · <a href="README.zh-CN.md">简体中文</a></sub></p>
 
-<h1 align="center"><a href="https://rsi-index.sh/"><img src="assets/identity/rsi-index.svg" alt="Project website" width="26" height="26"></a> RSI-Index</h1>
+<h1 align="center">
+  <a href="https://rsi-index.sh/"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/identity/rsi-index-dark.svg">
+    <img src="assets/identity/rsi-index.svg" alt="RSI INDEX" width="180" height="32">
+  </picture></a>
+</h1>
 <p align="center"><strong>Large-Scale Evaluation Infrastructure for Recursive Self-Improvement</strong></p>
 
 <p align="center">📄 <b>arXiv paper</b> <em>(link coming soon)</em> &nbsp; · &nbsp; 🌐 <a href="https://rsi-index.sh/"><b>Project website</b></a></p>

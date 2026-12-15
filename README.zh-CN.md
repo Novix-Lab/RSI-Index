@@ -7,7 +7,12 @@
 
 <p align="center"><sub><a href="README.md">English</a> · <b>简体中文</b></sub></p>
 
-<h1 align="center"><a href="https://rsi-index.sh/"><img src="assets/identity/rsi-index.svg" alt="项目网站" width="26" height="26"></a> RSI-Index</h1>
+<h1 align="center">
+  <a href="https://rsi-index.sh/"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/identity/rsi-index-dark.svg">
+    <img src="assets/identity/rsi-index.svg" alt="RSI INDEX" width="180" height="32">
+  </picture></a>
+</h1>
 <p align="center"><strong>面向递归自我改进的大规模评测基础设施</strong></p>
 
 <p align="center">📄 <b>arXiv 论文</b> <em>（链接即将发布）</em> &nbsp; · &nbsp; 🌐 <a href="https://rsi-index.sh/"><b>项目网站</b></a></p>
