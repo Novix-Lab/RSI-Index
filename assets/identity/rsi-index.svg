@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="180" height="32" viewBox="0 0 180 32" role="img" aria-labelledby="title">
   <title id="title">RSI INDEX</title>
-  <rect x="1.65" y="1.65" width="28.7" height="28.7" rx="5.5" fill="#fff" stroke="#0b0b0d" stroke-width="1.3"/>
+  <rect x="1.65" y="1.65" width="28.7" height="28.7" rx="5.5" fill="#fff"/>
   <g transform="translate(1.804 3.898) scale(0.93091)">
     <path d="M3 24V5h19M10 24V12h12M17 24v-5h5" fill="none" stroke="#0b0b0d" stroke-width="3"/>
     <path fill="#b7a0ec" d="M24 2h5v5h-5z"/>
