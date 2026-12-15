@@ -10,7 +10,7 @@
 <h1 align="center">
   <a href="https://rsi-index.sh/"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/identity/rsi-index-dark.svg">
-    <img src="assets/identity/rsi-index.svg" alt="RSI INDEX" width="180" height="32">
+    <img src="assets/identity/rsi-index.svg" alt="RSI INDEX" width="173" height="36">
   </picture></a>
 </h1>
 <p align="center"><strong>Large-Scale Evaluation Infrastructure for Recursive Self-Improvement</strong></p>
