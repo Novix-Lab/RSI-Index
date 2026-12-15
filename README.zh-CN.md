@@ -7,13 +7,10 @@
 
 <p align="center"><sub><a href="README.md">English</a> · <b>简体中文</b></sub></p>
 
-<h1 align="center">RSI-Index</h1>
+<h1 align="center"><a href="https://rsi-index.sh/"><img src="assets/identity/rsi-index.svg" alt="项目网站" width="26" height="26"></a> RSI-Index</h1>
 <p align="center"><strong>面向递归自我改进的大规模评测基础设施</strong></p>
 
-<!-- 链接发布后，用以下链接替换下方占位内容：
-<a href="ARXIV_URL">📄 arXiv 论文</a> · <a href="PROJECT_WEBSITE_URL">🌐 项目网站</a>
--->
-<p align="center">📄 <b>arXiv 论文</b> <em>（链接即将发布）</em> &nbsp; · &nbsp; 🌐 <b>项目网站</b> <em>（链接即将发布）</em></p>
+<p align="center">📄 <b>arXiv 论文</b> <em>（链接即将发布）</em> &nbsp; · &nbsp; 🌐 <a href="https://rsi-index.sh/"><b>项目网站</b></a></p>
 
 <p align="center">
   <a href="#domains"><img alt="13 个 benchmark" src="assets/badges/suites.svg" height="25"></a>

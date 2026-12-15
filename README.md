@@ -7,13 +7,10 @@
 
 <p align="center"><sub><b>English</b> · <a href="README.zh-CN.md">简体中文</a></sub></p>
 
-<h1 align="center">RSI-Index</h1>
+<h1 align="center"><a href="https://rsi-index.sh/"><img src="assets/identity/rsi-index.svg" alt="Project website" width="26" height="26"></a> RSI-Index</h1>
 <p align="center"><strong>Large-Scale Evaluation Infrastructure for Recursive Self-Improvement</strong></p>
 
-<!-- Replace the placeholders below with these links when available:
-<a href="ARXIV_URL">📄 arXiv paper</a> · <a href="PROJECT_WEBSITE_URL">🌐 Project website</a>
--->
-<p align="center">📄 <b>arXiv paper</b> <em>(link coming soon)</em> &nbsp; · &nbsp; 🌐 <b>Project website</b> <em>(https://rsi-index.sh/)</em></p>
+<p align="center">📄 <b>arXiv paper</b> <em>(link coming soon)</em> &nbsp; · &nbsp; 🌐 <a href="https://rsi-index.sh/"><b>Project website</b></a></p>
 
 <p align="center">
   <a href="#domains"><img alt="13 benchmarks" src="assets/badges/suites.svg" height="25"></a>
