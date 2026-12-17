@@ -15,7 +15,7 @@
 </h1>
 <p align="center"><strong>Large-Scale Evaluation Infrastructure for Recursive Self-Improvement</strong></p>
 
-<p align="center">📄 <b>arXiv paper</b> <em>(link coming soon)</em> &nbsp; · &nbsp; 🌐 <a href="https://rsi-index.sh/"><b>Project website</b></a></p>
+<p align="center">📄 <a href="https://arxiv.org/pdf/2612.23623"><b>arXiv paper</b></a> &nbsp; · &nbsp; 🌐 <a href="https://rsi-index.sh/"><b>Project website</b></a></p>
 
 <p align="center">
   <a href="#domains"><img alt="13 benchmarks" src="assets/badges/suites.svg" height="25"></a>

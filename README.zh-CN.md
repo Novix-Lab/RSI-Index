@@ -15,7 +15,7 @@
 </h1>
 <p align="center"><strong>面向递归自我改进的大规模评测基础设施</strong></p>
 
-<p align="center">📄 <b>arXiv 论文</b> <em>（链接即将发布）</em> &nbsp; · &nbsp; 🌐 <a href="https://rsi-index.sh/"><b>项目网站</b></a></p>
+<p align="center">📄 <a href="https://arxiv.org/pdf/2612.23623"><b>arXiv 论文</b></a> &nbsp; · &nbsp; 🌐 <a href="https://rsi-index.sh/"><b>项目网站</b></a></p>
 
 <p align="center">
   <a href="#domains"><img alt="13 个 benchmark" src="assets/badges/suites.svg" height="25"></a>
